@@ -1,0 +1,37 @@
+circuit,circuit_name,seat_no,seat_id,creating_statute,seat_first_year,occupancy,judge_name,state,jcs,year_from,year_to,still_sitting,left_seat_by,left_bench_by
+11,Eleventh,1,CA11-01,94 Stat. 1994,1981,1,"Godbold, John Cooper",AL,-0.2345,1981,1987,0,Senior status,"Death, 2009"
+11,Eleventh,1,CA11-01,94 Stat. 1994,1981,2,"Cox, Emmett Ripley",AL,0.692,1988,2000,0,Senior status,"Death, 2021"
+11,Eleventh,1,CA11-01,94 Stat. 1994,1981,3,"Pryor, William Holcombe, Jr.",AL,0.4975,2005,2026,1,,
+11,Eleventh,2,CA11-02,94 Stat. 1994,1981,1,"Roney, Paul Hitch",FL,0.306,1981,1989,0,Senior status,"Death, 2006"
+11,Eleventh,2,CA11-02,94 Stat. 1994,1981,2,"Barkett, Rosemary",FL,-0.231,1994,2013,0,Retirement,
+11,Eleventh,2,CA11-02,94 Stat. 1994,1981,3,"Rosenbaum, Robin Stacie",FL,-0.193,2014,2026,1,,
+11,Eleventh,3,CA11-03,94 Stat. 1994,1981,1,"Tjoflat, Gerald Bard",FL,0.506,1981,2018,0,Senior status,
+11,Eleventh,3,CA11-03,94 Stat. 1994,1981,2,"Luck, Robert Joshua",FL,0.6475,2019,2026,1,,
+11,Eleventh,4,CA11-04,94 Stat. 1994,1981,1,"Hill, James Clinkscales",GA,0.506,1981,1989,0,Senior status,"Death, 2017"
+11,Eleventh,4,CA11-04,94 Stat. 1994,1981,2,"Birch, Stanley F., Jr.",GA,0.557,1990,2010,0,Retirement,
+11,Eleventh,4,CA11-04,94 Stat. 1994,1981,3,"Pryor, Jill Anne",GA,-0.358,2014,2026,1,,
+11,Eleventh,5,CA11-05,94 Stat. 1994,1981,1,"Fay, Peter Thorp",FL,0.506,1981,1994,0,Senior status,"Death, 2021"
+11,Eleventh,5,CA11-05,94 Stat. 1994,1981,2,"Marcus, Stanley",FL,-0.231,1997,2018,0,Senior status,
+11,Eleventh,5,CA11-05,94 Stat. 1994,1981,3,"Lagoa, Barbara",FL,0.6475,2019,2026,1,,
+11,Eleventh,6,CA11-06,94 Stat. 1994,1981,1,"Vance, Robert Smith",AL,-0.02,1981,1989,0,Death,
+11,Eleventh,6,CA11-06,94 Stat. 1994,1981,2,"Dubina, Joel Fredrick",AL,0.557,1990,2013,0,Senior status,
+11,Eleventh,6,CA11-06,94 Stat. 1994,1981,3,"Newsom, Kevin Christopher",AL,0.5183,2017,2026,1,,
+11,Eleventh,7,CA11-07,94 Stat. 1994,1981,1,"Kravitch, Phyllis A.",GA,-0.118,1981,1996,0,Senior status,"Death, 2017"
+11,Eleventh,7,CA11-07,94 Stat. 1994,1981,2,"Hull, Frank M.",GA,-0.22,1997,2017,0,Senior status,
+11,Eleventh,7,CA11-07,94 Stat. 1994,1981,3,"Branch, Elizabeth Lee",GA,0.482,2018,2026,1,,
+11,Eleventh,8,CA11-08,94 Stat. 1994,1981,1,"Johnson, Frank Minis, Jr.",AL,-0.1995,1981,1991,0,Senior status,"Death, 1999"
+11,Eleventh,8,CA11-08,94 Stat. 1994,1981,2,"Carnes, Edward Earl",AL,0.557,1992,2019,0,Senior status,
+11,Eleventh,8,CA11-08,94 Stat. 1994,1981,3,"Brasher, Andrew Lynn",AL,0.446,2020,2026,1,,
+11,Eleventh,9,CA11-09,94 Stat. 1994,1981,1,"Anderson, R[obert] Lanier III",GA,-0.118,1981,2009,0,Senior status,
+11,Eleventh,9,CA11-09,94 Stat. 1994,1981,2,"Martin, Beverly Baldwin",GA,-0.358,2010,2021,0,Retirement,
+11,Eleventh,9,CA11-09,94 Stat. 1994,1981,3,"Abudu, Nancy Gbana",GA,-0.423,2023,2026,1,,
+11,Eleventh,10,CA11-10,94 Stat. 1994,1981,1,"Henderson, Albert John",GA,-0.118,1981,1985,0,Senior status,"Death, 1999"
+11,Eleventh,10,CA11-10,94 Stat. 1994,1981,2,"Edmondson, James Larry",GA,0.333,1986,2012,0,Senior status,
+11,Eleventh,10,CA11-10,94 Stat. 1994,1981,3,"Carnes, Julie E.",GA,-0.358,2014,2017,0,Senior status,
+11,Eleventh,10,CA11-10,94 Stat. 1994,1981,4,"Grant, Britt Cagle",GA,0.482,2018,2026,1,,
+11,Eleventh,11,CA11-11,94 Stat. 1994,1981,1,"Hatchett, Joseph Woodrow",FL,-0.1965,1981,1998,0,Retirement,
+11,Eleventh,11,CA11-11,94 Stat. 1994,1981,2,"Wilson, Charles R.",FL,-0.231,1999,2024,0,Senior status,
+11,Eleventh,11,CA11-11,94 Stat. 1994,1981,3,"Kidd, Embry Jerode",,,2025,2026,1,,
+11,Eleventh,12,CA11-12,94 Stat. 1994,1981,1,"Clark, Thomas Alonzo",FL,-0.1965,1981,1991,0,Senior status,"Death, 2005"
+11,Eleventh,12,CA11-12,94 Stat. 1994,1981,2,"Black, Susan Harrell",FL,0.466,1992,2011,0,Senior status,
+11,Eleventh,12,CA11-12,94 Stat. 1994,1981,3,"Jordan, Adalberto Jose",FL,-0.193,2012,2026,1,,

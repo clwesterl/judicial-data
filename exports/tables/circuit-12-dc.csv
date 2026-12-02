@@ -1,0 +1,73 @@
+circuit,circuit_name,seat_no,seat_id,creating_statute,seat_first_year,occupancy,judge_name,state,jcs,year_from,year_to,still_sitting,left_seat_by,left_bench_by
+12,D.C.,1,CA12-01,27 Stat. 434,1893,1,"Alvey, Richard Henry",,,1893,1904,0,Retirement,
+12,D.C.,1,CA12-01,27 Stat. 434,1893,2,"Shepard, Seth",,,1905,1916,0,Retirement,
+12,D.C.,1,CA12-01,27 Stat. 434,1893,3,"Smyth, Constantine Joseph",,,1917,1923,0,Death,
+12,D.C.,1,CA12-01,27 Stat. 434,1893,4,"Martin, George Ewing",,,1924,1936,0,Senior status,"Death, 1948"
+12,D.C.,1,CA12-01,27 Stat. 434,1893,5,"Groner, Duncan Lawrence",,,1937,1947,0,Senior status,"Death, 1957"
+12,D.C.,1,CA12-01,27 Stat. 434,1893,6,"Stephens, Harold Montelle",,-0.374,1948,1948,0,Reassignment,
+12,D.C.,2,CA12-02,27 Stat. 434,1893,1,"Morris, Martin Ferdinand",,,1893,1904,0,Retirement,
+12,D.C.,2,CA12-02,27 Stat. 434,1893,2,"McComas, Louis Emory",,,1905,1906,0,Death,
+12,D.C.,2,CA12-02,27 Stat. 434,1893,3,"Van Orsdel, Josiah Alexander",,,1907,1936,0,Death,
+12,D.C.,2,CA12-02,27 Stat. 434,1893,4,"Miller, Justin",,,1937,1944,0,Resignation,
+12,D.C.,2,CA12-02,27 Stat. 434,1893,5,"Prettyman, Elijah Barrett",,-0.371,1945,1961,0,Senior status,"Death, 1971"
+12,D.C.,2,CA12-02,27 Stat. 434,1893,6,"Wright, James Skelly",,-0.472,1962,1985,0,Senior status,"Death, 1988"
+12,D.C.,2,CA12-02,27 Stat. 434,1893,7,"Ginsburg, Douglas Howard",,0.692,1986,2011,0,Senior status,
+12,D.C.,2,CA12-02,27 Stat. 434,1893,8,"Pillard, Cornelia Thayer Livingston",,-0.358,2013,2026,1,,
+12,D.C.,3,CA12-03,27 Stat. 434,1893,1,"Shepard, Seth",,,1893,1904,0,Appointment to Another Judicial Position,
+12,D.C.,3,CA12-03,27 Stat. 434,1893,2,"Duell, Charles Holland",,,1905,1905,0,Resignation,
+12,D.C.,3,CA12-03,27 Stat. 434,1893,3,"Robb, Charles Henry",,,1906,1936,0,Senior status,"Death, 1939"
+12,D.C.,3,CA12-03,27 Stat. 434,1893,4,"Vinson, Frederick Moore",,-0.368,1937,1943,0,Resignation,
+12,D.C.,3,CA12-03,27 Stat. 434,1893,5,"Miller, Wilbur Kingsbury",,-0.371,1945,1964,0,Senior status,"Death, 1976"
+12,D.C.,3,CA12-03,27 Stat. 434,1893,6,"Leventhal, Harold",,-0.337,1965,1979,0,Death,
+12,D.C.,3,CA12-03,27 Stat. 434,1893,7,"Ginsburg, Ruth Bader",,-0.504,1980,1993,0,Appointment to Another Judicial Position,
+12,D.C.,3,CA12-03,27 Stat. 434,1893,8,"Tatel, David S.",MD,-0.4025,1994,2021,0,Senior status,"Retirement, 2024"
+12,D.C.,3,CA12-03,27 Stat. 434,1893,9,"Childs, Julianna Michelle",,-0.32,2022,2026,1,,
+12,D.C.,4,CA12-04,46 Stat. 785,1931,1,"Hitz, William",,,1931,1934,0,Death,
+12,D.C.,4,CA12-04,46 Stat. 785,1931,2,"Stephens, Harold Montelle",,-0.374,1935,1947,0,Appointment to Another Judicial Position,
+12,D.C.,4,CA12-04,46 Stat. 785,1931,3,"Proctor, James McPherson",,-0.374,1948,1953,0,Death,
+12,D.C.,4,CA12-04,46 Stat. 785,1931,4,"Danaher, John Anthony",,0.281,1954,1968,0,Senior status,"Death, 1990"
+12,D.C.,4,CA12-04,46 Stat. 785,1931,5,"Robb, Roger",,0.552,1969,1981,0,Senior status,"Death, 1985"
+12,D.C.,4,CA12-04,46 Stat. 785,1931,6,"Scalia, Antonin",,0.692,1982,1986,0,Appointment to Another Judicial Position,
+12,D.C.,4,CA12-04,46 Stat. 785,1931,7,"Sentelle, David Bryan",,0.692,1987,2013,0,Senior status,
+12,D.C.,4,CA12-04,46 Stat. 785,1931,8,"Wilkins, Robert Leon",,-0.358,2014,2026,1,,
+12,D.C.,5,CA12-05,46 Stat. 785,1931,1,"Groner, Duncan Lawrence",,,1931,1936,0,Appointment to Another Judicial Position,
+12,D.C.,5,CA12-05,46 Stat. 785,1931,2,"Edgerton, Henry White",,-0.368,1937,1962,0,Senior status,"Death, 1970"
+12,D.C.,5,CA12-05,46 Stat. 785,1931,3,"McGowan, Carl E.",,-0.4045,1963,1981,0,Senior status,"Death, 1987"
+12,D.C.,5,CA12-05,46 Stat. 785,1931,4,"Bork, Robert Heron",,0.692,1982,1988,0,Resignation,
+12,D.C.,5,CA12-05,46 Stat. 785,1931,5,"Thomas, Clarence",,0.557,1990,1991,0,Appointment to Another Judicial Position,
+12,D.C.,5,CA12-05,46 Stat. 785,1931,6,"Rogers, Judith Ann Wilson",,-0.438,1994,2022,0,Senior status,
+12,D.C.,5,CA12-05,46 Stat. 785,1931,7,"Garcia, Bradley Nelson",,,2023,2026,1,,
+12,D.C.,6,CA12-06,52 Stat. 584,1939,1,"Rutledge, Wiley Blount",,,1939,1942,0,Appointment to Another Judicial Position,
+12,D.C.,6,CA12-06,52 Stat. 584,1939,2,"Arnold, Thurman Wesley",,,1943,1944,0,Resignation,
+12,D.C.,6,CA12-06,52 Stat. 584,1939,3,"Clark, Bennett Champ",,-0.368,1945,1953,0,Death,
+12,D.C.,6,CA12-06,52 Stat. 584,1939,4,"Bastian, Walter Maximillian",,0.281,1954,1964,0,Senior status,"Death, 1975"
+12,D.C.,6,CA12-06,52 Stat. 584,1939,5,"Tamm, Edward Allen",,-0.337,1965,1984,0,Death,
+12,D.C.,6,CA12-06,52 Stat. 584,1939,6,"Buckley, James Lane",,0.692,1985,1996,0,Senior status,"Death, 2023"
+12,D.C.,6,CA12-06,52 Stat. 584,1939,7,"Roberts, John Glover, Jr.",,0.693,2003,2005,0,Appointment to Another Judicial Position,
+12,D.C.,6,CA12-06,52 Stat. 584,1939,8,"Millett, Patricia Ann",,-0.358,2013,2026,1,,
+12,D.C.,7,CA12-07,62 Stat. 869,1948,1,"Stephens, Harold Montelle",,-0.374,1948,1955,0,Death,
+12,D.C.,7,CA12-07,62 Stat. 869,1948,2,"Burger, Warren Earl",,0.281,1956,1969,0,Appointment to Another Judicial Position,
+12,D.C.,7,CA12-07,62 Stat. 869,1948,3,"Wilkey, Malcolm Richard",,0.552,1970,1984,0,Senior status,"Retirement, 1985"
+12,D.C.,7,CA12-07,62 Stat. 869,1948,4,"Williams, Stephen Fain",,0.692,1986,2001,0,Senior status,"Death, 2020"
+12,D.C.,7,CA12-07,62 Stat. 869,1948,5,"Brown, Janice Rogers",CA,0.693,2005,2016,0,Retirement,
+12,D.C.,7,CA12-07,62 Stat. 869,1948,6,"Katsas, Gregory George",,,2017,2026,1,,
+12,D.C.,8,CA12-08,63 Stat. 493,1950,1,"Bazelon, David L.",,-0.374,1950,1979,0,Senior status,"Death, 1993"
+12,D.C.,8,CA12-08,63 Stat. 493,1950,2,"Edwards, Harry Thomas",,-0.504,1980,2005,0,Senior status,
+12,D.C.,9,CA12-09,63 Stat. 493,1950,1,"Fahy, Charles",,-0.374,1950,1967,0,Senior status,"Death, 1979"
+12,D.C.,9,CA12-09,63 Stat. 493,1950,2,"MacKinnon, George Edward",,0.552,1969,1982,0,Senior status,"Death, 1995"
+12,D.C.,9,CA12-09,63 Stat. 493,1950,3,"Starr, Kenneth Winston",,0.692,1983,1989,0,Resignation,
+12,D.C.,9,CA12-09,63 Stat. 493,1950,4,"Henderson, Karen LeCraft",SC,0.391,1990,2026,1,,
+12,D.C.,10,CA12-10,63 Stat. 493,1950,1,"Washington, George Thomas",,-0.374,1950,1965,0,Senior status,"Death, 1971"
+12,D.C.,10,CA12-10,63 Stat. 493,1950,2,"Robinson, Spottswood William III",,-0.337,1966,1989,0,Senior status,"Death, 1998"
+12,D.C.,10,CA12-10,63 Stat. 493,1950,3,"Randolph, Arthur Raymond",MD,0.557,1990,2008,0,Senior status,
+12,D.C.,10,CA12-10,63 Stat. 493,1950,4,"Srinivasan, Srikanth",,-0.358,2013,2026,1,,
+12,D.C.,11,CA12-11,92 Stat. 1629,1979,1,"Wald, Patricia McGowan",,-0.504,1979,1999,0,Retirement,
+12,D.C.,11,CA12-11,92 Stat. 1629,1979,2,"Griffith, Thomas Beall",,0.693,2005,2019,0,Retirement,
+12,D.C.,11,CA12-11,92 Stat. 1629,1979,3,"Walker, Justin Reed",,0.403,2020,2026,1,,
+12,D.C.,12,CA12-12,92 Stat. 1629,1979,1,"Mikva, Abner Joseph",,-0.504,1979,1994,0,Retirement,
+12,D.C.,12,CA12-12,92 Stat. 1629,1979,2,"Garland, Merrick B.",,-0.438,1997,2020,0,Retirement,
+12,D.C.,12,CA12-12,92 Stat. 1629,1979,3,"Jackson, Ketanji Brown",,-0.32,2021,2021,0,Appointment to Another Judicial Position,
+12,D.C.,12,CA12-12,92 Stat. 1629,1979,4,"Pan, Florence Y.",,-0.32,2022,2026,1,,
+12,D.C.,13,CA12-13,98 Stat. 333,1985,1,"Silberman, Laurence Hirsch",,0.692,1985,2000,0,Senior status,"Death, 2022"
+12,D.C.,13,CA12-13,98 Stat. 333,1985,2,"Kavanaugh, Brett M.",,0.693,2006,2018,0,Appointment to Another Judicial Position,
+12,D.C.,13,CA12-13,98 Stat. 333,1985,3,"Rao, Neomi Jehangir",,,2019,2026,1,,

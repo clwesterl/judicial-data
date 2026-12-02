@@ -1,0 +1,48 @@
+circuit,circuit_name,seat_no,seat_id,creating_statute,seat_first_year,occupancy,judge_name,state,jcs,year_from,year_to,still_sitting,left_seat_by,left_bench_by
+10,Tenth,1,CA10-01,45 Stat. 1346,1929,1,"Lewis, Robert E.",,,1929,1939,0,Senior status,"Death, 1941"
+10,Tenth,1,CA10-01,45 Stat. 1346,1929,2,"Murrah, Alfred Paul",OK,-0.1875,1940,1970,0,Senior status,"Death, 1975"
+10,Tenth,1,CA10-01,45 Stat. 1346,1929,3,"Doyle, William Edward",CO,0.3385,1971,1984,0,Senior status,"Death, 1986"
+10,Tenth,1,CA10-01,45 Stat. 1346,1929,4,"Ebel, David M.",CO,0.508,1988,2005,0,Senior status,
+10,Tenth,1,CA10-01,45 Stat. 1346,1929,5,"Gorsuch, Neil M.",CO,0.572,2006,2016,0,Appointment to Another Judicial Position,
+10,Tenth,1,CA10-01,45 Stat. 1346,1929,6,"Eid, Allison Hartwell",CO,0.444,2017,2026,1,,
+10,Tenth,2,CA10-02,45 Stat. 1346,1929,1,"Cotteral, John Hazelton",,,1929,1932,0,Death,
+10,Tenth,2,CA10-02,45 Stat. 1346,1929,2,"Bratton, Sam Gilbert",NM,-0.2045,1933,1961,0,Senior status,"Death, 1963"
+10,Tenth,2,CA10-02,45 Stat. 1346,1929,3,"Seth, Oliver",NM,-0.2035,1962,1984,0,Senior status,"Death, 1996"
+10,Tenth,2,CA10-02,45 Stat. 1346,1929,4,"Baldock, Bobby Ray",NM,0.257,1985,2000,0,Senior status,
+10,Tenth,2,CA10-02,45 Stat. 1346,1929,5,"Hartz, Harris L.",NM,0.257,2001,2026,1,,
+10,Tenth,3,CA10-03,45 Stat. 1346,1929,1,"Phillips, Orie Leon",NM,0.227,1929,1955,0,Senior status,"Death, 1974"
+10,Tenth,3,CA10-03,45 Stat. 1346,1929,2,"Lewis, David Thomas",UT,0.3795,1956,1976,0,Senior status,"Death, 1983"
+10,Tenth,3,CA10-03,45 Stat. 1346,1929,3,"McKay, Monroe G.",UT,-0.504,1977,1993,0,Senior status,"Death, 2020"
+10,Tenth,3,CA10-03,45 Stat. 1346,1929,4,"Murphy, Michael R.",UT,-0.438,1995,2012,0,Senior status,
+10,Tenth,3,CA10-03,45 Stat. 1346,1929,5,"McHugh, Carolyn Baldwin",UT,-0.358,2014,2026,1,,
+10,Tenth,4,CA10-04,45 Stat. 1346,1929,1,"McDermott, George Thomas",,,1929,1936,0,Death,
+10,Tenth,4,CA10-04,45 Stat. 1346,1929,2,"Williams, Robert Lee",,,1937,1938,0,Senior status,"Death, 1948"
+10,Tenth,4,CA10-04,45 Stat. 1346,1929,3,"Huxman, Walter August",KS,-0.368,1939,1956,0,Senior status,"Death, 1972"
+10,Tenth,4,CA10-04,45 Stat. 1346,1929,4,"Breitenstein, Jean Sala",CO,0.308,1957,1969,0,Senior status,"Death, 1986"
+10,Tenth,4,CA10-04,45 Stat. 1346,1929,5,"McWilliams, Robert Hugh, Jr.",CO,0.3385,1970,1984,0,Senior status,"Death, 2013"
+10,Tenth,4,CA10-04,45 Stat. 1346,1929,6,"Porfilio, John Carbone",,,1985,1999,0,Senior status,
+10,Tenth,4,CA10-04,45 Stat. 1346,1929,7,"Tymkovich, Timothy M.",CO,0.401,2003,2026,1,,
+10,Tenth,5,CA10-05,63 Stat. 493,1949,1,"Pickett, John Coleman",WY,-0.2005,1949,1965,0,Senior status,"Death, 1983"
+10,Tenth,5,CA10-05,63 Stat. 493,1949,2,"Hickey, John Joseph",WY,-0.24,1966,1970,0,Death,
+10,Tenth,5,CA10-05,63 Stat. 493,1949,3,"Barrett, James Emmett",WY,0.489,1971,1987,0,Senior status,"Death, 2011"
+10,Tenth,5,CA10-05,63 Stat. 493,1949,4,"Brorby, Wade",WY,0.4485,1988,2001,0,Senior status,
+10,Tenth,5,CA10-05,63 Stat. 493,1949,5,"O'Brien, Terrence L.",WY,0.4955,2002,2012,0,Senior status,
+10,Tenth,5,CA10-05,63 Stat. 493,1949,6,"Phillips, Gregory Alan",WY,-0.358,2013,2026,1,,
+10,Tenth,6,CA10-06,75 Stat. 80,1961,1,"Hill, Delmas Carl",KS,-0.472,1961,1976,0,Senior status,"Death, 1989"
+10,Tenth,6,CA10-06,75 Stat. 80,1961,2,"Logan, James Kenneth",KS,-0.504,1977,1994,0,Senior status,"Retirement, 1998"
+10,Tenth,6,CA10-06,75 Stat. 80,1961,3,"Briscoe, Mary Beck",KS,-0.438,1995,2021,0,Senior status,
+10,Tenth,6,CA10-06,75 Stat. 80,1961,4,"Federico, Richard Edward Neel",KS,-0.32,2023,2026,1,,
+10,Tenth,7,CA10-07,82 Stat. 184,1968,1,"Holloway, William Judson, Jr.",OK,-0.332,1968,1992,0,Senior status,"Death, 2014"
+10,Tenth,7,CA10-07,82 Stat. 184,1968,2,"Henry, Robert Harlan",OK,-0.142,1994,2010,0,Resignation,
+10,Tenth,7,CA10-07,82 Stat. 184,1968,3,"Bacharach, Robert Edwin",OK,-0.358,2013,2026,1,,
+10,Tenth,8,CA10-08,92 Stat. 1629,1979,1,"Seymour, Stephanie Kulp",OK,-0.142,1979,2005,0,Senior status,
+10,Tenth,8,CA10-08,92 Stat. 1629,1979,2,"Holmes, Jerome A.",OK,0.667,2006,2026,1,,
+10,Tenth,9,CA10-09,98 Stat. 333,1985,1,"Anderson, Stephen Hale",UT,0.4385,1985,2000,0,Senior status,
+10,Tenth,9,CA10-09,98 Stat. 333,1985,2,"McConnell, Michael W.",UT,0.3565,2002,2009,0,Resignation,
+10,Tenth,9,CA10-09,98 Stat. 333,1985,3,"Matheson, Scott Milne, Jr.",UT,-0.358,2010,2026,1,,
+10,Tenth,10,CA10-10,98 Stat. 333,1985,1,"Tacha, Deanell Reece",KS,0.261,1985,2011,0,Senior status,"Retirement, 2011"
+10,Tenth,10,CA10-10,98 Stat. 333,1985,2,"Moritz, Nancy Louise",KS,-0.358,2014,2026,1,,
+10,Tenth,11,CA10-11,104 Stat. 5089,1992,1,"Kelly, Paul Joseph, Jr.",NM,0.257,1992,2017,0,Senior status,
+10,Tenth,11,CA10-11,104 Stat. 5089,1992,2,"Carson, Joel McElroy III",NM,0.403,2018,2026,1,,
+10,Tenth,12,CA10-12,104 Stat. 5089,1995,1,"Lucero, Carlos F.",CO,-0.141,1995,2020,0,Senior status,
+10,Tenth,12,CA10-12,104 Stat. 5089,1995,2,"Rossman, Veronica Sophia",CO,-0.236,2021,2026,1,,

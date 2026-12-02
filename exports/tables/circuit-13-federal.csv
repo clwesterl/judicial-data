@@ -1,0 +1,37 @@
+circuit,circuit_name,seat_no,seat_id,creating_statute,seat_first_year,occupancy,judge_name,state,jcs,year_from,year_to,still_sitting,left_seat_by,left_bench_by
+13,Federal,1,CA13-01,96 Stat. 25,1982,1,"Baldwin, Phillip Benjamin",,,1982,1986,0,Senior status,"Retirement, 1991"
+13,Federal,1,CA13-01,96 Stat. 25,1982,2,"Michel, Paul Redmond",,0.692,1988,2010,0,Retirement,
+13,Federal,1,CA13-01,96 Stat. 25,1982,3,"Taranto, Richard Gary",,-0.358,2013,2026,1,,
+13,Federal,2,CA13-02,96 Stat. 25,1982,1,"Markey, Howard Thomas",,0.692,1982,1991,0,Retirement,
+13,Federal,2,CA13-02,96 Stat. 25,1982,2,"Bryson, William Curtis",,-0.438,1994,2012,0,Senior status,
+13,Federal,2,CA13-02,96 Stat. 25,1982,3,"Hughes, Todd Michael",,-0.358,2013,2026,1,,
+13,Federal,3,CA13-03,96 Stat. 25,1982,1,"Nies, Helen Wilson",,,1982,1995,0,Senior status,"Death, 1996"
+13,Federal,3,CA13-03,96 Stat. 25,1982,2,"Gajarsa, Arthur J.",,-0.438,1997,2010,0,Senior status,"Retirement, 2012"
+13,Federal,3,CA13-03,96 Stat. 25,1982,3,"Wallach, Evan Jonathan",,-0.358,2011,2020,0,Senior status,
+13,Federal,3,CA13-03,96 Stat. 25,1982,4,"Cunningham, Tiffany Patrice",,-0.32,2021,2026,1,,
+13,Federal,4,CA13-04,96 Stat. 25,1982,1,"Rich, Giles Sutherland",,0.692,1982,1998,0,Death,
+13,Federal,4,CA13-04,96 Stat. 25,1982,2,"Linn, Richard",,-0.438,1999,2012,0,Senior status,
+13,Federal,4,CA13-04,96 Stat. 25,1982,3,"Chen, Raymond T.",,-0.358,2013,2026,1,,
+13,Federal,5,CA13-05,96 Stat. 25,1982,1,"Miller, Jack Richard",,,1982,1984,0,Senior status,"Death, 1994"
+13,Federal,5,CA13-05,96 Stat. 25,1982,2,"Archer, Glenn Leroy, Jr.",,,1985,1997,0,Senior status,"Death, 2011"
+13,Federal,5,CA13-05,96 Stat. 25,1982,3,"Dyk, Timothy B.",,-0.438,2000,2026,1,,
+13,Federal,6,CA13-06,96 Stat. 25,1982,1,"Friedman, Daniel Mortimer",,,1982,1989,0,Senior status,"Death, 2011"
+13,Federal,6,CA13-06,96 Stat. 25,1982,2,"Lourie, Alan David",,0.557,1990,2026,1,,
+13,Federal,7,CA13-07,96 Stat. 25,1982,1,"Bennett, Marion Tinsley",,,1982,1986,0,Senior status,"Death, 2000"
+13,Federal,7,CA13-07,96 Stat. 25,1982,2,"Mayer, Haldane Robert",,0.692,1987,2010,0,Senior status,
+13,Federal,7,CA13-07,96 Stat. 25,1982,3,"Reyna, Jimmie V.",,-0.358,2011,2026,1,,
+13,Federal,8,CA13-08,96 Stat. 25,1982,1,"Kashiwa, Shiro",,,1982,1986,0,Retirement,
+13,Federal,8,CA13-08,96 Stat. 25,1982,2,"Plager, S. Jay",,0.557,1989,2000,0,Senior status,
+13,Federal,8,CA13-08,96 Stat. 25,1982,3,"Prost, Sharon",,0.693,2001,2026,1,,
+13,Federal,9,CA13-09,96 Stat. 25,1982,1,"Nichols, Philip, Jr.",,,1982,1983,0,Senior status,"Death, 1990"
+13,Federal,9,CA13-09,96 Stat. 25,1982,2,"Newman, Pauline",,0.692,1984,2026,1,,
+13,Federal,10,CA13-10,96 Stat. 25,1982,1,"Smith, Edward Samuel",,,1982,1989,0,Senior status,"Death, 2001"
+13,Federal,10,CA13-10,96 Stat. 25,1982,2,"Schall, Alvin Anthony",,0.557,1992,2009,0,Senior status,
+13,Federal,10,CA13-10,96 Stat. 25,1982,3,"O'Malley, Kathleen McDonald",,-0.358,2010,2021,0,Retirement,
+13,Federal,10,CA13-10,96 Stat. 25,1982,4,"Stark, Leonard Philip",,,2022,2026,1,,
+13,Federal,11,CA13-11,96 Stat. 25,1982,1,"Davis, Oscar Hirsh",,,1982,1988,0,Death,
+13,Federal,11,CA13-11,96 Stat. 25,1982,2,"Clevenger, Raymond Charles III",,0.557,1990,2005,0,Senior status,"Retirement, 2026"
+13,Federal,11,CA13-11,96 Stat. 25,1982,3,"Moore, Kimberly Ann",,0.693,2006,2026,1,,
+13,Federal,12,CA13-12,96 Stat. 25,1984,1,"Bissell, Jean Galloway",,,1984,1989,0,Death,
+13,Federal,12,CA13-12,96 Stat. 25,1984,2,"Rader, Randall Ray",,0.557,1990,2014,0,Retirement,
+13,Federal,12,CA13-12,96 Stat. 25,1984,3,"Stoll, Kara Farnandez",,-0.358,2015,2026,1,,

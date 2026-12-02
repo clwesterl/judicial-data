@@ -1,0 +1,84 @@
+circuit,circuit_name,seat_no,seat_id,creating_statute,seat_first_year,occupancy,judge_name,state,jcs,year_from,year_to,still_sitting,left_seat_by,left_bench_by
+2,Second,1,CA02-01,26 Stat. 826,1891,1,"Wallace, William James",,,1891,1906,0,Retirement,
+2,Second,1,CA02-01,26 Stat. 826,1891,2,"Ward, Henry Galbraith",,,1907,1920,0,Senior status,"Retirement, 1924"
+2,Second,1,CA02-01,26 Stat. 826,1891,3,"Mayer, Julius Marshuetz",,,1921,1923,0,Resignation,
+2,Second,1,CA02-01,26 Stat. 826,1891,4,"Hand, Learned",NY,0.434,1924,1950,0,Senior status,"Death, 1961"
+2,Second,1,CA02-01,26 Stat. 826,1891,5,"Medina, Harold Raymond",NY,-0.658,1951,1958,0,Senior status,"Retirement, 1980"
+2,Second,1,CA02-01,26 Stat. 826,1891,6,"Friendly, Henry Jacob",NY,0.0035,1959,1973,0,Senior status,"Death, 1986"
+2,Second,1,CA02-01,26 Stat. 826,1891,7,"Van Graafeiland, Ellsworth Alfred",NY,-0.124,1974,1984,0,Senior status,"Death, 2004"
+2,Second,1,CA02-01,26 Stat. 826,1891,8,"Altimari, Frank X.",NY,0.182,1985,1996,0,Senior status,"Death, 1998"
+2,Second,1,CA02-01,26 Stat. 826,1891,9,"Pooler, Rosemary S.",NY,-0.301,1998,2021,0,Senior status,"Death, 2023"
+2,Second,1,CA02-01,26 Stat. 826,1891,10,"Nathan, Alison Julie",NY,-0.412,2022,2026,1,,
+2,Second,2,CA02-02,26 Stat. 826,1891,1,"Lacombe, Emile Henry",,,1891,1915,0,Retirement,
+2,Second,2,CA02-02,26 Stat. 826,1891,2,"Hough, Charles Merrill",,,1916,1927,0,Death,
+2,Second,2,CA02-02,26 Stat. 826,1891,3,"Hand, Augustus Noble",NY,0.396,1928,1953,0,Senior status,"Death, 1954"
+2,Second,2,CA02-02,26 Stat. 826,1891,4,"Harlan, John Marshall",NY,0.043,1954,1954,0,Appointment to Another Judicial Position,
+2,Second,2,CA02-02,26 Stat. 826,1891,5,"Lumbard, Joseph Edward",NY,0.043,1955,1970,0,Senior status,"Death, 1999"
+2,Second,2,CA02-02,26 Stat. 826,1891,6,"Mulligan, William Hughes",NY,-0.124,1971,1980,0,Resignation,
+2,Second,2,CA02-02,26 Stat. 826,1891,7,"Cardamone, Richard J.",NY,0.182,1981,1993,0,Senior status,"Death, 2015"
+2,Second,2,CA02-02,26 Stat. 826,1891,8,"Cabranes, José Alberto",CT,-0.2665,1994,2022,0,Senior status,
+2,Second,2,CA02-02,26 Stat. 826,1891,9,"Kahn, Maria Araujo",CT,-0.354,2023,2026,1,,
+2,Second,3,CA02-03,26 Stat. 826,1892,1,"Shipman, Nathaniel",,,1892,1901,0,Retirement,
+2,Second,3,CA02-03,26 Stat. 826,1892,2,"Townsend, William Kneeland",,,1902,1906,0,Death,
+2,Second,3,CA02-03,26 Stat. 826,1892,3,"Noyes, Walter Chadwick",,,1907,1912,0,Resignation,
+2,Second,3,CA02-03,26 Stat. 826,1892,4,"Rogers, Henry Wade",,,1913,1925,0,Death,
+2,Second,3,CA02-03,26 Stat. 826,1892,5,"Swan, Thomas Walter",CT,0.4045,1926,1953,0,Senior status,"Death, 1975"
+2,Second,3,CA02-03,26 Stat. 826,1892,6,"Hincks, Carroll Clark",CT,0.233,1954,1959,0,Senior status,"Death, 1964"
+2,Second,3,CA02-03,26 Stat. 826,1892,7,"Smith, John Joseph",CT,0.28,1960,1971,0,Senior status,"Death, 1980"
+2,Second,3,CA02-03,26 Stat. 826,1892,8,"Meskill, Thomas Joseph",CT,0.072,1975,1993,0,Senior status,"Death, 2007"
+2,Second,3,CA02-03,26 Stat. 826,1892,9,"Calabresi, Guido",CT,-0.2665,1994,2009,0,Senior status,
+2,Second,3,CA02-03,26 Stat. 826,1892,10,"Droney, Christopher Fitzgerald",CT,-0.3205,2011,2018,0,Senior status,"Retirement, 2020"
+2,Second,3,CA02-03,26 Stat. 826,1892,11,"Nardini, William Joseph",CT,0.403,2019,2026,1,,
+2,Second,4,CA02-04,32 Stat. 106,1902,1,"Coxe, Alfred Conkling, Sr.",,,1902,1917,0,Retirement,
+2,Second,4,CA02-04,32 Stat. 106,1902,2,"Manton, Martin Thomas",,,1918,1938,0,Resignation,
+2,Second,4,CA02-04,32 Stat. 106,1902,3,"Patterson, Robert Porter, Sr.",,,1939,1940,0,Resignation,
+2,Second,4,CA02-04,32 Stat. 106,1902,4,"Frank, Jerome New",NY,-0.452,1941,1957,0,Death,
+2,Second,4,CA02-04,32 Stat. 106,1902,5,"Moore, Leonard Page",NY,-0.0405,1958,1970,0,Senior status,"Death, 1982"
+2,Second,4,CA02-04,32 Stat. 106,1902,6,"Mansfield, Walter Roe",NY,-0.124,1971,1980,0,Senior status,"Death, 1987"
+2,Second,4,CA02-04,32 Stat. 106,1902,7,"Winter, Ralph K., Jr.",CT,0.072,1981,2000,0,Senior status,"Death, 2020"
+2,Second,4,CA02-04,32 Stat. 106,1902,8,"Parker, Barrington Daniels, Jr.",NY,0.693,2001,2009,0,Senior status,
+2,Second,4,CA02-04,32 Stat. 106,1902,9,"Carney, Susan Laura",MA,-0.352,2011,2021,0,Senior status,
+2,Second,4,CA02-04,32 Stat. 106,1902,10,"Merriam, Sarah Ann Leilani",CT,-0.354,2022,2026,1,,
+2,Second,5,CA02-05,36 Stat. 539,1910,1,"Knapp, Martin Augustine",,,1910,1916,0,Reassignment,
+2,Second,6,CA02-06,36 Stat. 539,1929,1,"Mack, Julian William",,,1929,1940,0,Senior status,"Death, 1943"
+2,Second,7,CA02-07,45 Stat. 1081,1929,1,"Chase, Harrie Brigham",VT,0.513,1929,1954,0,Senior status,"Death, 1969"
+2,Second,7,CA02-07,45 Stat. 1081,1929,2,"Waterman, Sterry Robinson",VT,0.1185,1955,1970,0,Senior status,"Death, 1984"
+2,Second,7,CA02-07,45 Stat. 1081,1929,3,"Oakes, James Lowell",VT,0.0957,1971,1992,0,Senior status,"Death, 2007"
+2,Second,7,CA02-07,45 Stat. 1081,1929,4,"Parker, Fred I.",VT,-0.36,1994,2003,0,Death,
+2,Second,7,CA02-07,45 Stat. 1081,1929,5,"Hall, Peter W.",VT,0.693,2004,2020,0,Senior status,"Death, 2021"
+2,Second,7,CA02-07,45 Stat. 1081,1929,6,"Robinson, Beth",VT,-0.36,2021,2026,1,,
+2,Second,8,CA02-08,52 Stat. 584,1939,1,"Clark, Charles Edward",CT,-0.156,1939,1963,0,Death,
+2,Second,8,CA02-08,52 Stat. 584,1939,2,"Anderson, Robert Palmer",CT,-0.2645,1964,1970,0,Senior status,"Death, 1978"
+2,Second,8,CA02-08,52 Stat. 584,1939,3,"Timbers, William Homer",CT,0.072,1971,1981,0,Senior status,"Death, 1994"
+2,Second,8,CA02-08,52 Stat. 584,1939,4,"Pratt, George Cheney",NY,0.182,1982,1992,0,Senior status,"Retirement, 1995"
+2,Second,8,CA02-08,52 Stat. 584,1939,5,"Leval, Pierre Nelson",NY,-0.301,1993,2002,0,Senior status,
+2,Second,8,CA02-08,52 Stat. 584,1939,6,"Wesley, Richard C.",NY,0.693,2003,2016,0,Senior status,
+2,Second,8,CA02-08,52 Stat. 584,1939,7,"Sullivan, Richard Joseph",NY,0.403,2018,2026,1,,
+2,Second,9,CA02-09,75 Stat. 80,1961,1,"Kaufman, Irving Robert",NY,-0.472,1961,1987,0,Senior status,"Death, 1992"
+2,Second,9,CA02-09,75 Stat. 80,1961,2,"Walker, John Mercer, Jr.",NY,0.182,1989,2006,0,Senior status,
+2,Second,9,CA02-09,75 Stat. 80,1961,3,"Livingston, Debra Ann",NY,0.693,2007,2025,0,Senior status,
+2,Second,9,CA02-09,75 Stat. 80,1961,4,"Schwartz, Matthew Alexander",,,2026,2026,1,,
+2,Second,10,CA02-10,75 Stat. 80,1962,1,"Hays, Paul Raymond",NY,-0.472,1962,1973,0,Senior status,"Death, 1980"
+2,Second,10,CA02-10,75 Stat. 80,1962,2,"Gurfein, Murray Irwin",NY,-0.124,1974,1979,0,Death,
+2,Second,10,CA02-10,75 Stat. 80,1962,3,"Pierce, Lawrence Warren",NY,0.182,1981,1989,0,Senior status,"Retirement, 1995"
+2,Second,10,CA02-10,75 Stat. 80,1962,4,"McLaughlin, Joseph Michael",NY,0.182,1990,1997,0,Senior status,"Death, 2013"
+2,Second,10,CA02-10,75 Stat. 80,1962,5,"Straub, Chester J.",NY,-0.301,1998,2008,0,Senior status,"Death, 2024"
+2,Second,10,CA02-10,75 Stat. 80,1962,6,"Lynch, Gerard E.",NY,-0.397,2009,2016,0,Senior status,
+2,Second,10,CA02-10,75 Stat. 80,1962,7,"Park, Michael Hun",NY,0.403,2019,2026,1,,
+2,Second,11,CA02-11,75 Stat. 80,1962,1,"Marshall, Thurgood",NY,-0.472,1962,1965,0,Resignation,
+2,Second,11,CA02-11,75 Stat. 80,1962,2,"Feinberg, Wilfred",NY,-0.472,1966,1991,0,Senior status,"Death, 2014"
+2,Second,11,CA02-11,75 Stat. 80,1962,3,"Jacobs, Dennis G.",NY,0.182,1992,2018,0,Senior status,
+2,Second,11,CA02-11,75 Stat. 80,1962,4,"Menashi, Steven James",NY,0.403,2019,2026,1,,
+2,Second,12,CA02-12,92 Stat. 1629,1979,1,"Newman, Jon Ormond",CT,-0.313,1979,1997,0,Senior status,
+2,Second,12,CA02-12,92 Stat. 1629,1979,2,"Katzmann, Robert A.",NY,-0.328,1999,2020,0,Senior status,"Death, 2021"
+2,Second,12,CA02-12,92 Stat. 1629,1979,3,"Lee, Eunice Cheryl",NY,-0.412,2021,2026,1,,
+2,Second,13,CA02-13,92 Stat. 1629,1979,1,"Kearse, Amalya Lyle",NY,-0.301,1979,2001,0,Senior status,
+2,Second,13,CA02-13,92 Stat. 1629,1979,2,"Raggi, Reena",NJ,0.693,2002,2018,0,Senior status,
+2,Second,13,CA02-13,92 Stat. 1629,1979,3,"Bianco, Joseph Frank",NY,0.403,2019,2026,1,,
+2,Second,14,CA02-14,98 Stat. 333,1985,1,"Miner, Roger Jeffrey",NY,0.182,1985,1997,0,Senior status,"Death, 2012"
+2,Second,14,CA02-14,98 Stat. 333,1985,2,"Sack, Robert David",NY,-0.301,1998,2009,0,Senior status,
+2,Second,14,CA02-14,98 Stat. 333,1985,3,"Chin, Denny",NY,-0.397,2010,2020,0,Senior status,
+2,Second,14,CA02-14,98 Stat. 333,1985,4,"Pérez, Myrna",NY,-0.412,2021,2026,1,,
+2,Second,15,CA02-15,98 Stat. 333,1986,1,"Mahoney, John Daniel",NY,0.182,1986,1996,0,Death,
+2,Second,15,CA02-15,98 Stat. 333,1986,2,"Sotomayor, Sonia",NY,-0.301,1998,2009,0,Appointment to Another Judicial Position,
+2,Second,15,CA02-15,98 Stat. 333,1986,3,"Lohier, Raymond Joseph, Jr.",NY,-0.397,2010,2026,1,,

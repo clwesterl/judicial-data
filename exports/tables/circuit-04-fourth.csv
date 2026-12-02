@@ -1,0 +1,58 @@
+circuit,circuit_name,seat_no,seat_id,creating_statute,seat_first_year,occupancy,judge_name,state,jcs,year_from,year_to,still_sitting,left_seat_by,left_bench_by
+4,Fourth,1,CA04-01,26 Stat. 826,1891,1,"Bond, Hugh Lennox",,,1891,1892,0,Death,
+4,Fourth,1,CA04-01,26 Stat. 826,1891,2,"Simonton, Charles Henry",,,1893,1903,0,Death,
+4,Fourth,1,CA04-01,26 Stat. 826,1891,3,"Pritchard, Jeter Connelly",,,1904,1920,0,Death,
+4,Fourth,1,CA04-01,26 Stat. 826,1891,4,"Waddill, Edmund, Jr.",,,1921,1931,0,Death,
+4,Fourth,1,CA04-01,26 Stat. 826,1891,5,"Soper, Morris Ames",MD,0.472,1932,1955,0,Senior status,"Death, 1963"
+4,Fourth,1,CA04-01,26 Stat. 826,1891,6,"Sobeloff, Simon E.",MD,0.272,1956,1970,0,Senior status,"Death, 1973"
+4,Fourth,1,CA04-01,26 Stat. 826,1891,7,"Russell, Donald Stuart",SC,0.391,1971,1997,0,Death,
+4,Fourth,1,CA04-01,26 Stat. 826,1891,8,"Traxler, William Byrd, Jr.",SC,-0.293,1998,2017,0,Senior status,
+4,Fourth,1,CA04-01,26 Stat. 826,1891,9,"Quattlebaum, A. Marvin, Jr.",SC,0.5,2018,2026,1,,
+4,Fourth,2,CA04-02,26 Stat. 826,1892,1,"Goff, Nathan",,,1892,1912,0,Resignation,
+4,Fourth,2,CA04-02,26 Stat. 826,1892,2,"Woods, Charles Albert",,,1913,1924,0,Death,
+4,Fourth,2,CA04-02,26 Stat. 826,1892,3,"Parker, John Johnston",,,1925,1958,0,Death,
+4,Fourth,2,CA04-02,26 Stat. 826,1892,4,"Boreman, Herbert Stephenson",WV,0.281,1959,1970,0,Senior status,"Death, 1982"
+4,Fourth,2,CA04-02,26 Stat. 826,1892,5,"Field, John A., Jr.",WV,0.552,1971,1975,0,Senior status,"Death, 1995"
+4,Fourth,2,CA04-02,26 Stat. 826,1892,6,"Hall, Kenneth Keller",WV,0.506,1976,1997,0,Senior status,"Death, 1999"
+4,Fourth,2,CA04-02,26 Stat. 826,1892,7,"King, Robert Bruce",WV,-0.3175,1998,2026,1,,
+4,Fourth,3,CA04-03,36 Stat. 539,1916,1,"Knapp, Martin Augustine",,,1916,1923,0,Death,
+4,Fourth,4,CA04-04,42 Stat. 837,1922,1,"Rose, John Carter",,,1922,1926,0,Death,
+4,Fourth,4,CA04-04,42 Stat. 837,1922,2,"Northcott, Elliott",,,1927,1939,0,Senior status,"Death, 1946"
+4,Fourth,4,CA04-04,42 Stat. 837,1922,3,"Dobie, Armistead Mason",VA,-0.058,1940,1956,0,Senior status,"Death, 1962"
+4,Fourth,4,CA04-04,42 Stat. 837,1922,4,"Haynsworth, Clement Furman, Jr.",SC,0.281,1957,1980,0,Senior status,"Death, 1989"
+4,Fourth,4,CA04-04,42 Stat. 837,1922,5,"Chapman, Robert Foster",SC,0.391,1981,1991,0,Senior status,"Death, 2018"
+4,Fourth,4,CA04-04,42 Stat. 837,1922,6,"Williams, Karen J.",SC,0.391,1992,2009,0,Senior status,"Death, 2013"
+4,Fourth,4,CA04-04,42 Stat. 837,1922,7,"Floyd, Henry Franklin",SC,-0.358,2011,2021,0,Senior status,
+4,Fourth,4,CA04-04,42 Stat. 837,1922,8,"Benjamin, DeAndrea Gist",SC,-0.32,2023,2026,1,,
+4,Fourth,5,CA04-05,75 Stat. 80,1961,1,"Bryan, Albert Vickers",VA,0.133,1961,1971,0,Senior status,"Death, 1984"
+4,Fourth,5,CA04-05,75 Stat. 80,1961,2,"Widener, Hiram Emory, Jr.",VA,0.552,1972,2007,0,Senior status,"Death, 2007"
+4,Fourth,5,CA04-05,75 Stat. 80,1961,3,"Keenan, Barbara Milano",VA,-0.1875,2010,2020,0,Senior status,
+4,Fourth,5,CA04-05,75 Stat. 80,1961,4,"Heytens, Toby Jay",VA,-0.2255,2021,2026,1,,
+4,Fourth,6,CA04-06,75 Stat. 80,1961,1,"Bell, J. Spencer",NC,-0.067,1961,1966,0,Death,
+4,Fourth,6,CA04-06,75 Stat. 80,1961,2,"Butzner, John Decker, Jr.",VA,-0.047,1967,1982,0,Senior status,"Death, 2006"
+4,Fourth,6,CA04-06,75 Stat. 80,1961,3,"Wilkinson, James Harvie III",VA,0.2625,1984,2026,1,,
+4,Fourth,7,CA04-07,80 Stat. 75,1966,1,"Winter, Harrison Lee",MD,-0.3055,1966,1989,0,Senior status,"Death, 1990"
+4,Fourth,7,CA04-07,80 Stat. 75,1966,2,"Niemeyer, Paul Victor",MD,0.557,1990,2026,1,,
+4,Fourth,8,CA04-08,80 Stat. 75,1966,1,"Craven, James Braxton, Jr.",NC,-0.067,1966,1977,0,Death,
+4,Fourth,8,CA04-08,80 Stat. 75,1966,2,"Phillips, James Dickson, Jr.",NC,-0.237,1978,1994,0,Senior status,"Death, 2017"
+4,Fourth,8,CA04-08,80 Stat. 75,1966,3,"Wynn, James Andrew, Jr.",NC,-0.202,2010,2026,1,,
+4,Fourth,9,CA04-09,92 Stat. 1629,1979,1,"Murnaghan, Francis Dominic, Jr.",MD,-0.435,1979,2000,0,Death,
+4,Fourth,9,CA04-09,92 Stat. 1629,1979,2,"Davis, Andre Maurice",MD,-0.345,2009,2013,0,Senior status,"Retirement, 2017"
+4,Fourth,9,CA04-09,92 Stat. 1629,1979,3,"Harris, Pamela Ann",,-0.358,2014,2026,1,,
+4,Fourth,10,CA04-10,92 Stat. 1629,1979,1,"Sprouse, James Marshall",WV,-0.278,1979,1992,0,Senior status,"Retirement, 1995"
+4,Fourth,10,CA04-10,92 Stat. 1629,1979,2,"Michael, M. Blane",WV,-0.3175,1993,2011,0,Death,
+4,Fourth,10,CA04-10,92 Stat. 1629,1979,3,"Thacker, Stephanie Dawn",WV,-0.1915,2012,2026,1,,
+4,Fourth,11,CA04-11,92 Stat. 1629,1980,1,"Ervin, Samuel James III",NC,-0.237,1980,1999,0,Death,
+4,Fourth,11,CA04-11,92 Stat. 1629,1980,2,"Duncan, Allyson Kay",NC,0.363,2003,2018,0,Senior status,"Retirement, 2019"
+4,Fourth,11,CA04-11,92 Stat. 1629,1980,3,"Rushing, Allison Jones",NC,0.415,2019,2026,1,,
+4,Fourth,12,CA04-12,98 Stat. 333,1984,1,"Sneeden, Emory Marlin",SC,0.391,1984,1985,0,Resignation,
+4,Fourth,12,CA04-12,98 Stat. 333,1984,2,"Wilkins, William Walter",SC,0.391,1986,2007,0,Senior status,"Retirement, 2008"
+4,Fourth,12,CA04-12,98 Stat. 333,1984,3,"Diaz, Albert",NC,-0.202,2010,2026,1,,
+4,Fourth,13,CA04-13,104 Stat. 5089,1991,1,"Hamilton, Clyde H.",SC,0.391,1991,1999,0,Senior status,"Death, 2020"
+4,Fourth,13,CA04-13,104 Stat. 5089,1991,2,"Shedd, Dennis W.",SC,0.391,2002,2017,0,Senior status,"Retirement, 2022"
+4,Fourth,13,CA04-13,104 Stat. 5089,1991,3,"Richardson, Julius Ness",SC,0.5,2018,2026,1,,
+4,Fourth,14,CA04-14,104 Stat. 5089,1991,1,"Luttig, J. Michael",VA,0.262,1991,2006,0,Resignation,
+4,Fourth,14,CA04-14,104 Stat. 5089,1991,2,"Agee, G. Steven",VA,0.262,2008,2026,1,,
+4,Fourth,15,CA04-15,104 Stat. 5089,1994,1,"Motz, Diana Jane Gribbon",MD,-0.4025,1994,2022,0,Senior status,
+4,Fourth,15,CA04-15,104 Stat. 5089,1994,2,"Berner, Nicole Gina",,,2024,2026,1,,
+4,Fourth,16,CA04-16,104 Stat. 5089,2001,1,"Gregory, Roger L.",VA,0.3355,2001,2026,1,,

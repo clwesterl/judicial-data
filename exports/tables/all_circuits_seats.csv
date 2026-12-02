@@ -1,0 +1,869 @@
+circuit,circuit_name,seat_no,seat_id,creating_statute,seat_first_year,occupancy,judge_name,state,jcs,year_from,year_to,still_sitting,left_seat_by,left_bench_by
+1,First,1,CA01-01,26 Stat. 826,1891,1,"Colt, LeBaron Bradford",,,1891,1912,0,Resignation,
+1,First,1,CA01-01,26 Stat. 826,1891,2,"Bingham, George Hutchins",,,1913,1938,0,Senior status,"Death, 1949"
+1,First,1,CA01-01,26 Stat. 826,1891,3,"Magruder, Calvert",MA,-0.11,1939,1958,0,Senior status,"Death, 1968"
+1,First,1,CA01-01,26 Stat. 826,1891,4,"Aldrich, Bailey",MA,0.175,1959,1971,0,Senior status,"Death, 2002"
+1,First,1,CA01-01,26 Stat. 826,1891,5,"Campbell, Levin Hicks",MA,-0.1,1972,1991,0,Senior status,
+1,First,1,CA01-01,26 Stat. 826,1891,6,"Boudin, Michael",MA,0.557,1992,2013,0,Senior status,"Retirement, 2021"
+1,First,1,CA01-01,26 Stat. 826,1891,7,"Barron, David Jeremiah",MA,-0.5195,2014,2026,1,,
+1,First,2,CA01-02,26 Stat. 826,1892,1,"Putnam, William LeBaron",,,1892,1916,0,Retirement,
+1,First,2,CA01-02,26 Stat. 826,1892,2,"Johnson, Charles Fletcher",,,1917,1928,0,Senior status,"Death, 1930"
+1,First,2,CA01-02,26 Stat. 826,1892,3,"Wilson, Scott",,,1929,1940,0,Senior status,"Death, 1942"
+1,First,2,CA01-02,26 Stat. 826,1892,4,"Woodbury, Peter",NH,-0.368,1941,1964,0,Senior status,"Death, 1970"
+1,First,2,CA01-02,26 Stat. 826,1892,5,"McEntee, Edward Matthew",RI,-0.294,1965,1976,0,Senior status,"Death, 1981"
+1,First,2,CA01-02,26 Stat. 826,1892,6,"Bownes, Hugh Henry",NH,-0.3545,1977,1989,0,Senior status,"Death, 2003"
+1,First,2,CA01-02,26 Stat. 826,1892,7,"Souter, David Hackett",NH,0.445,1990,1990,0,Appointment to Another Judicial Position,
+1,First,2,CA01-02,26 Stat. 826,1892,8,"Stahl, Norman H.",NH,0.462,1992,2001,0,Senior status,"Death, 2023"
+1,First,2,CA01-02,26 Stat. 826,1892,9,"Howard, Jeffrey R.",NH,0.526,2002,2022,0,Senior status,
+1,First,2,CA01-02,26 Stat. 826,1892,10,"Aframe, Seth Robert",,,2024,2026,1,,
+1,First,3,CA01-03,33 Stat. 611,1905,1,"Lowell, Francis Cabot",,,1905,1910,0,Death,
+1,First,3,CA01-03,33 Stat. 611,1905,2,"Schofield, William",,,1911,1911,0,Death,
+1,First,3,CA01-03,33 Stat. 611,1905,3,"Dodge, Frederic",,,1912,1917,0,Resignation,
+1,First,3,CA01-03,33 Stat. 611,1905,4,"Anderson, George Weston",,,1918,1931,0,Senior status,"Death, 1938"
+1,First,3,CA01-03,33 Stat. 611,1905,5,"Morton, James Madison, Jr.",,,1932,1939,0,Senior status,"Death, 1940"
+1,First,3,CA01-03,33 Stat. 611,1905,6,"Mahoney, John Christopher",RI,-0.2645,1940,1950,0,Senior status,"Death, 1952"
+1,First,3,CA01-03,33 Stat. 611,1905,7,"Hartigan, John Patrick",RI,-0.299,1951,1964,0,Senior status,"Death, 1968"
+1,First,3,CA01-03,33 Stat. 611,1905,8,"Coffin, Frank Morey",ME,-0.379,1965,1988,0,Senior status,"Death, 2009"
+1,First,3,CA01-03,33 Stat. 611,1905,9,"Cyr, Conrad Keefe",ME,0.1,1989,1997,0,Senior status,"Death, 2016"
+1,First,3,CA01-03,33 Stat. 611,1905,10,"Lipez, Kermit Victor",ME,-0.438,1998,2011,0,Senior status,
+1,First,3,CA01-03,33 Stat. 611,1905,11,"Kayatta, William Joseph, Jr.",ME,-0.358,2013,2024,0,Senior status,
+1,First,3,CA01-03,33 Stat. 611,1905,12,"Dunlap, Joshua Dale",,,2025,2026,1,,
+1,First,4,CA01-04,92 Stat. 1629,1980,1,"Breyer, Stephen Gerald",MA,-0.413,1980,1994,0,Appointment to Another Judicial Position,
+1,First,4,CA01-04,92 Stat. 1629,1980,2,"Lynch, Sandra Lea",MA,-0.3975,1995,2022,0,Senior status,
+1,First,4,CA01-04,92 Stat. 1629,1980,3,"Rikelman, Julie",MA,-0.632,2023,2026,1,,
+1,First,5,CA01-05,98 Stat. 333,1984,1,"Torruella, Juan R.",,0.692,1984,2020,0,Death,
+1,First,5,CA01-05,98 Stat. 333,1984,2,"Gelpí, Gustavo Antonio, Jr.",,-0.32,2021,2026,1,,
+1,First,6,CA01-06,98 Stat. 333,1986,1,"Selya, Bruce Marshall",RI,0.084,1986,2006,0,Senior status,"Death, 2025"
+1,First,6,CA01-06,98 Stat. 333,1986,2,"Thompson, Ojetta Rogeriee",RI,-0.361,2010,2021,0,Senior status,
+1,First,6,CA01-06,98 Stat. 333,1986,3,"Montecalvo, Lara Elizabeth",RI,-0.361,2022,2026,1,,
+2,Second,1,CA02-01,26 Stat. 826,1891,1,"Wallace, William James",,,1891,1906,0,Retirement,
+2,Second,1,CA02-01,26 Stat. 826,1891,2,"Ward, Henry Galbraith",,,1907,1920,0,Senior status,"Retirement, 1924"
+2,Second,1,CA02-01,26 Stat. 826,1891,3,"Mayer, Julius Marshuetz",,,1921,1923,0,Resignation,
+2,Second,1,CA02-01,26 Stat. 826,1891,4,"Hand, Learned",NY,0.434,1924,1950,0,Senior status,"Death, 1961"
+2,Second,1,CA02-01,26 Stat. 826,1891,5,"Medina, Harold Raymond",NY,-0.658,1951,1958,0,Senior status,"Retirement, 1980"
+2,Second,1,CA02-01,26 Stat. 826,1891,6,"Friendly, Henry Jacob",NY,0.0035,1959,1973,0,Senior status,"Death, 1986"
+2,Second,1,CA02-01,26 Stat. 826,1891,7,"Van Graafeiland, Ellsworth Alfred",NY,-0.124,1974,1984,0,Senior status,"Death, 2004"
+2,Second,1,CA02-01,26 Stat. 826,1891,8,"Altimari, Frank X.",NY,0.182,1985,1996,0,Senior status,"Death, 1998"
+2,Second,1,CA02-01,26 Stat. 826,1891,9,"Pooler, Rosemary S.",NY,-0.301,1998,2021,0,Senior status,"Death, 2023"
+2,Second,1,CA02-01,26 Stat. 826,1891,10,"Nathan, Alison Julie",NY,-0.412,2022,2026,1,,
+2,Second,2,CA02-02,26 Stat. 826,1891,1,"Lacombe, Emile Henry",,,1891,1915,0,Retirement,
+2,Second,2,CA02-02,26 Stat. 826,1891,2,"Hough, Charles Merrill",,,1916,1927,0,Death,
+2,Second,2,CA02-02,26 Stat. 826,1891,3,"Hand, Augustus Noble",NY,0.396,1928,1953,0,Senior status,"Death, 1954"
+2,Second,2,CA02-02,26 Stat. 826,1891,4,"Harlan, John Marshall",NY,0.043,1954,1954,0,Appointment to Another Judicial Position,
+2,Second,2,CA02-02,26 Stat. 826,1891,5,"Lumbard, Joseph Edward",NY,0.043,1955,1970,0,Senior status,"Death, 1999"
+2,Second,2,CA02-02,26 Stat. 826,1891,6,"Mulligan, William Hughes",NY,-0.124,1971,1980,0,Resignation,
+2,Second,2,CA02-02,26 Stat. 826,1891,7,"Cardamone, Richard J.",NY,0.182,1981,1993,0,Senior status,"Death, 2015"
+2,Second,2,CA02-02,26 Stat. 826,1891,8,"Cabranes, José Alberto",CT,-0.2665,1994,2022,0,Senior status,
+2,Second,2,CA02-02,26 Stat. 826,1891,9,"Kahn, Maria Araujo",CT,-0.354,2023,2026,1,,
+2,Second,3,CA02-03,26 Stat. 826,1892,1,"Shipman, Nathaniel",,,1892,1901,0,Retirement,
+2,Second,3,CA02-03,26 Stat. 826,1892,2,"Townsend, William Kneeland",,,1902,1906,0,Death,
+2,Second,3,CA02-03,26 Stat. 826,1892,3,"Noyes, Walter Chadwick",,,1907,1912,0,Resignation,
+2,Second,3,CA02-03,26 Stat. 826,1892,4,"Rogers, Henry Wade",,,1913,1925,0,Death,
+2,Second,3,CA02-03,26 Stat. 826,1892,5,"Swan, Thomas Walter",CT,0.4045,1926,1953,0,Senior status,"Death, 1975"
+2,Second,3,CA02-03,26 Stat. 826,1892,6,"Hincks, Carroll Clark",CT,0.233,1954,1959,0,Senior status,"Death, 1964"
+2,Second,3,CA02-03,26 Stat. 826,1892,7,"Smith, John Joseph",CT,0.28,1960,1971,0,Senior status,"Death, 1980"
+2,Second,3,CA02-03,26 Stat. 826,1892,8,"Meskill, Thomas Joseph",CT,0.072,1975,1993,0,Senior status,"Death, 2007"
+2,Second,3,CA02-03,26 Stat. 826,1892,9,"Calabresi, Guido",CT,-0.2665,1994,2009,0,Senior status,
+2,Second,3,CA02-03,26 Stat. 826,1892,10,"Droney, Christopher Fitzgerald",CT,-0.3205,2011,2018,0,Senior status,"Retirement, 2020"
+2,Second,3,CA02-03,26 Stat. 826,1892,11,"Nardini, William Joseph",CT,0.403,2019,2026,1,,
+2,Second,4,CA02-04,32 Stat. 106,1902,1,"Coxe, Alfred Conkling, Sr.",,,1902,1917,0,Retirement,
+2,Second,4,CA02-04,32 Stat. 106,1902,2,"Manton, Martin Thomas",,,1918,1938,0,Resignation,
+2,Second,4,CA02-04,32 Stat. 106,1902,3,"Patterson, Robert Porter, Sr.",,,1939,1940,0,Resignation,
+2,Second,4,CA02-04,32 Stat. 106,1902,4,"Frank, Jerome New",NY,-0.452,1941,1957,0,Death,
+2,Second,4,CA02-04,32 Stat. 106,1902,5,"Moore, Leonard Page",NY,-0.0405,1958,1970,0,Senior status,"Death, 1982"
+2,Second,4,CA02-04,32 Stat. 106,1902,6,"Mansfield, Walter Roe",NY,-0.124,1971,1980,0,Senior status,"Death, 1987"
+2,Second,4,CA02-04,32 Stat. 106,1902,7,"Winter, Ralph K., Jr.",CT,0.072,1981,2000,0,Senior status,"Death, 2020"
+2,Second,4,CA02-04,32 Stat. 106,1902,8,"Parker, Barrington Daniels, Jr.",NY,0.693,2001,2009,0,Senior status,
+2,Second,4,CA02-04,32 Stat. 106,1902,9,"Carney, Susan Laura",MA,-0.352,2011,2021,0,Senior status,
+2,Second,4,CA02-04,32 Stat. 106,1902,10,"Merriam, Sarah Ann Leilani",CT,-0.354,2022,2026,1,,
+2,Second,5,CA02-05,36 Stat. 539,1910,1,"Knapp, Martin Augustine",,,1910,1916,0,Reassignment,
+2,Second,6,CA02-06,36 Stat. 539,1929,1,"Mack, Julian William",,,1929,1940,0,Senior status,"Death, 1943"
+2,Second,7,CA02-07,45 Stat. 1081,1929,1,"Chase, Harrie Brigham",VT,0.513,1929,1954,0,Senior status,"Death, 1969"
+2,Second,7,CA02-07,45 Stat. 1081,1929,2,"Waterman, Sterry Robinson",VT,0.1185,1955,1970,0,Senior status,"Death, 1984"
+2,Second,7,CA02-07,45 Stat. 1081,1929,3,"Oakes, James Lowell",VT,0.0957,1971,1992,0,Senior status,"Death, 2007"
+2,Second,7,CA02-07,45 Stat. 1081,1929,4,"Parker, Fred I.",VT,-0.36,1994,2003,0,Death,
+2,Second,7,CA02-07,45 Stat. 1081,1929,5,"Hall, Peter W.",VT,0.693,2004,2020,0,Senior status,"Death, 2021"
+2,Second,7,CA02-07,45 Stat. 1081,1929,6,"Robinson, Beth",VT,-0.36,2021,2026,1,,
+2,Second,8,CA02-08,52 Stat. 584,1939,1,"Clark, Charles Edward",CT,-0.156,1939,1963,0,Death,
+2,Second,8,CA02-08,52 Stat. 584,1939,2,"Anderson, Robert Palmer",CT,-0.2645,1964,1970,0,Senior status,"Death, 1978"
+2,Second,8,CA02-08,52 Stat. 584,1939,3,"Timbers, William Homer",CT,0.072,1971,1981,0,Senior status,"Death, 1994"
+2,Second,8,CA02-08,52 Stat. 584,1939,4,"Pratt, George Cheney",NY,0.182,1982,1992,0,Senior status,"Retirement, 1995"
+2,Second,8,CA02-08,52 Stat. 584,1939,5,"Leval, Pierre Nelson",NY,-0.301,1993,2002,0,Senior status,
+2,Second,8,CA02-08,52 Stat. 584,1939,6,"Wesley, Richard C.",NY,0.693,2003,2016,0,Senior status,
+2,Second,8,CA02-08,52 Stat. 584,1939,7,"Sullivan, Richard Joseph",NY,0.403,2018,2026,1,,
+2,Second,9,CA02-09,75 Stat. 80,1961,1,"Kaufman, Irving Robert",NY,-0.472,1961,1987,0,Senior status,"Death, 1992"
+2,Second,9,CA02-09,75 Stat. 80,1961,2,"Walker, John Mercer, Jr.",NY,0.182,1989,2006,0,Senior status,
+2,Second,9,CA02-09,75 Stat. 80,1961,3,"Livingston, Debra Ann",NY,0.693,2007,2025,0,Senior status,
+2,Second,9,CA02-09,75 Stat. 80,1961,4,"Schwartz, Matthew Alexander",,,2026,2026,1,,
+2,Second,10,CA02-10,75 Stat. 80,1962,1,"Hays, Paul Raymond",NY,-0.472,1962,1973,0,Senior status,"Death, 1980"
+2,Second,10,CA02-10,75 Stat. 80,1962,2,"Gurfein, Murray Irwin",NY,-0.124,1974,1979,0,Death,
+2,Second,10,CA02-10,75 Stat. 80,1962,3,"Pierce, Lawrence Warren",NY,0.182,1981,1989,0,Senior status,"Retirement, 1995"
+2,Second,10,CA02-10,75 Stat. 80,1962,4,"McLaughlin, Joseph Michael",NY,0.182,1990,1997,0,Senior status,"Death, 2013"
+2,Second,10,CA02-10,75 Stat. 80,1962,5,"Straub, Chester J.",NY,-0.301,1998,2008,0,Senior status,"Death, 2024"
+2,Second,10,CA02-10,75 Stat. 80,1962,6,"Lynch, Gerard E.",NY,-0.397,2009,2016,0,Senior status,
+2,Second,10,CA02-10,75 Stat. 80,1962,7,"Park, Michael Hun",NY,0.403,2019,2026,1,,
+2,Second,11,CA02-11,75 Stat. 80,1962,1,"Marshall, Thurgood",NY,-0.472,1962,1965,0,Resignation,
+2,Second,11,CA02-11,75 Stat. 80,1962,2,"Feinberg, Wilfred",NY,-0.472,1966,1991,0,Senior status,"Death, 2014"
+2,Second,11,CA02-11,75 Stat. 80,1962,3,"Jacobs, Dennis G.",NY,0.182,1992,2018,0,Senior status,
+2,Second,11,CA02-11,75 Stat. 80,1962,4,"Menashi, Steven James",NY,0.403,2019,2026,1,,
+2,Second,12,CA02-12,92 Stat. 1629,1979,1,"Newman, Jon Ormond",CT,-0.313,1979,1997,0,Senior status,
+2,Second,12,CA02-12,92 Stat. 1629,1979,2,"Katzmann, Robert A.",NY,-0.328,1999,2020,0,Senior status,"Death, 2021"
+2,Second,12,CA02-12,92 Stat. 1629,1979,3,"Lee, Eunice Cheryl",NY,-0.412,2021,2026,1,,
+2,Second,13,CA02-13,92 Stat. 1629,1979,1,"Kearse, Amalya Lyle",NY,-0.301,1979,2001,0,Senior status,
+2,Second,13,CA02-13,92 Stat. 1629,1979,2,"Raggi, Reena",NJ,0.693,2002,2018,0,Senior status,
+2,Second,13,CA02-13,92 Stat. 1629,1979,3,"Bianco, Joseph Frank",NY,0.403,2019,2026,1,,
+2,Second,14,CA02-14,98 Stat. 333,1985,1,"Miner, Roger Jeffrey",NY,0.182,1985,1997,0,Senior status,"Death, 2012"
+2,Second,14,CA02-14,98 Stat. 333,1985,2,"Sack, Robert David",NY,-0.301,1998,2009,0,Senior status,
+2,Second,14,CA02-14,98 Stat. 333,1985,3,"Chin, Denny",NY,-0.397,2010,2020,0,Senior status,
+2,Second,14,CA02-14,98 Stat. 333,1985,4,"Pérez, Myrna",NY,-0.412,2021,2026,1,,
+2,Second,15,CA02-15,98 Stat. 333,1986,1,"Mahoney, John Daniel",NY,0.182,1986,1996,0,Death,
+2,Second,15,CA02-15,98 Stat. 333,1986,2,"Sotomayor, Sonia",NY,-0.301,1998,2009,0,Appointment to Another Judicial Position,
+2,Second,15,CA02-15,98 Stat. 333,1986,3,"Lohier, Raymond Joseph, Jr.",NY,-0.397,2010,2026,1,,
+3,Third,1,CA03-01,26 Stat. 826,1891,1,"Acheson, Marcus Wilson",,,1891,1905,0,Death,
+3,Third,1,CA03-01,26 Stat. 826,1891,2,"Buffington, Joseph",,,1906,1938,0,Senior status,"Death, 1947"
+3,Third,1,CA03-01,26 Stat. 826,1891,3,"Biddle, Francis",,,1939,1939,0,Resignation,
+3,Third,1,CA03-01,26 Stat. 826,1891,4,"Goodrich, Herbert Funk",PA,-0.656,1940,1962,0,Death,
+3,Third,1,CA03-01,26 Stat. 826,1891,5,"Freedman, Abraham L",PA,-0.576,1964,1971,0,Death,
+3,Third,1,CA03-01,26 Stat. 826,1891,6,"Weis, Joseph Francis, Jr.",PA,0.0955,1973,1987,0,Senior status,"Death, 2014"
+3,Third,1,CA03-01,26 Stat. 826,1891,7,"Nygaard, Richard Lowell",PA,0.073,1988,2005,0,Senior status,
+3,Third,1,CA03-01,26 Stat. 826,1891,8,"Hardiman, Thomas Michael",PA,0.068,2007,2026,1,,
+3,Third,2,CA03-02,26 Stat. 826,1892,1,"Dallas, George Mifflin",,,1892,1908,0,Retirement,
+3,Third,2,CA03-02,26 Stat. 826,1892,2,"Lanning, William Mershon",,,1909,1911,0,Death,
+3,Third,2,CA03-02,26 Stat. 826,1892,3,"McPherson, John Bayard",,,1912,1918,0,Death,
+3,Third,2,CA03-02,26 Stat. 826,1892,4,"Haight, Thomas Griffith",,,1919,1919,0,Resignation,
+3,Third,2,CA03-02,26 Stat. 826,1892,5,"Davis, John Warren",,,1920,1938,0,Senior status,"Resignation, 1941"
+3,Third,2,CA03-02,26 Stat. 826,1892,6,"Jones, Charles Alvin",,,1939,1944,0,Resignation,
+3,Third,2,CA03-02,26 Stat. 826,1892,7,"Kalodner, Harry Ellis",PA,-0.551,1946,1968,0,Senior status,"Death, 1977"
+3,Third,2,CA03-02,26 Stat. 826,1892,8,"Adams, Arlin Marvin",PA,0.0955,1969,1986,0,Retirement,
+3,Third,2,CA03-02,26 Stat. 826,1892,9,"Hutchinson, William D.",PA,0.073,1987,1995,0,Death,
+3,Third,2,CA03-02,26 Stat. 826,1892,10,"Rendell, Marjorie O.",PA,-0.438,1997,2015,0,Senior status,
+3,Third,2,CA03-02,26 Stat. 826,1892,11,"Bibas, Stephanos",PA,0.624,2017,2026,1,,
+3,Third,3,CA03-03,30 Stat. 846,1899,1,"Gray, George",,,1899,1913,0,Retirement,
+3,Third,3,CA03-03,30 Stat. 846,1899,2,"Woolley, Victor Baynard",,,1914,1937,0,Senior status,"Death, 1945"
+3,Third,3,CA03-03,30 Stat. 846,1899,3,"Maris, Albert Branson",PA,-0.656,1938,1958,0,Senior status,"Death, 1989"
+3,Third,3,CA03-03,30 Stat. 846,1899,4,"Forman, Phillip",NJ,-0.108,1959,1960,0,Senior status,"Death, 1978"
+3,Third,3,CA03-03,30 Stat. 846,1899,5,"Smith, William Francis",NJ,-0.344,1961,1968,0,Death,
+3,Third,3,CA03-03,30 Stat. 846,1899,6,"Hunter, James III",,,1971,1986,0,Senior status,"Death, 1989"
+3,Third,3,CA03-03,30 Stat. 846,1899,7,"Cowen, Robert E.",NJ,0.692,1987,1998,0,Senior status,
+3,Third,3,CA03-03,30 Stat. 846,1899,8,"Fuentes, Julio M.",NJ,-0.322,2000,2016,0,Senior status,
+3,Third,3,CA03-03,30 Stat. 846,1899,9,"Matey, Paul Brian",NJ,0.403,2019,2026,1,,
+3,Third,4,CA03-04,36 Stat. 539,1911,1,"Archbald, Robert Wodrow",,,1911,1913,0,Impeachment & Conviction,
+3,Third,5,CA03-05,46 Stat. 538,1931,1,"Thompson, Joseph Whitaker",,,1931,1937,0,Senior status,"Death, 1946"
+3,Third,5,CA03-05,46 Stat. 538,1931,2,"Clark, William",,,1938,1942,0,Resignation,
+3,Third,5,CA03-05,46 Stat. 538,1931,3,"McLaughlin, Gerald",NJ,-0.129,1943,1968,0,Senior status,"Death, 1977"
+3,Third,5,CA03-05,46 Stat. 538,1931,4,"Gibbons, John Joseph",NJ,-0.108,1969,1989,0,Retirement,
+3,Third,5,CA03-05,46 Stat. 538,1931,5,"Alito, Samuel A., Jr.",NJ,0.557,1990,2006,0,Appointment to Another Judicial Position,
+3,Third,5,CA03-05,46 Stat. 538,1931,6,"Greenaway, Joseph A., Jr.",NJ,-0.374,2010,2023,0,Retirement,
+3,Third,5,CA03-05,46 Stat. 538,1931,7,"Bove, Emil Joseph III",,,2025,2026,1,,
+3,Third,6,CA03-06,49 Stat. 1903,1937,1,"Biggs, John, Jr.",,,1937,1965,0,Senior status,"Death, 1979"
+3,Third,6,CA03-06,49 Stat. 1903,1937,2,"Seitz, Collins Jacques",DE,-0.337,1966,1989,0,Senior status,"Death, 1998"
+3,Third,6,CA03-06,49 Stat. 1903,1937,3,"Roth, Jane Richards",DE,0.272,1991,2005,0,Senior status,
+3,Third,6,CA03-06,49 Stat. 1903,1937,4,"Jordan, Kent A.",DE,0.693,2006,2024,0,Retirement,
+3,Third,6,CA03-06,49 Stat. 1903,1937,5,"Mascott, Jennifer Lee",,,2025,2026,1,,
+3,Third,7,CA03-07,58 Stat. 796,1945,1,"O'Connell, John Joseph",PA,-0.551,1945,1949,0,Death,
+3,Third,7,CA03-07,58 Stat. 796,1945,2,"Staley, Austin Leander",PA,-0.446,1950,1967,0,Senior status,"Death, 1978"
+3,Third,7,CA03-07,58 Stat. 796,1945,3,"Aldisert, Ruggero John",PA,-0.576,1968,1986,0,Senior status,"Death, 2014"
+3,Third,7,CA03-07,58 Stat. 796,1945,4,"Scirica, Anthony Joseph",PA,0.073,1987,2013,0,Senior status,
+3,Third,7,CA03-07,58 Stat. 796,1945,5,"Restrepo, Luis Felipe",PA,-0.313,2016,2026,1,,
+3,Third,8,CA03-08,63 Stat. 493,1950,1,"Hastie, William Henry",,-0.374,1950,1970,0,Senior status,"Death, 1976"
+3,Third,8,CA03-08,63 Stat. 493,1950,2,"Rosen, James",NJ,-0.108,1971,1972,0,Death,
+3,Third,8,CA03-08,63 Stat. 493,1950,3,"Garth, Leonard I.",NJ,-0.108,1973,1986,0,Senior status,"Death, 2016"
+3,Third,8,CA03-08,63 Stat. 493,1950,4,"Greenberg, Morton Ira",NJ,0.692,1987,2000,0,Senior status,"Death, 2021"
+3,Third,8,CA03-08,63 Stat. 493,1950,5,"Chertoff, Michael",,0.693,2003,2005,0,Resignation,
+3,Third,8,CA03-08,63 Stat. 493,1950,6,"Chagares, Michael A.",NJ,0.693,2006,2026,1,,
+3,Third,9,CA03-09,75 Stat. 80,1961,1,"Ganey, James Cullen",PA,-0.576,1961,1966,0,Senior status,"Death, 1972"
+3,Third,9,CA03-09,75 Stat. 80,1961,2,"Van Dusen, Francis Lund",PA,-0.576,1967,1976,0,Senior status,"Death, 1993"
+3,Third,9,CA03-09,75 Stat. 80,1961,3,"Higginbotham, Aloyisus Leon, Jr.",PA,-0.504,1977,1991,0,Senior status,"Retirement, 1993"
+3,Third,9,CA03-09,75 Stat. 80,1961,4,"McKee, Theodore Alexander",PA,-0.334,1994,2021,0,Senior status,
+3,Third,9,CA03-09,75 Stat. 80,1961,5,"Freeman, Arianna Julia",PA,-0.313,2022,2026,1,,
+3,Third,10,CA03-10,82 Stat. 184,1968,1,"Stahl, David Henry",PA,-0.576,1968,1969,0,Death,
+3,Third,10,CA03-10,82 Stat. 184,1968,2,"Rosenn, Max",PA,0.0955,1970,1980,0,Senior status,"Death, 2006"
+3,Third,10,CA03-10,82 Stat. 184,1968,3,"Becker, Edward Roy",PA,0.073,1981,2003,0,Senior status,"Death, 2006"
+3,Third,10,CA03-10,82 Stat. 184,1968,4,"Van Antwerpen, Franklin Stuart",PA,0.203,2004,2006,0,Senior status,"Death, 2016"
+3,Third,10,CA03-10,82 Stat. 184,1968,5,"Vanaskie, Thomas Ignatius",PA,-0.317,2010,2018,0,Senior status,"Retirement, 2019"
+3,Third,10,CA03-10,82 Stat. 184,1968,6,"Phipps, Peter Joseph",PA,0.624,2019,2026,1,,
+3,Third,11,CA03-11,92 Stat. 1629,1979,1,"Sloviter, Dolores Korman",PA,-0.504,1979,2013,0,Senior status,"Death, 2022"
+3,Third,11,CA03-11,92 Stat. 1629,1979,2,"Krause, Cheryl Ann",PA,-0.313,2014,2026,1,,
+3,Third,12,CA03-12,98 Stat. 333,1985,1,"Mansmann, Carol Los",PA,0.073,1985,2002,0,Death,
+3,Third,12,CA03-12,98 Stat. 333,1985,2,"Fisher, D. Michael",PA,0.203,2003,2017,0,Senior status,
+3,Third,12,CA03-12,98 Stat. 333,1985,3,"Porter, David James",PA,0.624,2018,2026,1,,
+3,Third,13,CA03-13,98 Stat. 333,1985,1,"Stapleton, Walter King",DE,0.272,1985,1999,0,Senior status,"Death, 2024"
+3,Third,13,CA03-13,98 Stat. 333,1985,2,"Ambro, Thomas L.",DE,-0.314,2000,2022,0,Senior status,
+3,Third,13,CA03-13,98 Stat. 333,1985,3,"Montgomery-Reeves, Tamika Renee",DE,-0.2055,2023,2026,1,,
+3,Third,14,CA03-14,104 Stat. 5089,1992,1,"Lewis, Timothy K.",PA,0.073,1992,1999,0,Resignation,
+3,Third,14,CA03-14,104 Stat. 5089,1992,2,"Smith, D[avid] Brooks",PA,0.203,2002,2021,0,Senior status,
+3,Third,14,CA03-14,104 Stat. 5089,1992,3,"Chung, Cindy Kyounga",PA,-0.3125,2023,2026,1,,
+3,Third,15,CA03-15,104 Stat. 5089,1994,1,"Sarokin, H. Lee",NJ,-0.3475,1994,1996,0,Retirement,
+3,Third,15,CA03-15,104 Stat. 5089,1994,2,"Barry, Maryanne Trump",NJ,-0.322,1999,2011,0,Senior status,"Retirement, 2019"
+3,Third,15,CA03-15,104 Stat. 5089,1994,3,"Shwartz, Patty",NJ,-0.4427,2013,2026,1,,
+4,Fourth,1,CA04-01,26 Stat. 826,1891,1,"Bond, Hugh Lennox",,,1891,1892,0,Death,
+4,Fourth,1,CA04-01,26 Stat. 826,1891,2,"Simonton, Charles Henry",,,1893,1903,0,Death,
+4,Fourth,1,CA04-01,26 Stat. 826,1891,3,"Pritchard, Jeter Connelly",,,1904,1920,0,Death,
+4,Fourth,1,CA04-01,26 Stat. 826,1891,4,"Waddill, Edmund, Jr.",,,1921,1931,0,Death,
+4,Fourth,1,CA04-01,26 Stat. 826,1891,5,"Soper, Morris Ames",MD,0.472,1932,1955,0,Senior status,"Death, 1963"
+4,Fourth,1,CA04-01,26 Stat. 826,1891,6,"Sobeloff, Simon E.",MD,0.272,1956,1970,0,Senior status,"Death, 1973"
+4,Fourth,1,CA04-01,26 Stat. 826,1891,7,"Russell, Donald Stuart",SC,0.391,1971,1997,0,Death,
+4,Fourth,1,CA04-01,26 Stat. 826,1891,8,"Traxler, William Byrd, Jr.",SC,-0.293,1998,2017,0,Senior status,
+4,Fourth,1,CA04-01,26 Stat. 826,1891,9,"Quattlebaum, A. Marvin, Jr.",SC,0.5,2018,2026,1,,
+4,Fourth,2,CA04-02,26 Stat. 826,1892,1,"Goff, Nathan",,,1892,1912,0,Resignation,
+4,Fourth,2,CA04-02,26 Stat. 826,1892,2,"Woods, Charles Albert",,,1913,1924,0,Death,
+4,Fourth,2,CA04-02,26 Stat. 826,1892,3,"Parker, John Johnston",,,1925,1958,0,Death,
+4,Fourth,2,CA04-02,26 Stat. 826,1892,4,"Boreman, Herbert Stephenson",WV,0.281,1959,1970,0,Senior status,"Death, 1982"
+4,Fourth,2,CA04-02,26 Stat. 826,1892,5,"Field, John A., Jr.",WV,0.552,1971,1975,0,Senior status,"Death, 1995"
+4,Fourth,2,CA04-02,26 Stat. 826,1892,6,"Hall, Kenneth Keller",WV,0.506,1976,1997,0,Senior status,"Death, 1999"
+4,Fourth,2,CA04-02,26 Stat. 826,1892,7,"King, Robert Bruce",WV,-0.3175,1998,2026,1,,
+4,Fourth,3,CA04-03,36 Stat. 539,1916,1,"Knapp, Martin Augustine",,,1916,1923,0,Death,
+4,Fourth,4,CA04-04,42 Stat. 837,1922,1,"Rose, John Carter",,,1922,1926,0,Death,
+4,Fourth,4,CA04-04,42 Stat. 837,1922,2,"Northcott, Elliott",,,1927,1939,0,Senior status,"Death, 1946"
+4,Fourth,4,CA04-04,42 Stat. 837,1922,3,"Dobie, Armistead Mason",VA,-0.058,1940,1956,0,Senior status,"Death, 1962"
+4,Fourth,4,CA04-04,42 Stat. 837,1922,4,"Haynsworth, Clement Furman, Jr.",SC,0.281,1957,1980,0,Senior status,"Death, 1989"
+4,Fourth,4,CA04-04,42 Stat. 837,1922,5,"Chapman, Robert Foster",SC,0.391,1981,1991,0,Senior status,"Death, 2018"
+4,Fourth,4,CA04-04,42 Stat. 837,1922,6,"Williams, Karen J.",SC,0.391,1992,2009,0,Senior status,"Death, 2013"
+4,Fourth,4,CA04-04,42 Stat. 837,1922,7,"Floyd, Henry Franklin",SC,-0.358,2011,2021,0,Senior status,
+4,Fourth,4,CA04-04,42 Stat. 837,1922,8,"Benjamin, DeAndrea Gist",SC,-0.32,2023,2026,1,,
+4,Fourth,5,CA04-05,75 Stat. 80,1961,1,"Bryan, Albert Vickers",VA,0.133,1961,1971,0,Senior status,"Death, 1984"
+4,Fourth,5,CA04-05,75 Stat. 80,1961,2,"Widener, Hiram Emory, Jr.",VA,0.552,1972,2007,0,Senior status,"Death, 2007"
+4,Fourth,5,CA04-05,75 Stat. 80,1961,3,"Keenan, Barbara Milano",VA,-0.1875,2010,2020,0,Senior status,
+4,Fourth,5,CA04-05,75 Stat. 80,1961,4,"Heytens, Toby Jay",VA,-0.2255,2021,2026,1,,
+4,Fourth,6,CA04-06,75 Stat. 80,1961,1,"Bell, J. Spencer",NC,-0.067,1961,1966,0,Death,
+4,Fourth,6,CA04-06,75 Stat. 80,1961,2,"Butzner, John Decker, Jr.",VA,-0.047,1967,1982,0,Senior status,"Death, 2006"
+4,Fourth,6,CA04-06,75 Stat. 80,1961,3,"Wilkinson, James Harvie III",VA,0.2625,1984,2026,1,,
+4,Fourth,7,CA04-07,80 Stat. 75,1966,1,"Winter, Harrison Lee",MD,-0.3055,1966,1989,0,Senior status,"Death, 1990"
+4,Fourth,7,CA04-07,80 Stat. 75,1966,2,"Niemeyer, Paul Victor",MD,0.557,1990,2026,1,,
+4,Fourth,8,CA04-08,80 Stat. 75,1966,1,"Craven, James Braxton, Jr.",NC,-0.067,1966,1977,0,Death,
+4,Fourth,8,CA04-08,80 Stat. 75,1966,2,"Phillips, James Dickson, Jr.",NC,-0.237,1978,1994,0,Senior status,"Death, 2017"
+4,Fourth,8,CA04-08,80 Stat. 75,1966,3,"Wynn, James Andrew, Jr.",NC,-0.202,2010,2026,1,,
+4,Fourth,9,CA04-09,92 Stat. 1629,1979,1,"Murnaghan, Francis Dominic, Jr.",MD,-0.435,1979,2000,0,Death,
+4,Fourth,9,CA04-09,92 Stat. 1629,1979,2,"Davis, Andre Maurice",MD,-0.345,2009,2013,0,Senior status,"Retirement, 2017"
+4,Fourth,9,CA04-09,92 Stat. 1629,1979,3,"Harris, Pamela Ann",,-0.358,2014,2026,1,,
+4,Fourth,10,CA04-10,92 Stat. 1629,1979,1,"Sprouse, James Marshall",WV,-0.278,1979,1992,0,Senior status,"Retirement, 1995"
+4,Fourth,10,CA04-10,92 Stat. 1629,1979,2,"Michael, M. Blane",WV,-0.3175,1993,2011,0,Death,
+4,Fourth,10,CA04-10,92 Stat. 1629,1979,3,"Thacker, Stephanie Dawn",WV,-0.1915,2012,2026,1,,
+4,Fourth,11,CA04-11,92 Stat. 1629,1980,1,"Ervin, Samuel James III",NC,-0.237,1980,1999,0,Death,
+4,Fourth,11,CA04-11,92 Stat. 1629,1980,2,"Duncan, Allyson Kay",NC,0.363,2003,2018,0,Senior status,"Retirement, 2019"
+4,Fourth,11,CA04-11,92 Stat. 1629,1980,3,"Rushing, Allison Jones",NC,0.415,2019,2026,1,,
+4,Fourth,12,CA04-12,98 Stat. 333,1984,1,"Sneeden, Emory Marlin",SC,0.391,1984,1985,0,Resignation,
+4,Fourth,12,CA04-12,98 Stat. 333,1984,2,"Wilkins, William Walter",SC,0.391,1986,2007,0,Senior status,"Retirement, 2008"
+4,Fourth,12,CA04-12,98 Stat. 333,1984,3,"Diaz, Albert",NC,-0.202,2010,2026,1,,
+4,Fourth,13,CA04-13,104 Stat. 5089,1991,1,"Hamilton, Clyde H.",SC,0.391,1991,1999,0,Senior status,"Death, 2020"
+4,Fourth,13,CA04-13,104 Stat. 5089,1991,2,"Shedd, Dennis W.",SC,0.391,2002,2017,0,Senior status,"Retirement, 2022"
+4,Fourth,13,CA04-13,104 Stat. 5089,1991,3,"Richardson, Julius Ness",SC,0.5,2018,2026,1,,
+4,Fourth,14,CA04-14,104 Stat. 5089,1991,1,"Luttig, J. Michael",VA,0.262,1991,2006,0,Resignation,
+4,Fourth,14,CA04-14,104 Stat. 5089,1991,2,"Agee, G. Steven",VA,0.262,2008,2026,1,,
+4,Fourth,15,CA04-15,104 Stat. 5089,1994,1,"Motz, Diana Jane Gribbon",MD,-0.4025,1994,2022,0,Senior status,
+4,Fourth,15,CA04-15,104 Stat. 5089,1994,2,"Berner, Nicole Gina",,,2024,2026,1,,
+4,Fourth,16,CA04-16,104 Stat. 5089,2001,1,"Gregory, Roger L.",VA,0.3355,2001,2026,1,,
+5,Fifth,1,CA05-01,26 Stat. 826,1891,1,"Pardee, Don Albert",,,1891,1919,0,Death,
+5,Fifth,1,CA05-01,26 Stat. 826,1891,2,"King, Alexander Campbell",,,1920,1924,0,Resignation,
+5,Fifth,1,CA05-01,26 Stat. 826,1891,3,"Foster, Rufus Edward",,,1925,1942,0,Death,
+5,Fifth,1,CA05-01,26 Stat. 826,1891,4,"Lee, Elmo Pearce",LA,-0.071,1943,1948,0,Death,
+5,Fifth,1,CA05-01,26 Stat. 826,1891,5,"Borah, Wayne G.",LA,-0.1345,1949,1956,0,Senior status,"Death, 1966"
+5,Fifth,1,CA05-01,26 Stat. 826,1891,6,"Wisdom, John Minor",LA,0.281,1957,1976,0,Senior status,"Death, 1999"
+5,Fifth,1,CA05-01,26 Stat. 826,1891,7,"Rubin, Alvin Benjamin",LA,-0.186,1977,1989,0,Senior status,"Death, 1991"
+5,Fifth,1,CA05-01,26 Stat. 826,1891,8,"Barksdale, Rhesa Hawkins",MS,0.3385,1990,2009,0,Senior status,
+5,Fifth,1,CA05-01,26 Stat. 826,1891,9,"Graves, James Earl, Jr.",MS,-0.358,2011,2026,1,,
+5,Fifth,2,CA05-02,26 Stat. 826,1892,1,"McCormick, Andrew Phelps",,,1892,1916,0,Death,
+5,Fifth,2,CA05-02,26 Stat. 826,1892,2,"Batts, Robert Lynn",,,1917,1919,0,Resignation,
+5,Fifth,2,CA05-02,26 Stat. 826,1892,3,"Bryan, Nathan Philemon",,,1920,1935,0,Death,
+5,Fifth,2,CA05-02,26 Stat. 826,1892,4,"Holmes, Edwin Ruthven",MS,-0.327,1936,1954,0,Senior status,"Death, 1961"
+5,Fifth,2,CA05-02,26 Stat. 826,1892,5,"Cameron, Benjamin Franklin",MS,0.281,1955,1964,0,Death,
+5,Fifth,2,CA05-02,26 Stat. 826,1892,6,"Coleman, James Plemon",MS,-0.016,1965,1981,0,Senior status,"Retirement, 1984"
+5,Fifth,2,CA05-02,26 Stat. 826,1892,7,"Jolly, E. Grady",MS,0.287,1982,2017,0,Senior status,"Death, 2026"
+5,Fifth,2,CA05-02,26 Stat. 826,1892,8,"Wilson, Cory Todd",MS,0.4135,2020,2026,1,,
+5,Fifth,3,CA05-03,30 Stat. 803,1899,1,"Shelby, David Davie",,,1899,1913,0,Death,
+5,Fifth,3,CA05-03,30 Stat. 803,1899,2,"Walker, Richard Wilde",,,1914,1930,0,Senior status,"Death, 1936"
+5,Fifth,3,CA05-03,30 Stat. 803,1899,3,"Sibley, Samuel Hale",GA,,1931,1948,0,Senior status,"Death, 1958"
+5,Fifth,3,CA05-03,30 Stat. 803,1899,4,"Russell, Robert Lee",GA,-0.0295,1949,1954,0,Death,
+5,Fifth,3,CA05-03,30 Stat. 803,1899,5,"Brown, John Robert",TX,0.281,1955,1983,0,Senior status,"Death, 1993"
+5,Fifth,3,CA05-03,30 Stat. 803,1899,6,"Hill, Robert Madden",TX,0.444,1984,1987,0,Death,
+5,Fifth,3,CA05-03,30 Stat. 803,1899,7,"Wiener, Jacques Loeb, Jr.",LA,0.557,1990,2010,0,Senior status,
+5,Fifth,3,CA05-03,30 Stat. 803,1899,8,"Higginson, Stephen Andrew",LA,-0.203,2011,2026,1,,
+5,Fifth,4,CA05-04,46 Stat. 538,1931,1,"Hutcheson, Joseph Chappell, Jr.",TX,,1931,1964,0,Senior status,"Death, 1973"
+5,Fifth,4,CA05-04,46 Stat. 538,1931,2,"Thornberry, William Homer",TX,-0.416,1965,1978,0,Senior status,"Death, 1995"
+5,Fifth,4,CA05-04,46 Stat. 538,1931,3,"Garza, Reynaldo Guerra",TX,-0.163,1979,1981,0,Senior status,"Death, 2004"
+5,Fifth,4,CA05-04,46 Stat. 538,1931,4,"Higginbotham, Patrick Errol",TX,0.444,1982,2006,0,Senior status,
+5,Fifth,4,CA05-04,46 Stat. 538,1931,5,"Elrod, Jennifer Walker",TX,0.4135,2007,2026,1,,
+5,Fifth,5,CA05-05,52 Stat. 584,1938,1,"McCord, Leon Clarence",AL,-0.3363,1938,1950,0,Senior status,"Death, 1952"
+5,Fifth,5,CA05-05,52 Stat. 584,1938,2,"Rives, Richard Taylor",AL,-0.2345,1951,1965,0,Senior status,"Reassignment, 1981"
+5,Fifth,5,CA05-05,52 Stat. 584,1938,3,"Godbold, John Cooper",AL,-0.2345,1966,1981,0,Reassignment,
+5,Fifth,6,CA05-06,56 Stat. 1050,1943,1,"Waller, Curtis Longino",FL,-0.2865,1943,1949,0,Death,
+5,Fifth,6,CA05-06,56 Stat. 1050,1943,2,"Strum, Louie Willard",FL,-0.2065,1950,1954,0,Death,
+5,Fifth,6,CA05-06,56 Stat. 1050,1943,3,"Jones, Warren Leroy",FL,0.281,1955,1965,0,Senior status,"Reassignment, 1981"
+5,Fifth,6,CA05-06,56 Stat. 1050,1943,4,"Dyer, David William",FL,-0.067,1966,1975,0,Senior status,"Reassignment, 1981"
+5,Fifth,6,CA05-06,56 Stat. 1050,1943,5,"Fay, Peter Thorp",FL,0.506,1976,1981,0,Reassignment,
+5,Fifth,7,CA05-07,68 Stat. 8,1954,1,"Tuttle, Elbert Parr",GA,0.281,1954,1967,0,Senior status,"Reassignment, 1981"
+5,Fifth,7,CA05-07,68 Stat. 8,1954,2,"Morgan, Lewis Render",GA,-0.043,1968,1978,0,Senior status,"Reassignment, 1981"
+5,Fifth,7,CA05-07,68 Stat. 8,1954,3,"Kravitch, Phyllis A.",GA,-0.118,1979,1981,0,Reassignment,
+5,Fifth,8,CA05-08,75 Stat. 80,1962,1,"Gewin, Walter Pettus",AL,-0.2345,1962,1976,0,Senior status,"Death, 1981"
+5,Fifth,8,CA05-08,75 Stat. 80,1962,2,"Vance, Robert Smith",AL,-0.02,1977,1981,0,Reassignment,
+5,Fifth,9,CA05-09,75 Stat. 80,1962,1,"Bell, Griffin Boyette",GA,-0.043,1962,1975,0,Resignation,
+5,Fifth,9,CA05-09,75 Stat. 80,1962,2,"Hill, James Clinkscales",GA,0.506,1976,1981,0,Reassignment,
+5,Fifth,10,CA05-10,80 Stat. 75,1966,1,"Goldberg, Irving Loeb",TX,-0.416,1966,1979,0,Senior status,"Death, 1995"
+5,Fifth,10,CA05-10,80 Stat. 75,1966,2,"Williams, Jerre Stockton",TX,-0.163,1980,1990,0,Senior status,"Death, 1993"
+5,Fifth,10,CA05-10,80 Stat. 75,1966,3,"DeMoss, Harold R., Jr.",TX,0.551,1991,2007,0,Senior status,"Retirement, 2015"
+5,Fifth,10,CA05-10,80 Stat. 75,1966,4,"Haynes, Catharina",TX,0.4135,2008,2026,1,,
+5,Fifth,11,CA05-11,80 Stat. 75,1966,1,"Ainsworth, Robert Andrew, Jr.",LA,-0.1345,1966,1981,0,Death,
+5,Fifth,11,CA05-11,80 Stat. 75,1966,2,"Davis, W. Eugene",LA,0.692,1983,2016,0,Senior status,
+5,Fifth,11,CA05-11,80 Stat. 75,1966,3,"Duncan, Stuart Kyle",LA,0.508,2018,2026,1,,
+5,Fifth,12,CA05-12,80 Stat. 75,1966,1,"Simpson, John Milton Bryan",FL,-0.067,1966,1974,0,Senior status,"Reassignment, 1981"
+5,Fifth,12,CA05-12,80 Stat. 75,1966,2,"Tjoflat, Gerald Bard",FL,0.506,1975,1981,0,Reassignment,
+5,Fifth,13,CA05-13,80 Stat. 75,1967,1,"Clayton, Claude Feemster",MS,-0.016,1967,1968,0,Death,
+5,Fifth,13,CA05-13,80 Stat. 75,1967,2,"Clark, Charles",MS,0.552,1969,1992,0,Retirement,
+5,Fifth,13,CA05-13,80 Stat. 75,1967,3,"Dennis, James L.",LA,-0.1575,1995,2021,0,Senior status,
+5,Fifth,13,CA05-13,80 Stat. 75,1967,4,"Douglas, Dana Marie",LA,-0.32,2022,2026,1,,
+5,Fifth,14,CA05-14,82 Stat. 184,1969,1,"Carswell, George Harrold",FL,0.306,1969,1969,0,Resignation,
+5,Fifth,14,CA05-14,82 Stat. 184,1969,2,"Roney, Paul Hitch",FL,0.306,1970,1981,0,Reassignment,
+5,Fifth,15,CA05-15,82 Stat. 184,1969,1,"Ingraham, Joe McDonald",TX,0.444,1969,1972,0,Senior status,"Death, 1990"
+5,Fifth,15,CA05-15,82 Stat. 184,1969,2,"Gee, Thomas Gibbs",TX,0.444,1973,1991,0,Retirement,
+5,Fifth,15,CA05-15,82 Stat. 184,1969,3,"Benavides, Fortunato Pedro",TX,-0.117,1994,2012,0,Senior status,"Death, 2023"
+5,Fifth,15,CA05-15,82 Stat. 184,1969,4,"Costa, Gregg Jeffrey",TX,-0.358,2014,2022,0,Resignation,
+5,Fifth,15,CA05-15,82 Stat. 184,1969,5,"Ramirez, Irma Carrillo",TX,-0.32,2023,2026,1,,
+5,Fifth,16,CA05-16,92 Stat. 1629,1979,1,"Johnson, Frank Minis, Jr.",AL,-0.1995,1979,1981,0,Reassignment,
+5,Fifth,17,CA05-17,92 Stat. 1629,1979,1,"Henderson, Albert John",GA,-0.118,1979,1981,0,Reassignment,
+5,Fifth,18,CA05-18,92 Stat. 1629,1979,1,"Anderson, R[obert] Lanier III",GA,-0.118,1979,1981,0,Reassignment,
+5,Fifth,19,CA05-19,92 Stat. 1629,1979,1,"King, Carolyn Dineen",TX,-0.163,1979,2013,0,Senior status,
+5,Fifth,19,CA05-19,92 Stat. 1629,1979,2,"Ho, James C.",TX,0.6305,2018,2026,1,,
+5,Fifth,20,CA05-20,92 Stat. 1629,1979,1,"Politz, Henry Anthony",LA,-0.186,1979,1999,0,Senior status,"Death, 2002"
+5,Fifth,20,CA05-20,92 Stat. 1629,1979,2,"Pickering, Charles Willis, Sr.",MS,0.3385,2004,2004,0,Retirement,
+5,Fifth,20,CA05-20,92 Stat. 1629,1979,3,"Southwick, Leslie",MS,0.351,2007,2026,1,,
+5,Fifth,21,CA05-21,92 Stat. 1629,1979,1,"Hatchett, Joseph Woodrow",FL,-0.1965,1979,1981,0,Reassignment,
+5,Fifth,22,CA05-22,92 Stat.1629,1979,1,"Reavley, Thomas Morrow",TX,-0.163,1979,1990,0,Senior status,"Death, 2020"
+5,Fifth,22,CA05-22,92 Stat.1629,1979,2,"Garza, Emilio M.",TX,0.551,1991,2012,0,Senior status,"Retirement, 2015"
+5,Fifth,22,CA05-22,92 Stat.1629,1979,3,"Willett, Don R.",TX,0.6305,2018,2026,1,,
+5,Fifth,23,CA05-23,92 Stat. 1629,1979,1,"Tate, Albert, Jr.",LA,-0.186,1979,1986,0,Death,
+5,Fifth,23,CA05-23,92 Stat. 1629,1979,2,"Duhe, John Malcolm, Jr.",LA,0.692,1988,1999,0,Senior status,"Death, 2025"
+5,Fifth,23,CA05-23,92 Stat. 1629,1979,3,"Clement, Edith Brown",LA,0.693,2001,2017,0,Senior status,
+5,Fifth,23,CA05-23,92 Stat. 1629,1979,4,"Engelhardt, Kurt Damian",LA,0.508,2018,2026,1,,
+5,Fifth,24,CA05-24,92 Stat. 1629,1979,1,"Johnson, Samuel D., Jr.",TX,-0.163,1979,1991,0,Senior status,"Death, 2002"
+5,Fifth,24,CA05-24,92 Stat. 1629,1979,2,"Parker, Robert Manley",TX,-0.117,1994,2002,0,Retirement,
+5,Fifth,24,CA05-24,92 Stat. 1629,1979,3,"Prado, Edward Charles",TX,0.4135,2003,2017,0,Retirement,
+5,Fifth,24,CA05-24,92 Stat. 1629,1979,4,"Oldham, Andrew Stephen",,,2018,2026,1,,
+5,Fifth,25,CA05-25,92 Stat. 1629,1979,1,"Clark, Thomas Alonzo",FL,-0.1965,1979,1981,0,Reassignment,
+5,Fifth,26,CA05-26,92 Stat. 1629,1981,1,"Garwood, William Lockhart",TX,0.444,1981,1997,0,Senior status,"Death, 2011"
+5,Fifth,26,CA05-26,92 Stat. 1629,1981,2,"Richman, Priscilla",,,2005,2026,1,,
+5,Fifth,27,CA05-27,98 Stat. 333,1985,1,"Jones, Edith Hollan",TX,0.551,1985,2026,1,,
+5,Fifth,28,CA05-28,98 Stat. 333,1987,1,"Smith, Jerry Edwin",TX,0.551,1987,2026,1,,
+5,Fifth,29,CA05-29,104 Stat. 5089,1994,1,"Stewart, Carl E.",LA,-0.1575,1994,2026,1,,
+6,Sixth,1,CA06-01,26 Stat. 826,1891,1,"Jackson, Howell Edmunds",,,1891,1892,0,Appointment to Another Judicial Position,
+6,Sixth,1,CA06-01,26 Stat. 826,1891,2,"Lurton, Horace Harmon",,,1893,1909,0,Appointment to Another Judicial Position,
+6,Sixth,1,CA06-01,26 Stat. 826,1891,3,"Knappen, Loyal Edwin",,,1910,1924,0,Senior status,"Death, 1930"
+6,Sixth,1,CA06-01,26 Stat. 826,1891,4,"Moorman, Charles Harwood",,,1925,1937,0,Death,
+6,Sixth,1,CA06-01,26 Stat. 826,1891,5,"Hamilton, Elwood",,,1938,1944,0,Death,
+6,Sixth,1,CA06-01,26 Stat. 826,1891,6,"Miller, Shackelford, Jr.",,,1945,1965,0,Senior status,"Death, 1965"
+6,Sixth,1,CA06-01,26 Stat. 826,1891,7,"Combs, Bertram Thomas",KY,-0.337,1967,1969,0,Resignation,
+6,Sixth,1,CA06-01,26 Stat. 826,1891,8,"Kent, W. Wallace",MI,0.327,1970,1972,0,Death,
+6,Sixth,1,CA06-01,26 Stat. 826,1891,9,"Engel, Albert Joseph",MI,0.327,1973,1989,0,Senior status,"Death, 2013"
+6,Sixth,1,CA06-01,26 Stat. 826,1891,10,"Suhrheinrich, Richard Fred",MI,0.557,1990,2001,0,Senior status,
+6,Sixth,1,CA06-01,26 Stat. 826,1891,11,"McKeague, David William",,,2005,2016,0,Senior status,
+6,Sixth,1,CA06-01,26 Stat. 826,1891,12,"Larsen, Joan Louise",MI,0.403,2017,2026,1,,
+6,Sixth,2,CA06-02,26 Stat. 826,1892,1,"Taft, William Howard",,,1892,1899,0,Resignation,
+6,Sixth,2,CA06-02,26 Stat. 826,1892,2,"Severens, Henry Franklin",,,1900,1910,0,Resignation,
+6,Sixth,2,CA06-02,26 Stat. 826,1892,3,"Denison, Arthur Carter",,,1911,1931,0,Resignation,
+6,Sixth,2,CA06-02,26 Stat. 826,1892,4,"Simons, Charles Casper",MI,0.182,1932,1959,0,Senior status,"Death, 1964"
+6,Sixth,2,CA06-02,26 Stat. 826,1892,5,"O'Sullivan, Clifford Patrick",MI,0.281,1960,1969,0,Senior status,"Death, 1975"
+6,Sixth,2,CA06-02,26 Stat. 826,1892,6,"Miller, William Ernest",TN,0.283,1970,1976,0,Death,
+6,Sixth,2,CA06-02,26 Stat. 826,1892,7,"Merritt, Gilbert Stroud, Jr.",TN,-0.355,1977,2001,0,Senior status,"Death, 2022"
+6,Sixth,2,CA06-02,26 Stat. 826,1892,8,"Gibbons, Julia Smith",TN,0.3845,2002,2023,0,Senior status,
+6,Sixth,2,CA06-02,26 Stat. 826,1892,9,"Ritz, Kevin Gafford",,,2024,2026,1,,
+6,Sixth,3,CA06-03,30 Stat. 803,1899,1,"Day, William Rufus",,,1899,1902,0,Appointment to Another Judicial Position,
+6,Sixth,3,CA06-03,30 Stat. 803,1899,2,"Richards, John Kelvey",,,1903,1908,0,Death,
+6,Sixth,3,CA06-03,30 Stat. 803,1899,3,"Warrington, John Wesley",,,1909,1918,0,Senior status,"Death, 1921"
+6,Sixth,3,CA06-03,30 Stat. 803,1899,4,"Donahue, Maurice H.",,,1919,1927,0,Death,
+6,Sixth,3,CA06-03,30 Stat. 803,1899,5,"Hickenlooper, Smith",,,1928,1933,0,Death,
+6,Sixth,3,CA06-03,30 Stat. 803,1899,6,"Allen, Florence Ellinwood",OH,-0.242,1934,1958,0,Senior status,"Death, 1966"
+6,Sixth,3,CA06-03,30 Stat. 803,1899,7,"Weick, Paul Charles",OH,0.281,1959,1981,0,Senior status,"Death, 1997"
+6,Sixth,3,CA06-03,30 Stat. 803,1899,8,"Krupansky, Robert B.",OH,0.692,1982,1991,0,Senior status,"Death, 2004"
+6,Sixth,3,CA06-03,30 Stat. 803,1899,9,"Moore, Karen Nelson",OH,-0.262,1995,2026,1,,
+6,Sixth,4,CA06-04,36 Stat. 539,1929,1,"Mack, Julian William",,,1929,1930,0,Reassignment,
+6,Sixth,5,CA06-05,45 Stat. 492,1928,1,"Hicks, Xenophon",TN,0.396,1928,1952,0,Senior status,"Death, 1952"
+6,Sixth,5,CA06-05,45 Stat. 492,1928,2,"Stewart, Potter",OH,0.446,1954,1958,0,Appointment to Another Judicial Position,
+6,Sixth,5,CA06-05,45 Stat. 492,1928,3,"Cecil, Lester LeFevre",OH,0.281,1959,1964,0,Senior status,"Death, 1982"
+6,Sixth,5,CA06-05,45 Stat. 492,1928,4,"Celebrezze, Anthony Joseph",OH,-0.069,1965,1980,0,Senior status,"Death, 1998"
+6,Sixth,5,CA06-05,45 Stat. 492,1928,5,"Contie, Leroy John, Jr.",OH,0.692,1982,1985,0,Senior status,"Death, 2001"
+6,Sixth,5,CA06-05,45 Stat. 492,1928,6,"Norris, Alan Eugene",OH,0.692,1986,2001,0,Senior status,
+6,Sixth,5,CA06-05,45 Stat. 492,1928,7,"Cook, Deborah L.",OH,0.264,2003,2018,0,Senior status,
+6,Sixth,5,CA06-05,45 Stat. 492,1928,8,"Readler, Chad Andrew",OH,0.371,2019,2026,1,,
+6,Sixth,6,CA06-06,52 Stat. 584,1939,1,"Arant, Herschel Whitfield",,,1939,1940,0,Death,
+6,Sixth,6,CA06-06,52 Stat. 584,1939,2,"McAllister, Thomas Francis",MI,-0.324,1941,1962,0,Senior status,"Death, 1976"
+6,Sixth,6,CA06-06,52 Stat. 584,1939,3,"Edwards, George Clifton, Jr.",MI,-0.5215,1963,1984,0,Senior status,"Death, 1995"
+6,Sixth,6,CA06-06,52 Stat. 584,1939,4,"Ryan, James Leo",MI,0.692,1985,2000,0,Senior status,
+6,Sixth,6,CA06-06,52 Stat. 584,1939,5,"Kethledge, Raymond M.",MI,0.693,2008,2026,1,,
+6,Sixth,7,CA06-07,54 Stat. 219,1940,1,"Martin, John Donelson, Sr.",TN,-0.155,1940,1962,0,Death,
+6,Sixth,7,CA06-07,54 Stat. 219,1940,2,"Phillips, Harry",TN,-0.3033,1963,1978,0,Senior status,"Death, 1985"
+6,Sixth,7,CA06-07,54 Stat. 219,1940,3,"Brown, Bailey",TN,-0.355,1979,1981,0,Senior status,"Retirement, 1997"
+6,Sixth,7,CA06-07,54 Stat. 219,1940,4,"Wellford, Harry Walker",TN,0.283,1982,1990,0,Senior status,"Death, 2021"
+6,Sixth,7,CA06-07,54 Stat. 219,1940,5,"Siler, Eugene Edward, Jr.",KY,0.404,1991,2001,0,Senior status,
+6,Sixth,7,CA06-07,54 Stat. 219,1940,6,"Rogers, John M.",KY,0.4625,2002,2017,0,Senior status,
+6,Sixth,7,CA06-07,54 Stat. 219,1940,7,"Nalbandian, John Baylor",KY,0.6475,2018,2026,1,,
+6,Sixth,8,CA06-08,80 Stat. 75,1966,1,"Peck, John Weld II",OH,-0.069,1966,1978,0,Senior status,"Death, 1993"
+6,Sixth,8,CA06-08,80 Stat. 75,1966,2,"Jones, Nathaniel Raphael",OH,-0.377,1979,1994,0,Senior status,"Retirement, 2002"
+6,Sixth,8,CA06-08,80 Stat. 75,1966,3,"Cole, Ransey Guy, Jr.",OH,-0.262,1995,2022,0,Senior status,
+6,Sixth,8,CA06-08,80 Stat. 75,1966,4,"Bloomekatz, Rachel Sarah",OH,-0.426,2023,2026,1,,
+6,Sixth,9,CA06-09,80 Stat. 75,1966,1,"McCree, Wade Hampton, Jr.",MI,-0.5215,1966,1976,0,Resignation,
+6,Sixth,9,CA06-09,80 Stat. 75,1966,2,"Keith, Damon Jerome",MI,-0.426,1977,1995,0,Senior status,"Death, 2019"
+6,Sixth,9,CA06-09,80 Stat. 75,1966,3,"Griffin, Richard Allen",MI,0.693,2005,2026,1,,
+6,Sixth,10,CA06-10,82 Stat. 184,1969,1,"Brooks, Henry Luesing",KY,0.103,1969,1971,0,Death,
+6,Sixth,10,CA06-10,82 Stat. 184,1969,2,"Lively, Pierce",KY,0.103,1972,1989,0,Senior status,"Death, 2016"
+6,Sixth,10,CA06-10,82 Stat. 184,1969,3,"Batchelder, Alice Moore",OH,0.557,1991,2018,0,Senior status,
+6,Sixth,10,CA06-10,82 Stat. 184,1969,4,"Murphy, Eric Earl",OH,0.371,2019,2026,1,,
+6,Sixth,11,CA06-11,92 Stat. 1629,1979,1,"Kennedy, Cornelia Groefsema",MI,-0.4105,1979,1999,0,Senior status,"Death, 2014"
+6,Sixth,11,CA06-11,92 Stat. 1629,1979,2,"Neilson, Susan Bieke",MI,0.693,2005,2006,0,Death,
+6,Sixth,11,CA06-11,92 Stat. 1629,1979,3,"White, Helene N.",MI,0.693,2008,2021,0,Senior status,
+6,Sixth,11,CA06-11,92 Stat. 1629,1979,4,"Davis, Stephanie Dawkins",MI,-0.2945,2022,2026,1,,
+6,Sixth,12,CA06-12,92 Stat. 1629,1979,1,"Martin, Boyce Ficklen, Jr.",KY,-0.2955,1979,2013,0,Retirement,
+6,Sixth,12,CA06-12,92 Stat. 1629,1979,2,"Thapar, Amul Roger",KY,0.6475,2017,2026,1,,
+6,Sixth,13,CA06-13,98 Stat. 333,1984,1,"Milburn, Herbert Theodore",TN,0.283,1984,1996,0,Senior status,"Death, 2016"
+6,Sixth,13,CA06-13,98 Stat. 333,1984,2,"Gilman, Ronald Lee",TN,-0.438,1997,2010,0,Senior status,
+6,Sixth,13,CA06-13,98 Stat. 333,1984,3,"Donald, Bernice Bouie",TN,-0.358,2011,2021,0,Senior status,"Retirement, 2023"
+6,Sixth,13,CA06-13,98 Stat. 333,1984,4,"Mathis, Andre Bernard",TN,-0.32,2022,2026,1,,
+6,Sixth,14,CA06-14,98 Stat. 333,1985,1,"Nelson, David Aldrich",OH,0.692,1985,1999,0,Senior status,"Death, 2010"
+6,Sixth,14,CA06-14,98 Stat. 333,1985,2,"Sutton, Jeffrey S.",OH,0.264,2003,2025,0,Senior status,
+6,Sixth,14,CA06-14,98 Stat. 333,1985,3,"Flowers, Benjamin Michael",,,2026,2026,1,,
+6,Sixth,15,CA06-15,98 Stat. 333,1985,1,"Guy, Ralph B., Jr.",MI,0.692,1985,1994,0,Senior status,"Death, 2026"
+6,Sixth,15,CA06-15,98 Stat. 333,1985,2,"Clay, Eric L.",MI,-0.395,1997,2026,1,,
+6,Sixth,16,CA06-16,98 Stat. 333,1986,1,"Boggs, Danny Julian",KY,0.404,1986,2016,0,Senior status,
+6,Sixth,16,CA06-16,98 Stat. 333,1986,2,"Bush, John Kenneth",KY,0.6475,2017,2026,1,,
+6,Sixth,17,CA06-17,104 Stat. 5089,1993,1,"Daughtrey, Martha Craig",TN,-0.3395,1993,2009,0,Senior status,
+6,Sixth,17,CA06-17,104 Stat. 5089,1993,2,"Stranch, Jane Branstetter",TN,-0.358,2010,2024,0,Senior status,
+6,Sixth,17,CA06-17,104 Stat. 5089,1993,3,"Hermandorfer, Whitney Downs",,,2025,2026,1,,
+7,Seventh,1,CA07-01,26 Stat. 826,1891,1,"Gresham, Walter Quintin",,,1891,1892,0,Resignation,
+7,Seventh,1,CA07-01,26 Stat. 826,1891,2,"Jenkins, James Graham",,,1893,1904,0,Retirement,
+7,Seventh,1,CA07-01,26 Stat. 826,1891,3,"Seaman, William Henry",,,1905,1915,0,Death,
+7,Seventh,1,CA07-01,26 Stat. 826,1891,4,"Evans, Evan Alfred",,,1916,1948,0,Death,
+7,Seventh,1,CA07-01,26 Stat. 826,1891,5,"Duffy, Francis Ryan",WI,-0.374,1949,1965,0,Senior status,"Death, 1979"
+7,Seventh,1,CA07-01,26 Stat. 826,1891,6,"Fairchild, Thomas Edward",WI,-0.5825,1966,1981,0,Senior status,"Death, 2007"
+7,Seventh,1,CA07-01,26 Stat. 826,1891,7,"Coffey, John Louis",WI,0.261,1982,2003,0,Senior status,"Death, 2012"
+7,Seventh,1,CA07-01,26 Stat. 826,1891,8,"Sykes, Diane S.",WI,0.693,2004,2024,0,Senior status,
+7,Seventh,1,CA07-01,26 Stat. 826,1891,9,"Taibleson, Rebecca Liane",,,2025,2026,1,,
+7,Seventh,2,CA07-02,26 Stat. 826,1892,1,"Woods, William Allen",,,1892,1901,0,Death,
+7,Seventh,2,CA07-02,26 Stat. 826,1892,2,"Baker, Francis Elisha",,,1902,1924,0,Death,
+7,Seventh,2,CA07-02,26 Stat. 826,1892,3,"Anderson, Albert Barnes",,,1925,1928,0,Senior status,"Death, 1938"
+7,Seventh,2,CA07-02,26 Stat. 826,1892,4,"Sparks, William Morris",IN,0.4845,1929,1948,0,Senior status,"Death, 1950"
+7,Seventh,2,CA07-02,26 Stat. 826,1892,5,"Finnegan, Philip J.",IL,-0.4465,1949,1958,0,Death,
+7,Seventh,2,CA07-02,26 Stat. 826,1892,6,"Castle, Latham",IL,0.317,1959,1970,0,Senior status,"Death, 1986"
+7,Seventh,2,CA07-02,26 Stat. 826,1892,7,"Sprecher, Robert Arthur",IL,0.099,1971,1982,0,Death,
+7,Seventh,2,CA07-02,26 Stat. 826,1892,8,"Flaum, Joel Martin",IL,0.099,1983,2020,0,Senior status,"Death, 2024"
+7,Seventh,2,CA07-02,26 Stat. 826,1892,9,"Jackson-Akiwumi, Candace Rae",IL,-0.342,2021,2026,1,,
+7,Seventh,3,CA07-03,28 Stat. 643,1895,1,"Showalter, John William",,,1895,1898,0,Death,
+7,Seventh,3,CA07-03,28 Stat. 643,1895,2,"Grosscup, Peter Stenger",,,1899,1911,0,Resignation,
+7,Seventh,3,CA07-03,28 Stat. 643,1895,3,"Alschuler, Samuel",,,1916,1936,0,Senior status,"Death, 1939"
+7,Seventh,3,CA07-03,28 Stat. 643,1895,4,"Treanor, Walter Emanuel",,,1937,1940,0,Death,
+7,Seventh,3,CA07-03,28 Stat. 643,1895,5,"Minton, Sherman",IN,-0.115,1941,1948,0,Appointment to Another Judicial Position,
+7,Seventh,3,CA07-03,28 Stat. 643,1895,6,"Lindley, Walter C.",IL,-0.4465,1949,1957,0,Death,
+7,Seventh,3,CA07-03,28 Stat. 643,1895,7,"Knoch, Winfred George",IL,0.317,1958,1967,0,Senior status,"Death, 1983"
+7,Seventh,3,CA07-03,28 Stat. 643,1895,8,"Kerner, Otto, Jr.",IL,-0.337,1968,1973,0,Resignation,
+7,Seventh,3,CA07-03,28 Stat. 643,1895,9,"Bauer, William Joseph",IL,0.099,1974,1994,0,Senior status,"Death, 2025"
+7,Seventh,3,CA07-03,28 Stat. 643,1895,10,"Wood, Diane Pamela",IL,-0.366,1995,2021,0,Senior status,"Retirement, 2024"
+7,Seventh,3,CA07-03,28 Stat. 643,1895,11,"Lee, John Zihun",IL,-0.342,2022,2026,1,,
+7,Seventh,4,CA07-04,33 Stat. 992,1905,1,"Kohlsaat, Christian Cecil",,,1905,1918,0,Death,
+7,Seventh,4,CA07-04,33 Stat. 992,1905,2,"Page, George True",,,1919,1930,0,Senior status,"Death, 1941"
+7,Seventh,4,CA07-04,33 Stat. 992,1905,3,"FitzHenry, Louis",,,1933,1935,0,Death,
+7,Seventh,4,CA07-04,33 Stat. 992,1905,4,"Major, James Earl",IL,-0.4295,1937,1956,0,Senior status,"Death, 1972"
+7,Seventh,4,CA07-04,33 Stat. 992,1905,5,"Hastings, John Simpson",IN,0.471,1957,1969,0,Senior status,"Death, 1977"
+7,Seventh,4,CA07-04,33 Stat. 992,1905,6,"Pell, Wilbur Frank, Jr.",IN,0.552,1970,1984,0,Senior status,"Death, 2000"
+7,Seventh,4,CA07-04,33 Stat. 992,1905,7,"Manion, Daniel Anthony",IN,0.401,1986,2006,0,Senior status,"Death, 2024"
+7,Seventh,4,CA07-04,33 Stat. 992,1905,8,"Tinder, John Daniel",IN,0.304,2007,2015,0,Senior status,"Retirement, 2015"
+7,Seventh,4,CA07-04,33 Stat. 992,1905,9,"Barrett, Amy Coney",IN,0.445,2017,2019,0,Appointment to Another Judicial Position,
+7,Seventh,4,CA07-04,33 Stat. 992,1905,10,"Kirsch, Thomas Lee II",IN,0.6225,2020,2026,1,,
+7,Seventh,5,CA07-05,36 Stat. 539,1911,1,"Mack, Julian William",,,1911,1929,0,Reassignment,
+7,Seventh,6,CA07-06,52 Stat. 584,1939,1,"Kerner, Otto, Sr.",,-0.337,1939,1952,0,Death,
+7,Seventh,6,CA07-06,52 Stat. 584,1939,2,"Schnackenberg, Elmer Jacob",IL,0.317,1954,1968,0,Death,
+7,Seventh,6,CA07-06,52 Stat. 584,1939,3,"Stevens, John Paul",IL,0.2203,1970,1975,0,Appointment to Another Judicial Position,
+7,Seventh,6,CA07-06,52 Stat. 584,1939,4,"Wood, Harlington, Jr.",IL,0.099,1976,1991,0,Senior status,"Death, 2008"
+7,Seventh,6,CA07-06,52 Stat. 584,1939,5,"Rovner, Ilana Kara Diamond",IL,0.557,1992,2023,0,Senior status,
+7,Seventh,6,CA07-06,52 Stat. 584,1939,6,"Maldonado, Nancy Lee",,,2024,2026,1,,
+7,Seventh,7,CA07-07,63 Stat. 493,1950,1,"Swaim, Hardress Nathan",IL,-0.4465,1950,1956,0,Death,
+7,Seventh,7,CA07-07,63 Stat. 493,1950,2,"Parkinson, William Lynn",IN,0.471,1957,1959,0,Death,
+7,Seventh,7,CA07-07,63 Stat. 493,1950,3,"Kiley, Roger Joseph",IL,-0.58,1961,1973,0,Senior status,"Death, 1974"
+7,Seventh,7,CA07-07,63 Stat. 493,1950,4,"Tone, Philip Willis",IL,0.099,1974,1980,0,Resignation,
+7,Seventh,7,CA07-07,63 Stat. 493,1950,5,"Posner, Richard Allen",IL,0.099,1981,2017,0,Retirement,
+7,Seventh,7,CA07-07,63 Stat. 493,1950,6,"Scudder, Michael Yale, Jr.",IL,0.403,2018,2026,1,,
+7,Seventh,8,CA07-08,75 Stat. 80,1961,1,"Swygert, Luther Merritt",IL,-0.58,1961,1980,0,Senior status,"Death, 1988"
+7,Seventh,8,CA07-08,75 Stat. 80,1961,2,"Eschbach, Jesse Ernest",IN,0.401,1981,1985,0,Senior status,"Death, 2005"
+7,Seventh,8,CA07-08,75 Stat. 80,1961,3,"Kanne, Michael Stephen",IN,0.401,1987,2022,0,Death,
+7,Seventh,8,CA07-08,75 Stat. 80,1961,4,"Kolar, Joshua Paul",IN,-0.32,2024,2026,1,,
+7,Seventh,9,CA07-09,80 Stat. 75,1966,1,"Cummings, Walter Joseph",IL,-0.58,1966,1998,0,Death,
+7,Seventh,9,CA07-09,80 Stat. 75,1966,2,"Williams, Ann Claire",IL,-0.348,1999,2017,0,Senior status,"Retirement, 2018"
+7,Seventh,9,CA07-09,80 Stat. 75,1966,3,"St. Eve, Amy Joan",IL,0.403,2018,2026,1,,
+7,Seventh,10,CA07-10,92 Stat. 1629,1979,1,"Cudahy, Richard Dickson",IL,-0.333,1979,1994,0,Senior status,"Death, 2015"
+7,Seventh,10,CA07-10,92 Stat. 1629,1979,2,"Evans, Terence Thomas",,,1995,2010,0,Senior status,"Death, 2011"
+7,Seventh,10,CA07-10,92 Stat. 1629,1979,3,"Brennan, Michael Brian",WI,0.636,2018,2026,1,,
+7,Seventh,11,CA07-11,98 Stat. 333,1985,1,"Easterbrook, Frank Hoover",IL,0.692,1985,2026,1,,
+7,Seventh,12,CA07-12,98 Stat. 333,1985,1,"Ripple, Kenneth Francis",IN,0.401,1985,2008,0,Senior status,
+7,Seventh,12,CA07-12,98 Stat. 333,1985,2,"Hamilton, David Frank",IN,-0.158,2009,2021,0,Senior status,
+7,Seventh,12,CA07-12,98 Stat. 333,1985,3,"Pryor, Doris Lenea",IN,-0.32,2022,2026,1,,
+8,Eighth,1,CA08-01,26 Stat. 826,1891,1,"Caldwell, Henry Clay",,,1891,1902,0,Retirement,
+8,Eighth,1,CA08-01,26 Stat. 826,1891,2,"Hook, William Cather",,,1903,1920,0,Death,
+8,Eighth,1,CA08-01,26 Stat. 826,1891,3,"Lewis, Robert E.",,,1921,1929,0,Reassignment,
+8,Eighth,2,CA08-02,26 Stat. 826,1892,1,"Sanborn, Walter Henry",,,1892,1927,0,Death,
+8,Eighth,2,CA08-02,26 Stat. 826,1892,2,"Cotteral, John Hazelton",,,1928,1929,0,Reassignment,
+8,Eighth,3,CA08-03,28 Stat. 115,1894,1,"Thayer, Amos Madden",,,1894,1904,0,Death,
+8,Eighth,3,CA08-03,28 Stat. 115,1894,2,"Adams, Elmer Bragg",,,1905,1915,0,Death,
+8,Eighth,3,CA08-03,28 Stat. 115,1894,3,"Stone, Kimbrough",,,1916,1946,0,Senior status,"Death, 1958"
+8,Eighth,3,CA08-03,28 Stat. 115,1894,4,"Collet, John Caskie",MO,-0.374,1947,1955,0,Death,
+8,Eighth,3,CA08-03,28 Stat. 115,1894,5,"Whittaker, Charles Evans",MO,0.281,1956,1957,0,Appointment to Another Judicial Position,
+8,Eighth,3,CA08-03,28 Stat. 115,1894,6,"Matthes, Marion Charles",MO,0.281,1958,1972,0,Senior status,"Death, 1980"
+8,Eighth,3,CA08-03,28 Stat. 115,1894,7,"Webster, William Hedgcock",MO,0.552,1973,1977,0,Resignation,
+8,Eighth,3,CA08-03,28 Stat. 115,1894,8,"McMillian, Theodore",MO,-0.38,1978,2003,0,Senior status,"Death, 2006"
+8,Eighth,3,CA08-03,28 Stat. 115,1894,9,"Benton, William Duane",MO,0.337,2004,2025,0,Senior status,
+8,Eighth,3,CA08-03,28 Stat. 115,1894,10,"Smith, Justin Daniel",,,2026,2026,1,,
+8,Eighth,4,CA08-04,32 Stat. 791,1903,1,"Van Devanter, Willis",,,1903,1910,0,Appointment to Another Judicial Position,
+8,Eighth,4,CA08-04,32 Stat. 791,1903,2,"Smith, Walter Inglewood",,,1911,1921,0,Death,
+8,Eighth,4,CA08-04,32 Stat. 791,1903,3,"Kenyon, William Squire",,,1922,1933,0,Death,
+8,Eighth,4,CA08-04,32 Stat. 791,1903,4,"Faris, Charles Breckenridge",,,1935,1935,0,Senior status,"Death, 1938"
+8,Eighth,4,CA08-04,32 Stat. 791,1903,5,"Thomas, Seth",IA,-0.1095,1936,1953,0,Senior status,"Death, 1962"
+8,Eighth,4,CA08-04,32 Stat. 791,1903,6,"Van Oosterhout, Martin Donald",,,1954,1970,0,Senior status,"Death, 1979"
+8,Eighth,4,CA08-04,32 Stat. 791,1903,7,"Stephenson, Roy Laverne",IA,0.326,1971,1981,0,Senior status,"Death, 1982"
+8,Eighth,4,CA08-04,32 Stat. 791,1903,8,"Fagg, George Gardner",IA,0.3475,1982,1999,0,Senior status,"Death, 2015"
+8,Eighth,4,CA08-04,32 Stat. 791,1903,9,"Melloy, Michael Joseph",IA,0.358,2002,2012,0,Senior status,"Death, 2026"
+8,Eighth,4,CA08-04,32 Stat. 791,1903,10,"Kelly, Jane Louise",IA,-0.351,2013,2026,1,,
+8,Eighth,5,CA08-05,36 Stat. 539,1911,1,"Carland, John Emmett",,,1911,1922,0,Death,
+8,Eighth,6,CA08-06,43 Stat. 1116,1925,1,"Booth, Wilbur Franklin",,,1925,1931,0,Senior status,"Death, 1944"
+8,Eighth,6,CA08-06,43 Stat. 1116,1925,2,"Sanborn, John Benjamin",MN,0.321,1932,1958,0,Senior status,"Death, 1964"
+8,Eighth,6,CA08-06,43 Stat. 1116,1925,3,"Blackmun, Harry Andrew",MN,0.281,1959,1969,0,Appointment to Another Judicial Position,
+8,Eighth,6,CA08-06,43 Stat. 1116,1925,4,"Ross, Donald Roe",NE,0.469,1970,1986,0,Senior status,"Death, 2013"
+8,Eighth,6,CA08-06,43 Stat. 1116,1925,5,"Beam, C[larence] Arlen",NE,0.345,1987,2000,0,Senior status,"Death, 2025"
+8,Eighth,6,CA08-06,43 Stat. 1116,1925,6,"Riley, William Jay",NE,0.344,2001,2017,0,Senior status,"Death, 2023"
+8,Eighth,6,CA08-06,43 Stat. 1116,1925,7,"Grasz, Leonard Steven",NE,0.567,2018,2026,1,,
+8,Eighth,7,CA08-07,43 Stat. 1116,1925,1,"Van Valkenburgh, Arba Seymour",,,1925,1932,0,Senior status,"Death, 1944"
+8,Eighth,7,CA08-07,43 Stat. 1116,1925,2,"Woodrough, Joseph William",NE,-0.306,1933,1961,0,Senior status,"Death, 1977"
+8,Eighth,7,CA08-07,43 Stat. 1116,1925,3,"Mehaffy, Pat",AR,-0.1815,1963,1974,0,Senior status,"Death, 1981"
+8,Eighth,7,CA08-07,43 Stat. 1116,1925,4,"Henley, Jesse Smith",AR,0.506,1975,1982,0,Senior status,"Death, 1997"
+8,Eighth,7,CA08-07,43 Stat. 1116,1925,5,"Bowman, Pasco Middleton II",MO,0.196,1983,2003,0,Senior status,
+8,Eighth,7,CA08-07,43 Stat. 1116,1925,6,"Gruender, Raymond W.",MO,0.337,2004,2026,1,,
+8,Eighth,8,CA08-08,45 Stat. 1346,1929,1,"Gardner, Archibald K.",SD,0.2225,1929,1960,0,Senior status,"Death, 1962"
+8,Eighth,8,CA08-08,45 Stat. 1346,1929,2,"Ridge, Albert Alphonso",MO,-0.315,1961,1964,0,Senior status,"Death, 1967"
+8,Eighth,8,CA08-08,45 Stat. 1346,1929,3,"Gibson, Floyd Robert",MO,-0.315,1965,1979,0,Senior status,"Death, 2001"
+8,Eighth,8,CA08-08,45 Stat. 1346,1929,4,"Gibson, John R.",MO,0.196,1982,1993,0,Senior status,"Death, 2014"
+8,Eighth,8,CA08-08,45 Stat. 1346,1929,5,"Murphy, Diana E.",MN,-0.583,1994,2016,0,Senior status,"Death, 2018"
+8,Eighth,8,CA08-08,45 Stat. 1346,1929,6,"Stras, David Ryan",MN,0.403,2018,2026,1,,
+8,Eighth,9,CA08-09,54 Stat. 219,1940,1,"Johnsen, Harvey M.",NE,-0.086,1940,1965,0,Senior status,"Death, 1975"
+8,Eighth,9,CA08-09,54 Stat. 219,1940,2,"Lay, Donald Pomery",NE,-0.337,1966,1991,0,Senior status,"Death, 2007"
+8,Eighth,9,CA08-09,54 Stat. 219,1940,3,"Arnold, Morris Sheppard",AZ,0.381,1992,2005,0,Senior status,
+8,Eighth,9,CA08-09,54 Stat. 219,1940,4,"Shepherd, Bobby E.",,,2006,2026,1,,
+8,Eighth,10,CA08-10,54 Stat. 219,1941,1,"Riddick, Walter Garrett",AR,-0.16,1941,1953,0,Death,
+8,Eighth,10,CA08-10,54 Stat. 219,1941,2,"Vogel, Charles Joseph",ND,0.0975,1954,1967,0,Senior status,"Death, 1980"
+8,Eighth,10,CA08-10,54 Stat. 219,1941,3,"Bright, Myron H.",ND,-0.371,1968,1985,0,Senior status,"Death, 2016"
+8,Eighth,10,CA08-10,54 Stat. 219,1941,4,"Magill, Frank J.",ND,0.087,1986,1997,0,Senior status,"Death, 2013"
+8,Eighth,10,CA08-10,54 Stat. 219,1941,5,"Kelly, John David",ND,-0.2815,1998,1998,0,Death,
+8,Eighth,10,CA08-10,54 Stat. 219,1941,6,"Bye, Kermit Edward",ND,-0.2815,2000,2015,0,Senior status,"Retirement, 2016"
+8,Eighth,10,CA08-10,54 Stat. 219,1941,7,"Erickson, Ralph R.",ND,0.395,2017,2025,0,Senior status,
+8,Eighth,10,CA08-10,54 Stat. 219,1941,8,"Traynor, Daniel Mack",,,2026,2026,1,,
+8,Eighth,11,CA08-11,80 Stat. 75,1966,1,"Heaney, Gerald William",MN,-0.436,1966,1988,0,Senior status,"Retirement, 2006"
+8,Eighth,11,CA08-11,80 Stat. 75,1966,2,"Loken, James B.",MN,0.195,1990,2026,1,,
+8,Eighth,12,CA08-12,92 Stat. 1629,1980,1,"Arnold, Richard Sheppard",AR,-0.342,1980,2001,0,Senior status,"Death, 2004"
+8,Eighth,12,CA08-12,92 Stat. 1629,1980,2,"Smith, Lavenski R.",AR,0.419,2002,2026,1,,
+8,Eighth,13,CA08-13,98 Stat. 333,1985,1,"Wollman, Roger Leland",SD,0.227,1985,2017,0,Senior status,
+8,Eighth,13,CA08-13,98 Stat. 333,1985,2,"Kobes, Jonathan Allen",SD,0.389,2018,2026,1,,
+8,Eighth,14,CA08-14,104 Stat. 5089,1991,1,"Hansen, David Rasmussen",IA,0.358,1991,2002,0,Senior status,
+8,Eighth,14,CA08-14,104 Stat. 5089,1991,2,"Colloton, Steven M.",IA,0.358,2003,2026,1,,
+9,Ninth,1,CA09-01,26 Stat. 826,1891,1,"Sawyer, Lorenzo",,,1891,1891,0,Death,
+9,Ninth,1,CA09-01,26 Stat. 826,1891,2,"McKenna, Joseph",,,1892,1896,0,Resignation,
+9,Ninth,1,CA09-01,26 Stat. 826,1891,3,"Morrow, William W.",,,1897,1922,0,Senior status,"Death, 1929"
+9,Ninth,1,CA09-01,26 Stat. 826,1891,4,"Rudkin, Frank H.",,,1923,1931,0,Death,
+9,Ninth,1,CA09-01,26 Stat. 826,1891,5,"Garrecht, Francis Arthur",,,1933,1948,0,Death,
+9,Ninth,1,CA09-01,26 Stat. 826,1891,6,"Pope, Walter Lyndon",MT,-0.432,1949,1960,0,Senior status,"Death, 1969"
+9,Ninth,1,CA09-01,26 Stat. 826,1891,7,"Browning, James Robert",MT,-0.461,1961,2000,0,Senior status,"Death, 2012"
+9,Ninth,1,CA09-01,26 Stat. 826,1891,8,"Ikuta, Sandra Segal",CA,0.693,2006,2024,0,Senior status,"Death, 2025"
+9,Ninth,1,CA09-01,26 Stat. 826,1891,9,"Tung, Eric Chunyee",,,2025,2026,1,,
+9,Ninth,2,CA09-02,26 Stat. 826,1892,1,"Gilbert, William Ball",,,1892,1931,0,Death,
+9,Ninth,2,CA09-02,26 Stat. 826,1892,2,"Denman, William",CA,-0.179,1935,1957,0,Senior status,"Death, 1959"
+9,Ninth,2,CA09-02,26 Stat. 826,1892,3,"Hamlin, Oliver Deveta, Jr.",CA,0.1625,1958,1963,0,Senior status,"Death, 1973"
+9,Ninth,2,CA09-02,26 Stat. 826,1892,4,"Ely, Walter Raleigh, Jr.",CA,-0.3405,1964,1979,0,Senior status,"Death, 1984"
+9,Ninth,2,CA09-02,26 Stat. 826,1892,5,"Norris, William Albert",CA,-0.387,1980,1994,0,Senior status,"Retirement, 1997"
+9,Ninth,2,CA09-02,26 Stat. 826,1892,6,"Fletcher, William A.",CA,-0.359,1998,2021,0,Senior status,
+9,Ninth,2,CA09-02,26 Stat. 826,1892,7,"Thomas, Holly Aiyisha",CA,-0.4547,2022,2026,1,,
+9,Ninth,3,CA09-03,28 Stat. 665,1895,1,"Ross, Erskine Mayo",,,1895,1924,0,Senior status,"Death, 1928"
+9,Ninth,3,CA09-03,28 Stat. 665,1895,2,"McCamant, Wallace",,,1925,1926,0,Recess Appointment-Not Confirmed,
+9,Ninth,3,CA09-03,28 Stat. 665,1895,3,"Dietrich, Frank Sigel",,,1927,1930,0,Death,
+9,Ninth,3,CA09-03,28 Stat. 665,1895,4,"Sawtelle, William Henry",,,1931,1934,0,Death,
+9,Ninth,3,CA09-03,28 Stat. 665,1895,5,"Mathews, Clifton",AZ,-0.226,1935,1953,0,Senior status,"Death, 1962"
+9,Ninth,3,CA09-03,28 Stat. 665,1895,6,"Fee, James Alger",OR,0.225,1954,1958,0,Death,
+9,Ninth,3,CA09-03,28 Stat. 665,1895,7,"Koelsch, Montgomery Oliver",ID,0.402,1959,1975,0,Senior status,"Death, 1992"
+9,Ninth,3,CA09-03,28 Stat. 665,1895,8,"Anderson, J. Blaine",ID,0.492,1976,1988,0,Death,
+9,Ninth,3,CA09-03,28 Stat. 665,1895,9,"Nelson, Thomas G.",ID,0.5895,1990,2003,0,Senior status,"Death, 2011"
+9,Ninth,3,CA09-03,28 Stat. 665,1895,10,"Smith, N[orman] Randy",ID,0.499,2007,2017,0,Senior status,
+9,Ninth,3,CA09-03,28 Stat. 665,1895,11,"Nelson, Ryan Douglas",ID,0.528,2018,2026,1,,
+9,Ninth,4,CA09-04,36 Stat. 539,1911,1,"Hunt, William Henry",,,1911,1928,0,Senior status,"Retirement, 1928"
+9,Ninth,5,CA09-05,45 Stat. 1414,1929,1,"Wilbur, Curtis Dwight",,,1929,1944,0,Senior status,"Death, 1954"
+9,Ninth,5,CA09-05,45 Stat. 1414,1929,2,"Orr, William Edwin",NV,-0.095,1945,1955,0,Senior status,"Death, 1965"
+9,Ninth,5,CA09-05,45 Stat. 1414,1929,3,"Barnes, Stanley Nelson",CA,0.1625,1956,1970,0,Senior status,"Death, 1990"
+9,Ninth,5,CA09-05,45 Stat. 1414,1929,4,"Choy, Herbert Young Cho",HI,0.165,1971,1984,0,Senior status,"Death, 2004"
+9,Ninth,5,CA09-05,45 Stat. 1414,1929,5,"Brunetti, Melvin T.",NV,0.4905,1985,1999,0,Senior status,"Death, 2009"
+9,Ninth,5,CA09-05,45 Stat. 1414,1929,6,"Rawlinson, Johnnie B.",NV,-0.2585,2000,2026,1,,
+9,Ninth,6,CA09-06,49 Stat. 508,1935,1,"Haney, Bert Emory",,,1935,1943,0,Death,
+9,Ninth,6,CA09-06,49 Stat. 508,1935,2,"Bone, Homer Truett",WA,-0.2683,1944,1955,0,Senior status,"Death, 1970"
+9,Ninth,6,CA09-06,49 Stat. 508,1935,3,"Hamley, Frederick George",WA,0.281,1956,1971,0,Senior status,"Death, 1975"
+9,Ninth,6,CA09-06,49 Stat. 508,1935,4,"Sneed, Joseph Tyree III",CA,0.552,1973,1987,0,Senior status,"Death, 2008"
+9,Ninth,6,CA09-06,49 Stat. 508,1935,5,"Trott, Stephen S.",ID,0.5895,1988,2004,0,Senior status,
+9,Ninth,6,CA09-06,49 Stat. 508,1935,6,"Owens, John Byron",CA,-0.359,2014,2026,1,,
+9,Ninth,7,CA09-07,50 Stat. 64,1937,1,"Stephens, Albert Lee, Sr.",CA,-0.179,1937,1960,0,Senior status,"Death, 1965"
+9,Ninth,7,CA09-07,50 Stat. 64,1937,2,"Duniway, Benjamin Cushing",CA,-0.219,1961,1976,0,Senior status,"Death, 1986"
+9,Ninth,7,CA09-07,50 Stat. 64,1937,3,"Hug, Procter Ralph, Jr.",NV,-0.211,1977,2002,0,Senior status,"Retirement, 2017"
+9,Ninth,7,CA09-07,50 Stat. 64,1937,4,"Bybee, Jay S.",,0.693,2003,2019,0,Senior status,
+9,Ninth,7,CA09-07,50 Stat. 64,1937,5,"VanDyke, Lawrence James Christopher",NV,0.403,2020,2026,1,,
+9,Ninth,8,CA09-08,50 Stat. 64,1937,1,"Healy, William",ID,-0.15,1937,1958,0,Senior status,"Death, 1962"
+9,Ninth,8,CA09-08,50 Stat. 64,1937,2,"Merrill, Charles Merton",NV,0.281,1959,1974,0,Senior status,"Death, 1996"
+9,Ninth,8,CA09-08,50 Stat. 64,1937,3,"Kennedy, Anthony McLeod",CA,0.506,1975,1988,0,Appointment to Another Judicial Position,
+9,Ninth,8,CA09-08,50 Stat. 64,1937,4,"Rymer, Pamela Ann",CA,0.352,1989,2011,0,Death,
+9,Ninth,8,CA09-08,50 Stat. 64,1937,5,"Watford, Paul Jeffrey",CA,-0.359,2012,2022,0,Resignation,
+9,Ninth,8,CA09-08,50 Stat. 64,1937,6,"de Alba, Ana Isabel",CA,-0.3913,2023,2026,1,,
+9,Ninth,9,CA09-09,68 Stat. 8,1954,1,"Lemmon, Dal Millington",CA,0.1625,1954,1957,0,Death,
+9,Ninth,9,CA09-09,68 Stat. 8,1954,2,"Jertberg, Gilbert H.",CA,0.1625,1958,1966,0,Senior status,"Death, 1973"
+9,Ninth,9,CA09-09,68 Stat. 8,1954,3,"Carter, James Marshall",CA,-0.337,1967,1971,0,Senior status,"Death, 1979"
+9,Ninth,9,CA09-09,68 Stat. 8,1954,4,"Wallace, John Clifford",CA,0.552,1972,1996,0,Senior status,
+9,Ninth,9,CA09-09,68 Stat. 8,1954,5,"Wardlaw, Kim McLane",CA,-0.359,1998,2026,1,,
+9,Ninth,10,CA09-10,68 Stat. 8,1954,1,"Chambers, Richard Harvey",AZ,0.641,1954,1976,0,Senior status,"Death, 1994"
+9,Ninth,10,CA09-10,68 Stat. 8,1954,2,"Tang, Thomas",AZ,-0.216,1977,1993,0,Senior status,"Death, 1995"
+9,Ninth,10,CA09-10,68 Stat. 8,1954,3,"Hawkins, Michael Daly",AZ,-0.216,1994,2010,0,Senior status,
+9,Ninth,10,CA09-10,68 Stat. 8,1954,4,"Murguia, Mary Helen",AZ,-0.358,2011,2026,1,,
+9,Ninth,11,CA09-11,82 Stat. 184,1968,1,"Hufstedler, Shirley Ann Mount",CA,-0.337,1968,1979,0,Resignation,
+9,Ninth,11,CA09-11,82 Stat. 184,1968,2,"Boochever, Robert",AK,-0.284,1980,1985,0,Senior status,"Death, 2011"
+9,Ninth,11,CA09-11,82 Stat. 184,1968,3,"O'Scannlain, Diarmuid Fionntain",OR,0.0955,1986,2016,0,Senior status,
+9,Ninth,11,CA09-11,82 Stat. 184,1968,4,"Forrest, Danielle Jo",,,2019,2026,1,,
+9,Ninth,12,CA09-12,82 Stat. 184,1969,1,"Wright, Eugene Allen",WA,0.552,1969,1983,0,Senior status,"Death, 2002"
+9,Ninth,12,CA09-12,82 Stat. 184,1969,2,"Beezer, Robert R.",WA,0.255,1984,1996,0,Senior status,"Death, 2012"
+9,Ninth,12,CA09-12,82 Stat. 184,1969,3,"Gould, Ronald Murray",WA,-0.352,1999,2026,1,,
+9,Ninth,13,CA09-13,82 Stat. 184,1969,1,"Kilkenny, John Francis",OR,0.0955,1969,1970,0,Senior status,"Death, 1995"
+9,Ninth,13,CA09-13,82 Stat. 184,1969,2,"Goodwin, Alfred Theodore",OR,0.0955,1971,1990,0,Senior status,"Death, 2022"
+9,Ninth,13,CA09-13,82 Stat. 184,1969,3,"Kleinfeld, Andrew Jay",AK,0.2825,1991,2010,0,Senior status,"Death, 2025"
+9,Ninth,13,CA09-13,82 Stat. 184,1969,4,"Christen, Morgan",AK,-0.235,2012,2026,1,,
+9,Ninth,14,CA09-14,82 Stat. 184,1969,1,"Trask, Ozell Miller",AZ,0.5765,1969,1979,0,Senior status,"Death, 1984"
+9,Ninth,14,CA09-14,82 Stat. 184,1969,2,"Canby, William Cameron, Jr.",AZ,-0.216,1980,1996,0,Senior status,
+9,Ninth,14,CA09-14,82 Stat. 184,1969,3,"Silverman, Barry G.",AZ,-0.438,1998,2016,0,Senior status,
+9,Ninth,14,CA09-14,82 Stat. 184,1969,4,"Bade, Bridget Shelton",AZ,0.345,2019,2026,1,,
+9,Ninth,15,CA09-15,92 Stat. 1629,1979,1,"Schroeder, Mary Murphy",AZ,-0.216,1979,2011,0,Senior status,
+9,Ninth,15,CA09-15,92 Stat. 1629,1979,2,"Hurwitz, Andrew David",AZ,-0.358,2012,2021,0,Senior status,
+9,Ninth,15,CA09-15,92 Stat. 1629,1979,3,"Desai, Roopali H.",AZ,-0.1585,2022,2026,1,,
+9,Ninth,16,CA09-16,92 Stat. 1629,1979,1,"Skopil, Otto Richard, Jr.",OR,-0.504,1979,1986,0,Senior status,"Death, 2012"
+9,Ninth,16,CA09-16,92 Stat. 1629,1979,2,"Leavy, Edward",OR,0.0955,1987,1997,0,Senior status,"Death, 2023"
+9,Ninth,16,CA09-16,92 Stat. 1629,1979,3,"Graber, Susan",OR,-0.33,1998,2020,0,Senior status,
+9,Ninth,16,CA09-16,92 Stat. 1629,1979,4,"Sung, Jennifer",OR,-0.3875,2021,2026,1,,
+9,Ninth,17,CA09-17,92 Stat. 1629,1979,1,"Fletcher, Betty Binns",WA,-0.3105,1979,1998,0,Senior status,"Death, 2012"
+9,Ninth,17,CA09-17,92 Stat. 1629,1979,2,"Tallman, Richard C.",WA,-0.352,2000,2018,0,Senior status,
+9,Ninth,17,CA09-17,92 Stat. 1629,1979,3,"Miller, Eric David",WA,0.403,2019,2026,1,,
+9,Ninth,18,CA09-18,92 Stat. 1629,1979,1,"Farris, Joseph Jerome",WA,-0.3105,1979,1995,0,Senior status,"Death, 2020"
+9,Ninth,18,CA09-18,92 Stat. 1629,1979,2,"McKeown, M. Margaret",WA,-0.352,1998,2021,0,Senior status,
+9,Ninth,18,CA09-18,92 Stat. 1629,1979,3,"Mendoza, Salvador, Jr.",,,2022,2026,1,,
+9,Ninth,19,CA09-19,92 Stat. 1629,1979,1,"Alarcón, Arthur Lawrence",CA,-0.387,1979,1992,0,Senior status,"Death, 2015"
+9,Ninth,19,CA09-19,92 Stat. 1629,1979,2,"Tashima, Atsushi Wallace",CA,-0.359,1996,2004,0,Senior status,
+9,Ninth,19,CA09-19,92 Stat. 1629,1979,3,"Smith, Milan Dale, Jr.",CA,0.693,2006,2026,1,,
+9,Ninth,20,CA09-20,92 Stat. 1629,1979,1,"Pregerson, Harry",CA,-0.387,1979,2015,0,Senior status,"Death, 2017"
+9,Ninth,20,CA09-20,92 Stat. 1629,1979,2,"Collins, Daniel Paul",CA,0.403,2019,2026,1,,
+9,Ninth,21,CA09-21,92 Stat. 1629,1979,1,"Ferguson, Warren John",CA,-0.387,1979,1986,0,Senior status,"Death, 2008"
+9,Ninth,21,CA09-21,92 Stat. 1629,1979,2,"Fernandez, Ferdinand Francis",CA,0.352,1989,2002,0,Senior status,
+9,Ninth,21,CA09-21,92 Stat. 1629,1979,3,"Callahan, Consuelo Maria",CA,0.693,2003,2026,1,,
+9,Ninth,22,CA09-22,92 Stat. 1629,1979,1,"Poole, Cecil F.",CA,-0.387,1979,1996,0,Senior status,"Death, 1997"
+9,Ninth,22,CA09-22,92 Stat. 1629,1979,2,"Paez, Richard A.",CA,-0.359,2000,2020,0,Senior status,
+9,Ninth,22,CA09-22,92 Stat. 1629,1979,3,"Koh, Lucy Haeran",CA,-0.4547,2021,2026,1,,
+9,Ninth,23,CA09-23,92 Stat. 1629,1979,1,"Nelson, Dorothy Wright",CA,-0.387,1979,1995,0,Senior status,
+9,Ninth,23,CA09-23,92 Stat. 1629,1979,2,"Thomas, Sidney Runyan",MT,-0.212,1996,2022,0,Senior status,
+9,Ninth,23,CA09-23,92 Stat. 1629,1979,3,"Johnstone, Anthony Devos",MT,-0.214,2023,2026,1,,
+9,Ninth,24,CA09-24,92 Stat. 1629,1980,1,"Reinhardt, Stephen Roy",CA,-0.387,1980,2018,0,Death,
+9,Ninth,24,CA09-24,92 Stat. 1629,1980,2,"Lee, Kenneth Kiyul",CA,0.403,2019,2026,1,,
+9,Ninth,25,CA09-25,98 Stat. 333,1984,1,"Wiggins, Charles Edward",CA,0.352,1984,1996,0,Senior status,"Death, 2000"
+9,Ninth,25,CA09-25,98 Stat. 333,1984,2,"Bea, Carlos T.",CA,0.693,2003,2018,0,Senior status,
+9,Ninth,25,CA09-25,98 Stat. 333,1984,3,"Bumatay, Patrick Joseph",CA,0.403,2019,2026,1,,
+9,Ninth,26,CA09-26,98 Stat. 333,1984,1,"Hall, Cynthia Holcomb",CA,0.352,1984,1997,0,Senior status,"Death, 2011"
+9,Ninth,26,CA09-26,98 Stat. 333,1984,2,"Clifton, Richard R.",HI,0.693,2002,2016,0,Senior status,
+9,Ninth,26,CA09-26,98 Stat. 333,1984,3,"Bennett, Mark Jeremy",HI,0.403,2018,2026,1,,
+9,Ninth,27,CA09-27,98 Stat. 333,1985,1,"Kozinski, Alex",CA,0.352,1985,2017,0,Retirement,
+9,Ninth,27,CA09-27,98 Stat. 333,1985,2,"Bress, Daniel Aaron",CA,0.403,2019,2026,1,,
+9,Ninth,28,CA09-28,98 Stat. 333,1985,1,"Thompson, David R.",CA,0.352,1985,1998,0,Senior status,"Death, 2011"
+9,Ninth,28,CA09-28,98 Stat. 333,1985,2,"Fisher, Raymond C.",CA,-0.359,1999,2013,0,Senior status,"Death, 2020"
+9,Ninth,28,CA09-28,98 Stat. 333,1985,3,"Friedland, Michelle Taryn",CA,-0.359,2014,2026,1,,
+9,Ninth,29,CA09-29,98 Stat. 333,1985,1,"Noonan, John T., Jr.",CA,0.352,1985,1996,0,Senior status,"Death, 2017"
+9,Ninth,29,CA09-29,98 Stat. 333,1985,2,"Berzon, Marsha Siegel",CA,-0.359,2000,2021,0,Senior status,
+9,Ninth,29,CA09-29,98 Stat. 333,1985,3,"Sanchez, Gabriel Patrick",CA,-0.4547,2022,2026,1,,
+9,Ninth,30,CA09-30,121 Stat. 2534,2012,1,"Nguyen, Jacqueline Hong-Ngoc",CA,-0.359,2012,2026,1,,
+10,Tenth,1,CA10-01,45 Stat. 1346,1929,1,"Lewis, Robert E.",,,1929,1939,0,Senior status,"Death, 1941"
+10,Tenth,1,CA10-01,45 Stat. 1346,1929,2,"Murrah, Alfred Paul",OK,-0.1875,1940,1970,0,Senior status,"Death, 1975"
+10,Tenth,1,CA10-01,45 Stat. 1346,1929,3,"Doyle, William Edward",CO,0.3385,1971,1984,0,Senior status,"Death, 1986"
+10,Tenth,1,CA10-01,45 Stat. 1346,1929,4,"Ebel, David M.",CO,0.508,1988,2005,0,Senior status,
+10,Tenth,1,CA10-01,45 Stat. 1346,1929,5,"Gorsuch, Neil M.",CO,0.572,2006,2016,0,Appointment to Another Judicial Position,
+10,Tenth,1,CA10-01,45 Stat. 1346,1929,6,"Eid, Allison Hartwell",CO,0.444,2017,2026,1,,
+10,Tenth,2,CA10-02,45 Stat. 1346,1929,1,"Cotteral, John Hazelton",,,1929,1932,0,Death,
+10,Tenth,2,CA10-02,45 Stat. 1346,1929,2,"Bratton, Sam Gilbert",NM,-0.2045,1933,1961,0,Senior status,"Death, 1963"
+10,Tenth,2,CA10-02,45 Stat. 1346,1929,3,"Seth, Oliver",NM,-0.2035,1962,1984,0,Senior status,"Death, 1996"
+10,Tenth,2,CA10-02,45 Stat. 1346,1929,4,"Baldock, Bobby Ray",NM,0.257,1985,2000,0,Senior status,
+10,Tenth,2,CA10-02,45 Stat. 1346,1929,5,"Hartz, Harris L.",NM,0.257,2001,2026,1,,
+10,Tenth,3,CA10-03,45 Stat. 1346,1929,1,"Phillips, Orie Leon",NM,0.227,1929,1955,0,Senior status,"Death, 1974"
+10,Tenth,3,CA10-03,45 Stat. 1346,1929,2,"Lewis, David Thomas",UT,0.3795,1956,1976,0,Senior status,"Death, 1983"
+10,Tenth,3,CA10-03,45 Stat. 1346,1929,3,"McKay, Monroe G.",UT,-0.504,1977,1993,0,Senior status,"Death, 2020"
+10,Tenth,3,CA10-03,45 Stat. 1346,1929,4,"Murphy, Michael R.",UT,-0.438,1995,2012,0,Senior status,
+10,Tenth,3,CA10-03,45 Stat. 1346,1929,5,"McHugh, Carolyn Baldwin",UT,-0.358,2014,2026,1,,
+10,Tenth,4,CA10-04,45 Stat. 1346,1929,1,"McDermott, George Thomas",,,1929,1936,0,Death,
+10,Tenth,4,CA10-04,45 Stat. 1346,1929,2,"Williams, Robert Lee",,,1937,1938,0,Senior status,"Death, 1948"
+10,Tenth,4,CA10-04,45 Stat. 1346,1929,3,"Huxman, Walter August",KS,-0.368,1939,1956,0,Senior status,"Death, 1972"
+10,Tenth,4,CA10-04,45 Stat. 1346,1929,4,"Breitenstein, Jean Sala",CO,0.308,1957,1969,0,Senior status,"Death, 1986"
+10,Tenth,4,CA10-04,45 Stat. 1346,1929,5,"McWilliams, Robert Hugh, Jr.",CO,0.3385,1970,1984,0,Senior status,"Death, 2013"
+10,Tenth,4,CA10-04,45 Stat. 1346,1929,6,"Porfilio, John Carbone",,,1985,1999,0,Senior status,
+10,Tenth,4,CA10-04,45 Stat. 1346,1929,7,"Tymkovich, Timothy M.",CO,0.401,2003,2026,1,,
+10,Tenth,5,CA10-05,63 Stat. 493,1949,1,"Pickett, John Coleman",WY,-0.2005,1949,1965,0,Senior status,"Death, 1983"
+10,Tenth,5,CA10-05,63 Stat. 493,1949,2,"Hickey, John Joseph",WY,-0.24,1966,1970,0,Death,
+10,Tenth,5,CA10-05,63 Stat. 493,1949,3,"Barrett, James Emmett",WY,0.489,1971,1987,0,Senior status,"Death, 2011"
+10,Tenth,5,CA10-05,63 Stat. 493,1949,4,"Brorby, Wade",WY,0.4485,1988,2001,0,Senior status,
+10,Tenth,5,CA10-05,63 Stat. 493,1949,5,"O'Brien, Terrence L.",WY,0.4955,2002,2012,0,Senior status,
+10,Tenth,5,CA10-05,63 Stat. 493,1949,6,"Phillips, Gregory Alan",WY,-0.358,2013,2026,1,,
+10,Tenth,6,CA10-06,75 Stat. 80,1961,1,"Hill, Delmas Carl",KS,-0.472,1961,1976,0,Senior status,"Death, 1989"
+10,Tenth,6,CA10-06,75 Stat. 80,1961,2,"Logan, James Kenneth",KS,-0.504,1977,1994,0,Senior status,"Retirement, 1998"
+10,Tenth,6,CA10-06,75 Stat. 80,1961,3,"Briscoe, Mary Beck",KS,-0.438,1995,2021,0,Senior status,
+10,Tenth,6,CA10-06,75 Stat. 80,1961,4,"Federico, Richard Edward Neel",KS,-0.32,2023,2026,1,,
+10,Tenth,7,CA10-07,82 Stat. 184,1968,1,"Holloway, William Judson, Jr.",OK,-0.332,1968,1992,0,Senior status,"Death, 2014"
+10,Tenth,7,CA10-07,82 Stat. 184,1968,2,"Henry, Robert Harlan",OK,-0.142,1994,2010,0,Resignation,
+10,Tenth,7,CA10-07,82 Stat. 184,1968,3,"Bacharach, Robert Edwin",OK,-0.358,2013,2026,1,,
+10,Tenth,8,CA10-08,92 Stat. 1629,1979,1,"Seymour, Stephanie Kulp",OK,-0.142,1979,2005,0,Senior status,
+10,Tenth,8,CA10-08,92 Stat. 1629,1979,2,"Holmes, Jerome A.",OK,0.667,2006,2026,1,,
+10,Tenth,9,CA10-09,98 Stat. 333,1985,1,"Anderson, Stephen Hale",UT,0.4385,1985,2000,0,Senior status,
+10,Tenth,9,CA10-09,98 Stat. 333,1985,2,"McConnell, Michael W.",UT,0.3565,2002,2009,0,Resignation,
+10,Tenth,9,CA10-09,98 Stat. 333,1985,3,"Matheson, Scott Milne, Jr.",UT,-0.358,2010,2026,1,,
+10,Tenth,10,CA10-10,98 Stat. 333,1985,1,"Tacha, Deanell Reece",KS,0.261,1985,2011,0,Senior status,"Retirement, 2011"
+10,Tenth,10,CA10-10,98 Stat. 333,1985,2,"Moritz, Nancy Louise",KS,-0.358,2014,2026,1,,
+10,Tenth,11,CA10-11,104 Stat. 5089,1992,1,"Kelly, Paul Joseph, Jr.",NM,0.257,1992,2017,0,Senior status,
+10,Tenth,11,CA10-11,104 Stat. 5089,1992,2,"Carson, Joel McElroy III",NM,0.403,2018,2026,1,,
+10,Tenth,12,CA10-12,104 Stat. 5089,1995,1,"Lucero, Carlos F.",CO,-0.141,1995,2020,0,Senior status,
+10,Tenth,12,CA10-12,104 Stat. 5089,1995,2,"Rossman, Veronica Sophia",CO,-0.236,2021,2026,1,,
+11,Eleventh,1,CA11-01,94 Stat. 1994,1981,1,"Godbold, John Cooper",AL,-0.2345,1981,1987,0,Senior status,"Death, 2009"
+11,Eleventh,1,CA11-01,94 Stat. 1994,1981,2,"Cox, Emmett Ripley",AL,0.692,1988,2000,0,Senior status,"Death, 2021"
+11,Eleventh,1,CA11-01,94 Stat. 1994,1981,3,"Pryor, William Holcombe, Jr.",AL,0.4975,2005,2026,1,,
+11,Eleventh,2,CA11-02,94 Stat. 1994,1981,1,"Roney, Paul Hitch",FL,0.306,1981,1989,0,Senior status,"Death, 2006"
+11,Eleventh,2,CA11-02,94 Stat. 1994,1981,2,"Barkett, Rosemary",FL,-0.231,1994,2013,0,Retirement,
+11,Eleventh,2,CA11-02,94 Stat. 1994,1981,3,"Rosenbaum, Robin Stacie",FL,-0.193,2014,2026,1,,
+11,Eleventh,3,CA11-03,94 Stat. 1994,1981,1,"Tjoflat, Gerald Bard",FL,0.506,1981,2018,0,Senior status,
+11,Eleventh,3,CA11-03,94 Stat. 1994,1981,2,"Luck, Robert Joshua",FL,0.6475,2019,2026,1,,
+11,Eleventh,4,CA11-04,94 Stat. 1994,1981,1,"Hill, James Clinkscales",GA,0.506,1981,1989,0,Senior status,"Death, 2017"
+11,Eleventh,4,CA11-04,94 Stat. 1994,1981,2,"Birch, Stanley F., Jr.",GA,0.557,1990,2010,0,Retirement,
+11,Eleventh,4,CA11-04,94 Stat. 1994,1981,3,"Pryor, Jill Anne",GA,-0.358,2014,2026,1,,
+11,Eleventh,5,CA11-05,94 Stat. 1994,1981,1,"Fay, Peter Thorp",FL,0.506,1981,1994,0,Senior status,"Death, 2021"
+11,Eleventh,5,CA11-05,94 Stat. 1994,1981,2,"Marcus, Stanley",FL,-0.231,1997,2018,0,Senior status,
+11,Eleventh,5,CA11-05,94 Stat. 1994,1981,3,"Lagoa, Barbara",FL,0.6475,2019,2026,1,,
+11,Eleventh,6,CA11-06,94 Stat. 1994,1981,1,"Vance, Robert Smith",AL,-0.02,1981,1989,0,Death,
+11,Eleventh,6,CA11-06,94 Stat. 1994,1981,2,"Dubina, Joel Fredrick",AL,0.557,1990,2013,0,Senior status,
+11,Eleventh,6,CA11-06,94 Stat. 1994,1981,3,"Newsom, Kevin Christopher",AL,0.5183,2017,2026,1,,
+11,Eleventh,7,CA11-07,94 Stat. 1994,1981,1,"Kravitch, Phyllis A.",GA,-0.118,1981,1996,0,Senior status,"Death, 2017"
+11,Eleventh,7,CA11-07,94 Stat. 1994,1981,2,"Hull, Frank M.",GA,-0.22,1997,2017,0,Senior status,
+11,Eleventh,7,CA11-07,94 Stat. 1994,1981,3,"Branch, Elizabeth Lee",GA,0.482,2018,2026,1,,
+11,Eleventh,8,CA11-08,94 Stat. 1994,1981,1,"Johnson, Frank Minis, Jr.",AL,-0.1995,1981,1991,0,Senior status,"Death, 1999"
+11,Eleventh,8,CA11-08,94 Stat. 1994,1981,2,"Carnes, Edward Earl",AL,0.557,1992,2019,0,Senior status,
+11,Eleventh,8,CA11-08,94 Stat. 1994,1981,3,"Brasher, Andrew Lynn",AL,0.446,2020,2026,1,,
+11,Eleventh,9,CA11-09,94 Stat. 1994,1981,1,"Anderson, R[obert] Lanier III",GA,-0.118,1981,2009,0,Senior status,
+11,Eleventh,9,CA11-09,94 Stat. 1994,1981,2,"Martin, Beverly Baldwin",GA,-0.358,2010,2021,0,Retirement,
+11,Eleventh,9,CA11-09,94 Stat. 1994,1981,3,"Abudu, Nancy Gbana",GA,-0.423,2023,2026,1,,
+11,Eleventh,10,CA11-10,94 Stat. 1994,1981,1,"Henderson, Albert John",GA,-0.118,1981,1985,0,Senior status,"Death, 1999"
+11,Eleventh,10,CA11-10,94 Stat. 1994,1981,2,"Edmondson, James Larry",GA,0.333,1986,2012,0,Senior status,
+11,Eleventh,10,CA11-10,94 Stat. 1994,1981,3,"Carnes, Julie E.",GA,-0.358,2014,2017,0,Senior status,
+11,Eleventh,10,CA11-10,94 Stat. 1994,1981,4,"Grant, Britt Cagle",GA,0.482,2018,2026,1,,
+11,Eleventh,11,CA11-11,94 Stat. 1994,1981,1,"Hatchett, Joseph Woodrow",FL,-0.1965,1981,1998,0,Retirement,
+11,Eleventh,11,CA11-11,94 Stat. 1994,1981,2,"Wilson, Charles R.",FL,-0.231,1999,2024,0,Senior status,
+11,Eleventh,11,CA11-11,94 Stat. 1994,1981,3,"Kidd, Embry Jerode",,,2025,2026,1,,
+11,Eleventh,12,CA11-12,94 Stat. 1994,1981,1,"Clark, Thomas Alonzo",FL,-0.1965,1981,1991,0,Senior status,"Death, 2005"
+11,Eleventh,12,CA11-12,94 Stat. 1994,1981,2,"Black, Susan Harrell",FL,0.466,1992,2011,0,Senior status,
+11,Eleventh,12,CA11-12,94 Stat. 1994,1981,3,"Jordan, Adalberto Jose",FL,-0.193,2012,2026,1,,
+12,D.C.,1,CA12-01,27 Stat. 434,1893,1,"Alvey, Richard Henry",,,1893,1904,0,Retirement,
+12,D.C.,1,CA12-01,27 Stat. 434,1893,2,"Shepard, Seth",,,1905,1916,0,Retirement,
+12,D.C.,1,CA12-01,27 Stat. 434,1893,3,"Smyth, Constantine Joseph",,,1917,1923,0,Death,
+12,D.C.,1,CA12-01,27 Stat. 434,1893,4,"Martin, George Ewing",,,1924,1936,0,Senior status,"Death, 1948"
+12,D.C.,1,CA12-01,27 Stat. 434,1893,5,"Groner, Duncan Lawrence",,,1937,1947,0,Senior status,"Death, 1957"
+12,D.C.,1,CA12-01,27 Stat. 434,1893,6,"Stephens, Harold Montelle",,-0.374,1948,1948,0,Reassignment,
+12,D.C.,2,CA12-02,27 Stat. 434,1893,1,"Morris, Martin Ferdinand",,,1893,1904,0,Retirement,
+12,D.C.,2,CA12-02,27 Stat. 434,1893,2,"McComas, Louis Emory",,,1905,1906,0,Death,
+12,D.C.,2,CA12-02,27 Stat. 434,1893,3,"Van Orsdel, Josiah Alexander",,,1907,1936,0,Death,
+12,D.C.,2,CA12-02,27 Stat. 434,1893,4,"Miller, Justin",,,1937,1944,0,Resignation,
+12,D.C.,2,CA12-02,27 Stat. 434,1893,5,"Prettyman, Elijah Barrett",,-0.371,1945,1961,0,Senior status,"Death, 1971"
+12,D.C.,2,CA12-02,27 Stat. 434,1893,6,"Wright, James Skelly",,-0.472,1962,1985,0,Senior status,"Death, 1988"
+12,D.C.,2,CA12-02,27 Stat. 434,1893,7,"Ginsburg, Douglas Howard",,0.692,1986,2011,0,Senior status,
+12,D.C.,2,CA12-02,27 Stat. 434,1893,8,"Pillard, Cornelia Thayer Livingston",,-0.358,2013,2026,1,,
+12,D.C.,3,CA12-03,27 Stat. 434,1893,1,"Shepard, Seth",,,1893,1904,0,Appointment to Another Judicial Position,
+12,D.C.,3,CA12-03,27 Stat. 434,1893,2,"Duell, Charles Holland",,,1905,1905,0,Resignation,
+12,D.C.,3,CA12-03,27 Stat. 434,1893,3,"Robb, Charles Henry",,,1906,1936,0,Senior status,"Death, 1939"
+12,D.C.,3,CA12-03,27 Stat. 434,1893,4,"Vinson, Frederick Moore",,-0.368,1937,1943,0,Resignation,
+12,D.C.,3,CA12-03,27 Stat. 434,1893,5,"Miller, Wilbur Kingsbury",,-0.371,1945,1964,0,Senior status,"Death, 1976"
+12,D.C.,3,CA12-03,27 Stat. 434,1893,6,"Leventhal, Harold",,-0.337,1965,1979,0,Death,
+12,D.C.,3,CA12-03,27 Stat. 434,1893,7,"Ginsburg, Ruth Bader",,-0.504,1980,1993,0,Appointment to Another Judicial Position,
+12,D.C.,3,CA12-03,27 Stat. 434,1893,8,"Tatel, David S.",MD,-0.4025,1994,2021,0,Senior status,"Retirement, 2024"
+12,D.C.,3,CA12-03,27 Stat. 434,1893,9,"Childs, Julianna Michelle",,-0.32,2022,2026,1,,
+12,D.C.,4,CA12-04,46 Stat. 785,1931,1,"Hitz, William",,,1931,1934,0,Death,
+12,D.C.,4,CA12-04,46 Stat. 785,1931,2,"Stephens, Harold Montelle",,-0.374,1935,1947,0,Appointment to Another Judicial Position,
+12,D.C.,4,CA12-04,46 Stat. 785,1931,3,"Proctor, James McPherson",,-0.374,1948,1953,0,Death,
+12,D.C.,4,CA12-04,46 Stat. 785,1931,4,"Danaher, John Anthony",,0.281,1954,1968,0,Senior status,"Death, 1990"
+12,D.C.,4,CA12-04,46 Stat. 785,1931,5,"Robb, Roger",,0.552,1969,1981,0,Senior status,"Death, 1985"
+12,D.C.,4,CA12-04,46 Stat. 785,1931,6,"Scalia, Antonin",,0.692,1982,1986,0,Appointment to Another Judicial Position,
+12,D.C.,4,CA12-04,46 Stat. 785,1931,7,"Sentelle, David Bryan",,0.692,1987,2013,0,Senior status,
+12,D.C.,4,CA12-04,46 Stat. 785,1931,8,"Wilkins, Robert Leon",,-0.358,2014,2026,1,,
+12,D.C.,5,CA12-05,46 Stat. 785,1931,1,"Groner, Duncan Lawrence",,,1931,1936,0,Appointment to Another Judicial Position,
+12,D.C.,5,CA12-05,46 Stat. 785,1931,2,"Edgerton, Henry White",,-0.368,1937,1962,0,Senior status,"Death, 1970"
+12,D.C.,5,CA12-05,46 Stat. 785,1931,3,"McGowan, Carl E.",,-0.4045,1963,1981,0,Senior status,"Death, 1987"
+12,D.C.,5,CA12-05,46 Stat. 785,1931,4,"Bork, Robert Heron",,0.692,1982,1988,0,Resignation,
+12,D.C.,5,CA12-05,46 Stat. 785,1931,5,"Thomas, Clarence",,0.557,1990,1991,0,Appointment to Another Judicial Position,
+12,D.C.,5,CA12-05,46 Stat. 785,1931,6,"Rogers, Judith Ann Wilson",,-0.438,1994,2022,0,Senior status,
+12,D.C.,5,CA12-05,46 Stat. 785,1931,7,"Garcia, Bradley Nelson",,,2023,2026,1,,
+12,D.C.,6,CA12-06,52 Stat. 584,1939,1,"Rutledge, Wiley Blount",,,1939,1942,0,Appointment to Another Judicial Position,
+12,D.C.,6,CA12-06,52 Stat. 584,1939,2,"Arnold, Thurman Wesley",,,1943,1944,0,Resignation,
+12,D.C.,6,CA12-06,52 Stat. 584,1939,3,"Clark, Bennett Champ",,-0.368,1945,1953,0,Death,
+12,D.C.,6,CA12-06,52 Stat. 584,1939,4,"Bastian, Walter Maximillian",,0.281,1954,1964,0,Senior status,"Death, 1975"
+12,D.C.,6,CA12-06,52 Stat. 584,1939,5,"Tamm, Edward Allen",,-0.337,1965,1984,0,Death,
+12,D.C.,6,CA12-06,52 Stat. 584,1939,6,"Buckley, James Lane",,0.692,1985,1996,0,Senior status,"Death, 2023"
+12,D.C.,6,CA12-06,52 Stat. 584,1939,7,"Roberts, John Glover, Jr.",,0.693,2003,2005,0,Appointment to Another Judicial Position,
+12,D.C.,6,CA12-06,52 Stat. 584,1939,8,"Millett, Patricia Ann",,-0.358,2013,2026,1,,
+12,D.C.,7,CA12-07,62 Stat. 869,1948,1,"Stephens, Harold Montelle",,-0.374,1948,1955,0,Death,
+12,D.C.,7,CA12-07,62 Stat. 869,1948,2,"Burger, Warren Earl",,0.281,1956,1969,0,Appointment to Another Judicial Position,
+12,D.C.,7,CA12-07,62 Stat. 869,1948,3,"Wilkey, Malcolm Richard",,0.552,1970,1984,0,Senior status,"Retirement, 1985"
+12,D.C.,7,CA12-07,62 Stat. 869,1948,4,"Williams, Stephen Fain",,0.692,1986,2001,0,Senior status,"Death, 2020"
+12,D.C.,7,CA12-07,62 Stat. 869,1948,5,"Brown, Janice Rogers",CA,0.693,2005,2016,0,Retirement,
+12,D.C.,7,CA12-07,62 Stat. 869,1948,6,"Katsas, Gregory George",,,2017,2026,1,,
+12,D.C.,8,CA12-08,63 Stat. 493,1950,1,"Bazelon, David L.",,-0.374,1950,1979,0,Senior status,"Death, 1993"
+12,D.C.,8,CA12-08,63 Stat. 493,1950,2,"Edwards, Harry Thomas",,-0.504,1980,2005,0,Senior status,
+12,D.C.,9,CA12-09,63 Stat. 493,1950,1,"Fahy, Charles",,-0.374,1950,1967,0,Senior status,"Death, 1979"
+12,D.C.,9,CA12-09,63 Stat. 493,1950,2,"MacKinnon, George Edward",,0.552,1969,1982,0,Senior status,"Death, 1995"
+12,D.C.,9,CA12-09,63 Stat. 493,1950,3,"Starr, Kenneth Winston",,0.692,1983,1989,0,Resignation,
+12,D.C.,9,CA12-09,63 Stat. 493,1950,4,"Henderson, Karen LeCraft",SC,0.391,1990,2026,1,,
+12,D.C.,10,CA12-10,63 Stat. 493,1950,1,"Washington, George Thomas",,-0.374,1950,1965,0,Senior status,"Death, 1971"
+12,D.C.,10,CA12-10,63 Stat. 493,1950,2,"Robinson, Spottswood William III",,-0.337,1966,1989,0,Senior status,"Death, 1998"
+12,D.C.,10,CA12-10,63 Stat. 493,1950,3,"Randolph, Arthur Raymond",MD,0.557,1990,2008,0,Senior status,
+12,D.C.,10,CA12-10,63 Stat. 493,1950,4,"Srinivasan, Srikanth",,-0.358,2013,2026,1,,
+12,D.C.,11,CA12-11,92 Stat. 1629,1979,1,"Wald, Patricia McGowan",,-0.504,1979,1999,0,Retirement,
+12,D.C.,11,CA12-11,92 Stat. 1629,1979,2,"Griffith, Thomas Beall",,0.693,2005,2019,0,Retirement,
+12,D.C.,11,CA12-11,92 Stat. 1629,1979,3,"Walker, Justin Reed",,0.403,2020,2026,1,,
+12,D.C.,12,CA12-12,92 Stat. 1629,1979,1,"Mikva, Abner Joseph",,-0.504,1979,1994,0,Retirement,
+12,D.C.,12,CA12-12,92 Stat. 1629,1979,2,"Garland, Merrick B.",,-0.438,1997,2020,0,Retirement,
+12,D.C.,12,CA12-12,92 Stat. 1629,1979,3,"Jackson, Ketanji Brown",,-0.32,2021,2021,0,Appointment to Another Judicial Position,
+12,D.C.,12,CA12-12,92 Stat. 1629,1979,4,"Pan, Florence Y.",,-0.32,2022,2026,1,,
+12,D.C.,13,CA12-13,98 Stat. 333,1985,1,"Silberman, Laurence Hirsch",,0.692,1985,2000,0,Senior status,"Death, 2022"
+12,D.C.,13,CA12-13,98 Stat. 333,1985,2,"Kavanaugh, Brett M.",,0.693,2006,2018,0,Appointment to Another Judicial Position,
+12,D.C.,13,CA12-13,98 Stat. 333,1985,3,"Rao, Neomi Jehangir",,,2019,2026,1,,
+13,Federal,1,CA13-01,96 Stat. 25,1982,1,"Baldwin, Phillip Benjamin",,,1982,1986,0,Senior status,"Retirement, 1991"
+13,Federal,1,CA13-01,96 Stat. 25,1982,2,"Michel, Paul Redmond",,0.692,1988,2010,0,Retirement,
+13,Federal,1,CA13-01,96 Stat. 25,1982,3,"Taranto, Richard Gary",,-0.358,2013,2026,1,,
+13,Federal,2,CA13-02,96 Stat. 25,1982,1,"Markey, Howard Thomas",,0.692,1982,1991,0,Retirement,
+13,Federal,2,CA13-02,96 Stat. 25,1982,2,"Bryson, William Curtis",,-0.438,1994,2012,0,Senior status,
+13,Federal,2,CA13-02,96 Stat. 25,1982,3,"Hughes, Todd Michael",,-0.358,2013,2026,1,,
+13,Federal,3,CA13-03,96 Stat. 25,1982,1,"Nies, Helen Wilson",,,1982,1995,0,Senior status,"Death, 1996"
+13,Federal,3,CA13-03,96 Stat. 25,1982,2,"Gajarsa, Arthur J.",,-0.438,1997,2010,0,Senior status,"Retirement, 2012"
+13,Federal,3,CA13-03,96 Stat. 25,1982,3,"Wallach, Evan Jonathan",,-0.358,2011,2020,0,Senior status,
+13,Federal,3,CA13-03,96 Stat. 25,1982,4,"Cunningham, Tiffany Patrice",,-0.32,2021,2026,1,,
+13,Federal,4,CA13-04,96 Stat. 25,1982,1,"Rich, Giles Sutherland",,0.692,1982,1998,0,Death,
+13,Federal,4,CA13-04,96 Stat. 25,1982,2,"Linn, Richard",,-0.438,1999,2012,0,Senior status,
+13,Federal,4,CA13-04,96 Stat. 25,1982,3,"Chen, Raymond T.",,-0.358,2013,2026,1,,
+13,Federal,5,CA13-05,96 Stat. 25,1982,1,"Miller, Jack Richard",,,1982,1984,0,Senior status,"Death, 1994"
+13,Federal,5,CA13-05,96 Stat. 25,1982,2,"Archer, Glenn Leroy, Jr.",,,1985,1997,0,Senior status,"Death, 2011"
+13,Federal,5,CA13-05,96 Stat. 25,1982,3,"Dyk, Timothy B.",,-0.438,2000,2026,1,,
+13,Federal,6,CA13-06,96 Stat. 25,1982,1,"Friedman, Daniel Mortimer",,,1982,1989,0,Senior status,"Death, 2011"
+13,Federal,6,CA13-06,96 Stat. 25,1982,2,"Lourie, Alan David",,0.557,1990,2026,1,,
+13,Federal,7,CA13-07,96 Stat. 25,1982,1,"Bennett, Marion Tinsley",,,1982,1986,0,Senior status,"Death, 2000"
+13,Federal,7,CA13-07,96 Stat. 25,1982,2,"Mayer, Haldane Robert",,0.692,1987,2010,0,Senior status,
+13,Federal,7,CA13-07,96 Stat. 25,1982,3,"Reyna, Jimmie V.",,-0.358,2011,2026,1,,
+13,Federal,8,CA13-08,96 Stat. 25,1982,1,"Kashiwa, Shiro",,,1982,1986,0,Retirement,
+13,Federal,8,CA13-08,96 Stat. 25,1982,2,"Plager, S. Jay",,0.557,1989,2000,0,Senior status,
+13,Federal,8,CA13-08,96 Stat. 25,1982,3,"Prost, Sharon",,0.693,2001,2026,1,,
+13,Federal,9,CA13-09,96 Stat. 25,1982,1,"Nichols, Philip, Jr.",,,1982,1983,0,Senior status,"Death, 1990"
+13,Federal,9,CA13-09,96 Stat. 25,1982,2,"Newman, Pauline",,0.692,1984,2026,1,,
+13,Federal,10,CA13-10,96 Stat. 25,1982,1,"Smith, Edward Samuel",,,1982,1989,0,Senior status,"Death, 2001"
+13,Federal,10,CA13-10,96 Stat. 25,1982,2,"Schall, Alvin Anthony",,0.557,1992,2009,0,Senior status,
+13,Federal,10,CA13-10,96 Stat. 25,1982,3,"O'Malley, Kathleen McDonald",,-0.358,2010,2021,0,Retirement,
+13,Federal,10,CA13-10,96 Stat. 25,1982,4,"Stark, Leonard Philip",,,2022,2026,1,,
+13,Federal,11,CA13-11,96 Stat. 25,1982,1,"Davis, Oscar Hirsh",,,1982,1988,0,Death,
+13,Federal,11,CA13-11,96 Stat. 25,1982,2,"Clevenger, Raymond Charles III",,0.557,1990,2005,0,Senior status,"Retirement, 2026"
+13,Federal,11,CA13-11,96 Stat. 25,1982,3,"Moore, Kimberly Ann",,0.693,2006,2026,1,,
+13,Federal,12,CA13-12,96 Stat. 25,1984,1,"Bissell, Jean Galloway",,,1984,1989,0,Death,
+13,Federal,12,CA13-12,96 Stat. 25,1984,2,"Rader, Randall Ray",,0.557,1990,2014,0,Retirement,
+13,Federal,12,CA13-12,96 Stat. 25,1984,3,"Stoll, Kara Farnandez",,-0.358,2015,2026,1,,

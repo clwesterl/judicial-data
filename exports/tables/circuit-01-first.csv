@@ -1,0 +1,38 @@
+circuit,circuit_name,seat_no,seat_id,creating_statute,seat_first_year,occupancy,judge_name,state,jcs,year_from,year_to,still_sitting,left_seat_by,left_bench_by
+1,First,1,CA01-01,26 Stat. 826,1891,1,"Colt, LeBaron Bradford",,,1891,1912,0,Resignation,
+1,First,1,CA01-01,26 Stat. 826,1891,2,"Bingham, George Hutchins",,,1913,1938,0,Senior status,"Death, 1949"
+1,First,1,CA01-01,26 Stat. 826,1891,3,"Magruder, Calvert",MA,-0.11,1939,1958,0,Senior status,"Death, 1968"
+1,First,1,CA01-01,26 Stat. 826,1891,4,"Aldrich, Bailey",MA,0.175,1959,1971,0,Senior status,"Death, 2002"
+1,First,1,CA01-01,26 Stat. 826,1891,5,"Campbell, Levin Hicks",MA,-0.1,1972,1991,0,Senior status,
+1,First,1,CA01-01,26 Stat. 826,1891,6,"Boudin, Michael",MA,0.557,1992,2013,0,Senior status,"Retirement, 2021"
+1,First,1,CA01-01,26 Stat. 826,1891,7,"Barron, David Jeremiah",MA,-0.5195,2014,2026,1,,
+1,First,2,CA01-02,26 Stat. 826,1892,1,"Putnam, William LeBaron",,,1892,1916,0,Retirement,
+1,First,2,CA01-02,26 Stat. 826,1892,2,"Johnson, Charles Fletcher",,,1917,1928,0,Senior status,"Death, 1930"
+1,First,2,CA01-02,26 Stat. 826,1892,3,"Wilson, Scott",,,1929,1940,0,Senior status,"Death, 1942"
+1,First,2,CA01-02,26 Stat. 826,1892,4,"Woodbury, Peter",NH,-0.368,1941,1964,0,Senior status,"Death, 1970"
+1,First,2,CA01-02,26 Stat. 826,1892,5,"McEntee, Edward Matthew",RI,-0.294,1965,1976,0,Senior status,"Death, 1981"
+1,First,2,CA01-02,26 Stat. 826,1892,6,"Bownes, Hugh Henry",NH,-0.3545,1977,1989,0,Senior status,"Death, 2003"
+1,First,2,CA01-02,26 Stat. 826,1892,7,"Souter, David Hackett",NH,0.445,1990,1990,0,Appointment to Another Judicial Position,
+1,First,2,CA01-02,26 Stat. 826,1892,8,"Stahl, Norman H.",NH,0.462,1992,2001,0,Senior status,"Death, 2023"
+1,First,2,CA01-02,26 Stat. 826,1892,9,"Howard, Jeffrey R.",NH,0.526,2002,2022,0,Senior status,
+1,First,2,CA01-02,26 Stat. 826,1892,10,"Aframe, Seth Robert",,,2024,2026,1,,
+1,First,3,CA01-03,33 Stat. 611,1905,1,"Lowell, Francis Cabot",,,1905,1910,0,Death,
+1,First,3,CA01-03,33 Stat. 611,1905,2,"Schofield, William",,,1911,1911,0,Death,
+1,First,3,CA01-03,33 Stat. 611,1905,3,"Dodge, Frederic",,,1912,1917,0,Resignation,
+1,First,3,CA01-03,33 Stat. 611,1905,4,"Anderson, George Weston",,,1918,1931,0,Senior status,"Death, 1938"
+1,First,3,CA01-03,33 Stat. 611,1905,5,"Morton, James Madison, Jr.",,,1932,1939,0,Senior status,"Death, 1940"
+1,First,3,CA01-03,33 Stat. 611,1905,6,"Mahoney, John Christopher",RI,-0.2645,1940,1950,0,Senior status,"Death, 1952"
+1,First,3,CA01-03,33 Stat. 611,1905,7,"Hartigan, John Patrick",RI,-0.299,1951,1964,0,Senior status,"Death, 1968"
+1,First,3,CA01-03,33 Stat. 611,1905,8,"Coffin, Frank Morey",ME,-0.379,1965,1988,0,Senior status,"Death, 2009"
+1,First,3,CA01-03,33 Stat. 611,1905,9,"Cyr, Conrad Keefe",ME,0.1,1989,1997,0,Senior status,"Death, 2016"
+1,First,3,CA01-03,33 Stat. 611,1905,10,"Lipez, Kermit Victor",ME,-0.438,1998,2011,0,Senior status,
+1,First,3,CA01-03,33 Stat. 611,1905,11,"Kayatta, William Joseph, Jr.",ME,-0.358,2013,2024,0,Senior status,
+1,First,3,CA01-03,33 Stat. 611,1905,12,"Dunlap, Joshua Dale",,,2025,2026,1,,
+1,First,4,CA01-04,92 Stat. 1629,1980,1,"Breyer, Stephen Gerald",MA,-0.413,1980,1994,0,Appointment to Another Judicial Position,
+1,First,4,CA01-04,92 Stat. 1629,1980,2,"Lynch, Sandra Lea",MA,-0.3975,1995,2022,0,Senior status,
+1,First,4,CA01-04,92 Stat. 1629,1980,3,"Rikelman, Julie",MA,-0.632,2023,2026,1,,
+1,First,5,CA01-05,98 Stat. 333,1984,1,"Torruella, Juan R.",,0.692,1984,2020,0,Death,
+1,First,5,CA01-05,98 Stat. 333,1984,2,"Gelpí, Gustavo Antonio, Jr.",,-0.32,2021,2026,1,,
+1,First,6,CA01-06,98 Stat. 333,1986,1,"Selya, Bruce Marshall",RI,0.084,1986,2006,0,Senior status,"Death, 2025"
+1,First,6,CA01-06,98 Stat. 333,1986,2,"Thompson, Ojetta Rogeriee",RI,-0.361,2010,2021,0,Senior status,
+1,First,6,CA01-06,98 Stat. 333,1986,3,"Montecalvo, Lara Elizabeth",RI,-0.361,2022,2026,1,,

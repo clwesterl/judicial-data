@@ -88,6 +88,20 @@ The **State** column appears only when the seat data carries home states, which
 needs `build_seats.py --master <judge master .dta>`; from the public JCS table
 alone the column is empty and the script drops it.
 
+## Exporting the seat charts
+
+```bash
+python scripts/export_seat_charts.py              # tables + plots
+python scripts/export_seat_charts.py --tables-only  # no browser needed
+```
+
+Writes `../exports/tables/*.csv` (one row per occupancy, per circuit, plus a
+combined `all_circuits_seats.csv`) and `../exports/plots/*.png` and `*.pdf`
+(the timeline alone, 2x raster and vector, light theme). The tables are built
+from the same `collect()` the chart builder uses, so a CSV row and a chart bar
+cannot disagree. Rendering needs Playwright with Chromium. See
+`../exports/README.md` for the column meanings.
+
 ## Interactive coalition graph
 
 ```bash

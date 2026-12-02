@@ -1,0 +1,83 @@
+circuit,circuit_name,seat_no,seat_id,creating_statute,seat_first_year,occupancy,judge_name,state,jcs,year_from,year_to,still_sitting,left_seat_by,left_bench_by
+6,Sixth,1,CA06-01,26 Stat. 826,1891,1,"Jackson, Howell Edmunds",,,1891,1892,0,Appointment to Another Judicial Position,
+6,Sixth,1,CA06-01,26 Stat. 826,1891,2,"Lurton, Horace Harmon",,,1893,1909,0,Appointment to Another Judicial Position,
+6,Sixth,1,CA06-01,26 Stat. 826,1891,3,"Knappen, Loyal Edwin",,,1910,1924,0,Senior status,"Death, 1930"
+6,Sixth,1,CA06-01,26 Stat. 826,1891,4,"Moorman, Charles Harwood",,,1925,1937,0,Death,
+6,Sixth,1,CA06-01,26 Stat. 826,1891,5,"Hamilton, Elwood",,,1938,1944,0,Death,
+6,Sixth,1,CA06-01,26 Stat. 826,1891,6,"Miller, Shackelford, Jr.",,,1945,1965,0,Senior status,"Death, 1965"
+6,Sixth,1,CA06-01,26 Stat. 826,1891,7,"Combs, Bertram Thomas",KY,-0.337,1967,1969,0,Resignation,
+6,Sixth,1,CA06-01,26 Stat. 826,1891,8,"Kent, W. Wallace",MI,0.327,1970,1972,0,Death,
+6,Sixth,1,CA06-01,26 Stat. 826,1891,9,"Engel, Albert Joseph",MI,0.327,1973,1989,0,Senior status,"Death, 2013"
+6,Sixth,1,CA06-01,26 Stat. 826,1891,10,"Suhrheinrich, Richard Fred",MI,0.557,1990,2001,0,Senior status,
+6,Sixth,1,CA06-01,26 Stat. 826,1891,11,"McKeague, David William",,,2005,2016,0,Senior status,
+6,Sixth,1,CA06-01,26 Stat. 826,1891,12,"Larsen, Joan Louise",MI,0.403,2017,2026,1,,
+6,Sixth,2,CA06-02,26 Stat. 826,1892,1,"Taft, William Howard",,,1892,1899,0,Resignation,
+6,Sixth,2,CA06-02,26 Stat. 826,1892,2,"Severens, Henry Franklin",,,1900,1910,0,Resignation,
+6,Sixth,2,CA06-02,26 Stat. 826,1892,3,"Denison, Arthur Carter",,,1911,1931,0,Resignation,
+6,Sixth,2,CA06-02,26 Stat. 826,1892,4,"Simons, Charles Casper",MI,0.182,1932,1959,0,Senior status,"Death, 1964"
+6,Sixth,2,CA06-02,26 Stat. 826,1892,5,"O'Sullivan, Clifford Patrick",MI,0.281,1960,1969,0,Senior status,"Death, 1975"
+6,Sixth,2,CA06-02,26 Stat. 826,1892,6,"Miller, William Ernest",TN,0.283,1970,1976,0,Death,
+6,Sixth,2,CA06-02,26 Stat. 826,1892,7,"Merritt, Gilbert Stroud, Jr.",TN,-0.355,1977,2001,0,Senior status,"Death, 2022"
+6,Sixth,2,CA06-02,26 Stat. 826,1892,8,"Gibbons, Julia Smith",TN,0.3845,2002,2023,0,Senior status,
+6,Sixth,2,CA06-02,26 Stat. 826,1892,9,"Ritz, Kevin Gafford",,,2024,2026,1,,
+6,Sixth,3,CA06-03,30 Stat. 803,1899,1,"Day, William Rufus",,,1899,1902,0,Appointment to Another Judicial Position,
+6,Sixth,3,CA06-03,30 Stat. 803,1899,2,"Richards, John Kelvey",,,1903,1908,0,Death,
+6,Sixth,3,CA06-03,30 Stat. 803,1899,3,"Warrington, John Wesley",,,1909,1918,0,Senior status,"Death, 1921"
+6,Sixth,3,CA06-03,30 Stat. 803,1899,4,"Donahue, Maurice H.",,,1919,1927,0,Death,
+6,Sixth,3,CA06-03,30 Stat. 803,1899,5,"Hickenlooper, Smith",,,1928,1933,0,Death,
+6,Sixth,3,CA06-03,30 Stat. 803,1899,6,"Allen, Florence Ellinwood",OH,-0.242,1934,1958,0,Senior status,"Death, 1966"
+6,Sixth,3,CA06-03,30 Stat. 803,1899,7,"Weick, Paul Charles",OH,0.281,1959,1981,0,Senior status,"Death, 1997"
+6,Sixth,3,CA06-03,30 Stat. 803,1899,8,"Krupansky, Robert B.",OH,0.692,1982,1991,0,Senior status,"Death, 2004"
+6,Sixth,3,CA06-03,30 Stat. 803,1899,9,"Moore, Karen Nelson",OH,-0.262,1995,2026,1,,
+6,Sixth,4,CA06-04,36 Stat. 539,1929,1,"Mack, Julian William",,,1929,1930,0,Reassignment,
+6,Sixth,5,CA06-05,45 Stat. 492,1928,1,"Hicks, Xenophon",TN,0.396,1928,1952,0,Senior status,"Death, 1952"
+6,Sixth,5,CA06-05,45 Stat. 492,1928,2,"Stewart, Potter",OH,0.446,1954,1958,0,Appointment to Another Judicial Position,
+6,Sixth,5,CA06-05,45 Stat. 492,1928,3,"Cecil, Lester LeFevre",OH,0.281,1959,1964,0,Senior status,"Death, 1982"
+6,Sixth,5,CA06-05,45 Stat. 492,1928,4,"Celebrezze, Anthony Joseph",OH,-0.069,1965,1980,0,Senior status,"Death, 1998"
+6,Sixth,5,CA06-05,45 Stat. 492,1928,5,"Contie, Leroy John, Jr.",OH,0.692,1982,1985,0,Senior status,"Death, 2001"
+6,Sixth,5,CA06-05,45 Stat. 492,1928,6,"Norris, Alan Eugene",OH,0.692,1986,2001,0,Senior status,
+6,Sixth,5,CA06-05,45 Stat. 492,1928,7,"Cook, Deborah L.",OH,0.264,2003,2018,0,Senior status,
+6,Sixth,5,CA06-05,45 Stat. 492,1928,8,"Readler, Chad Andrew",OH,0.371,2019,2026,1,,
+6,Sixth,6,CA06-06,52 Stat. 584,1939,1,"Arant, Herschel Whitfield",,,1939,1940,0,Death,
+6,Sixth,6,CA06-06,52 Stat. 584,1939,2,"McAllister, Thomas Francis",MI,-0.324,1941,1962,0,Senior status,"Death, 1976"
+6,Sixth,6,CA06-06,52 Stat. 584,1939,3,"Edwards, George Clifton, Jr.",MI,-0.5215,1963,1984,0,Senior status,"Death, 1995"
+6,Sixth,6,CA06-06,52 Stat. 584,1939,4,"Ryan, James Leo",MI,0.692,1985,2000,0,Senior status,
+6,Sixth,6,CA06-06,52 Stat. 584,1939,5,"Kethledge, Raymond M.",MI,0.693,2008,2026,1,,
+6,Sixth,7,CA06-07,54 Stat. 219,1940,1,"Martin, John Donelson, Sr.",TN,-0.155,1940,1962,0,Death,
+6,Sixth,7,CA06-07,54 Stat. 219,1940,2,"Phillips, Harry",TN,-0.3033,1963,1978,0,Senior status,"Death, 1985"
+6,Sixth,7,CA06-07,54 Stat. 219,1940,3,"Brown, Bailey",TN,-0.355,1979,1981,0,Senior status,"Retirement, 1997"
+6,Sixth,7,CA06-07,54 Stat. 219,1940,4,"Wellford, Harry Walker",TN,0.283,1982,1990,0,Senior status,"Death, 2021"
+6,Sixth,7,CA06-07,54 Stat. 219,1940,5,"Siler, Eugene Edward, Jr.",KY,0.404,1991,2001,0,Senior status,
+6,Sixth,7,CA06-07,54 Stat. 219,1940,6,"Rogers, John M.",KY,0.4625,2002,2017,0,Senior status,
+6,Sixth,7,CA06-07,54 Stat. 219,1940,7,"Nalbandian, John Baylor",KY,0.6475,2018,2026,1,,
+6,Sixth,8,CA06-08,80 Stat. 75,1966,1,"Peck, John Weld II",OH,-0.069,1966,1978,0,Senior status,"Death, 1993"
+6,Sixth,8,CA06-08,80 Stat. 75,1966,2,"Jones, Nathaniel Raphael",OH,-0.377,1979,1994,0,Senior status,"Retirement, 2002"
+6,Sixth,8,CA06-08,80 Stat. 75,1966,3,"Cole, Ransey Guy, Jr.",OH,-0.262,1995,2022,0,Senior status,
+6,Sixth,8,CA06-08,80 Stat. 75,1966,4,"Bloomekatz, Rachel Sarah",OH,-0.426,2023,2026,1,,
+6,Sixth,9,CA06-09,80 Stat. 75,1966,1,"McCree, Wade Hampton, Jr.",MI,-0.5215,1966,1976,0,Resignation,
+6,Sixth,9,CA06-09,80 Stat. 75,1966,2,"Keith, Damon Jerome",MI,-0.426,1977,1995,0,Senior status,"Death, 2019"
+6,Sixth,9,CA06-09,80 Stat. 75,1966,3,"Griffin, Richard Allen",MI,0.693,2005,2026,1,,
+6,Sixth,10,CA06-10,82 Stat. 184,1969,1,"Brooks, Henry Luesing",KY,0.103,1969,1971,0,Death,
+6,Sixth,10,CA06-10,82 Stat. 184,1969,2,"Lively, Pierce",KY,0.103,1972,1989,0,Senior status,"Death, 2016"
+6,Sixth,10,CA06-10,82 Stat. 184,1969,3,"Batchelder, Alice Moore",OH,0.557,1991,2018,0,Senior status,
+6,Sixth,10,CA06-10,82 Stat. 184,1969,4,"Murphy, Eric Earl",OH,0.371,2019,2026,1,,
+6,Sixth,11,CA06-11,92 Stat. 1629,1979,1,"Kennedy, Cornelia Groefsema",MI,-0.4105,1979,1999,0,Senior status,"Death, 2014"
+6,Sixth,11,CA06-11,92 Stat. 1629,1979,2,"Neilson, Susan Bieke",MI,0.693,2005,2006,0,Death,
+6,Sixth,11,CA06-11,92 Stat. 1629,1979,3,"White, Helene N.",MI,0.693,2008,2021,0,Senior status,
+6,Sixth,11,CA06-11,92 Stat. 1629,1979,4,"Davis, Stephanie Dawkins",MI,-0.2945,2022,2026,1,,
+6,Sixth,12,CA06-12,92 Stat. 1629,1979,1,"Martin, Boyce Ficklen, Jr.",KY,-0.2955,1979,2013,0,Retirement,
+6,Sixth,12,CA06-12,92 Stat. 1629,1979,2,"Thapar, Amul Roger",KY,0.6475,2017,2026,1,,
+6,Sixth,13,CA06-13,98 Stat. 333,1984,1,"Milburn, Herbert Theodore",TN,0.283,1984,1996,0,Senior status,"Death, 2016"
+6,Sixth,13,CA06-13,98 Stat. 333,1984,2,"Gilman, Ronald Lee",TN,-0.438,1997,2010,0,Senior status,
+6,Sixth,13,CA06-13,98 Stat. 333,1984,3,"Donald, Bernice Bouie",TN,-0.358,2011,2021,0,Senior status,"Retirement, 2023"
+6,Sixth,13,CA06-13,98 Stat. 333,1984,4,"Mathis, Andre Bernard",TN,-0.32,2022,2026,1,,
+6,Sixth,14,CA06-14,98 Stat. 333,1985,1,"Nelson, David Aldrich",OH,0.692,1985,1999,0,Senior status,"Death, 2010"
+6,Sixth,14,CA06-14,98 Stat. 333,1985,2,"Sutton, Jeffrey S.",OH,0.264,2003,2025,0,Senior status,
+6,Sixth,14,CA06-14,98 Stat. 333,1985,3,"Flowers, Benjamin Michael",,,2026,2026,1,,
+6,Sixth,15,CA06-15,98 Stat. 333,1985,1,"Guy, Ralph B., Jr.",MI,0.692,1985,1994,0,Senior status,"Death, 2026"
+6,Sixth,15,CA06-15,98 Stat. 333,1985,2,"Clay, Eric L.",MI,-0.395,1997,2026,1,,
+6,Sixth,16,CA06-16,98 Stat. 333,1986,1,"Boggs, Danny Julian",KY,0.404,1986,2016,0,Senior status,
+6,Sixth,16,CA06-16,98 Stat. 333,1986,2,"Bush, John Kenneth",KY,0.6475,2017,2026,1,,
+6,Sixth,17,CA06-17,104 Stat. 5089,1993,1,"Daughtrey, Martha Craig",TN,-0.3395,1993,2009,0,Senior status,
+6,Sixth,17,CA06-17,104 Stat. 5089,1993,2,"Stranch, Jane Branstetter",TN,-0.358,2010,2024,0,Senior status,
+6,Sixth,17,CA06-17,104 Stat. 5089,1993,3,"Hermandorfer, Whitney Downs",,,2025,2026,1,,
