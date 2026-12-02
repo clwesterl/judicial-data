@@ -23,6 +23,7 @@ import argparse
 import html
 import json
 import os
+import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -110,7 +111,10 @@ def collect(circuit, y1):
             ])
         if not occ:
             continue
+        # the FJC export is inconsistent about the space in "92 Stat.1629"
         statute = "" if pd.isna(seat.created_by) else str(seat.created_by)
+        statute = re.sub(r"\s+", " ", statute).strip()
+        statute = re.sub(r"\bStat\.(?=\d)", "Stat. ", statute)
         out.append({
             "no": int(seat.seat_no),
             "statute": statute,
