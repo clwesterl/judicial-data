@@ -1,0 +1,1351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root {
+  color-scheme: light;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+body { margin: 0; font: 14px system-ui, -apple-system, sans-serif; }
+img { max-width: 100%; }
+[hidden] { display: none !important; }
+</style>
+<title>Second Circuit Seats</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<style>
+/* Layout: 15 seat lanes on one shared 1891-2026 time axis, then a full table.
+   Ideology uses a validated diverging ramp: blue = liberal, red = conservative,
+   binned at |0.15| / |0.30| / |0.50|. */
+:root {
+  --surface: #fcfcfb;
+  --plane: #f9f9f7;
+  --ink: #0b0b0b;
+  --ink-2: #52514e;
+  --muted: #898781;
+  --grid: #e1e0d9;
+  --axis: #c3c2b7;
+  --hair: rgba(11, 11, 11, 0.10);
+
+  --lib-1: #86b6ef; --lib-1-ink: #0b0b0b;
+  --lib-2: #5598e7; --lib-2-ink: #0b0b0b;
+  --lib-3: #256abf; --lib-3-ink: #ffffff;
+  --lib-4: #104281; --lib-4-ink: #ffffff;
+  --con-1: #ef9796; --con-1-ink: #0b0b0b;
+  --con-2: #e86b6a; --con-2-ink: #0b0b0b;
+  --con-3: #c22f2e; --con-3-ink: #ffffff;
+  --con-4: #8f2222; --con-4-ink: #ffffff;
+  --none: #e8e7e2; --none-ink: #52514e; --none-edge: #b5b3ab;
+
+  --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --surface: #1a1a19;
+    --plane: #0d0d0d;
+    --ink: #f0efec;
+    --ink-2: #c3c2b7;
+    --muted: #898781;
+    --grid: #2c2c2a;
+    --axis: #383835;
+    --hair: rgba(255, 255, 255, 0.10);
+
+    --lib-1: #1c5cab; --lib-1-ink: #ffffff;
+    --lib-2: #2a78d6; --lib-2-ink: #ffffff;
+    --lib-3: #5598e7; --lib-3-ink: #0b0b0b;
+    --lib-4: #9ec5f4; --lib-4-ink: #0b0b0b;
+    --con-1: #8f2222; --con-1-ink: #ffffff;
+    --con-2: #c22f2e; --con-2-ink: #ffffff;
+    --con-3: #e34948; --con-3-ink: #ffffff;
+    --con-4: #f4a3a2; --con-4-ink: #0b0b0b;
+    --none: #383835; --none-ink: #c3c2b7; --none-edge: #52514e;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --surface: #1a1a19;
+  --plane: #0d0d0d;
+  --ink: #f0efec;
+  --ink-2: #c3c2b7;
+  --muted: #898781;
+  --grid: #2c2c2a;
+  --axis: #383835;
+  --hair: rgba(255, 255, 255, 0.10);
+
+  --lib-1: #1c5cab; --lib-1-ink: #ffffff;
+  --lib-2: #2a78d6; --lib-2-ink: #ffffff;
+  --lib-3: #5598e7; --lib-3-ink: #0b0b0b;
+  --lib-4: #9ec5f4; --lib-4-ink: #0b0b0b;
+  --con-1: #8f2222; --con-1-ink: #ffffff;
+  --con-2: #c22f2e; --con-2-ink: #ffffff;
+  --con-3: #e34948; --con-3-ink: #ffffff;
+  --con-4: #f4a3a2; --con-4-ink: #0b0b0b;
+  --none: #383835; --none-ink: #c3c2b7; --none-edge: #52514e;
+}
+
+body {
+  margin: 0;
+  background: var(--plane);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 14px;
+  line-height: 1.5;
+}
+.wrap {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 32px 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+h1 {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: clamp(26px, 5vw, 38px);
+  letter-spacing: -0.015em;
+  line-height: 1.12;
+  margin: 0;
+  text-wrap: balance;
+}
+.standfirst {
+  margin: 0;
+  max-width: 62ch;
+  color: var(--ink-2);
+  font-size: 15px;
+}
+h2 {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 19px;
+  margin: 0 0 2px;
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--hair);
+  border-radius: 8px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* ---- legend ---- */
+.legend { display: flex; flex-wrap: wrap; gap: 18px; align-items: flex-end; }
+.ramp { display: flex; flex-direction: column; gap: 5px; }
+.ramp-swatches { display: flex; }
+.ramp-swatches span {
+  width: 30px; height: 13px;
+  border-top: 1px solid var(--hair); border-bottom: 1px solid var(--hair);
+}
+.ramp-scale {
+  display: flex; justify-content: space-between;
+  font-size: 11px; color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.key { display: flex; align-items: center; gap: 7px; font-size: 12px; color: var(--ink-2); }
+.key i {
+  width: 16px; height: 13px; display: inline-block; border-radius: 2px;
+  background: var(--none); border: 1px dashed var(--none-edge);
+}
+
+/* ---- timeline ---- */
+.scroller { overflow-x: auto; }
+.chart { min-width: 860px; }
+.axis-top, .axis-bot {
+  display: grid;
+  grid-template-columns: 148px 1fr;
+  font-size: 11px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.ticks { position: relative; height: 16px; }
+.ticks span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
+.lanes { display: flex; flex-direction: column; gap: 7px; margin: 5px 0; }
+.lane { display: grid; grid-template-columns: 148px 1fr; align-items: stretch; gap: 10px; }
+.lane-label { display: flex; flex-direction: column; justify-content: center; gap: 1px; }
+.lane-label b { font-size: 13px; font-weight: 600; }
+.lane-label small { font-size: 10.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.track {
+  position: relative;
+  height: 38px;
+  background:
+    repeating-linear-gradient(to right, var(--grid) 0 1px, transparent 1px var(--decade));
+  border-left: 1px solid var(--axis);
+  border-bottom: 1px solid var(--grid);
+  min-width: 0;
+}
+.bar {
+  position: absolute; top: 3px; bottom: 3px;
+  border: none; padding: 0 6px;
+  border-radius: 3px;
+  font: inherit; font-size: 11.5px;
+  display: flex; align-items: center; gap: 5px;
+  overflow: hidden; white-space: nowrap;
+  cursor: pointer;
+  box-shadow: 0 0 0 2px var(--surface);
+  text-align: left;
+}
+.bar:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; z-index: 5; }
+.bar .nm { font-weight: 600; overflow: hidden; text-overflow: ellipsis; }
+.bar .sc { font-variant-numeric: tabular-nums; opacity: 0.82; }
+.bar.ongoing { border-top-right-radius: 0; border-bottom-right-radius: 0; }
+.l1 { background: var(--lib-1); color: var(--lib-1-ink) }
+.l2 { background: var(--lib-2); color: var(--lib-2-ink) }
+.l3 { background: var(--lib-3); color: var(--lib-3-ink) }
+.l4 { background: var(--lib-4); color: var(--lib-4-ink) }
+.c1 { background: var(--con-1); color: var(--con-1-ink) }
+.c2 { background: var(--con-2); color: var(--con-2-ink) }
+.c3 { background: var(--con-3); color: var(--con-3-ink) }
+.c4 { background: var(--con-4); color: var(--con-4-ink) }
+.n0 {
+  background: var(--none); color: var(--none-ink);
+  border: 1px dashed var(--none-edge);
+  padding: 0 5px;
+}
+
+/* ---- tooltip ---- */
+#tip {
+  position: fixed; z-index: 20; pointer-events: none;
+  background: var(--surface); color: var(--ink);
+  border: 1px solid var(--hair);
+  border-radius: 6px; padding: 9px 11px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.16);
+  font-size: 12px; max-width: 270px;
+  display: flex; flex-direction: column; gap: 3px;
+}
+#tip b { font-size: 13px; }
+#tip .row { color: var(--ink-2); }
+#tip .row span { color: var(--ink); font-variant-numeric: tabular-nums; }
+
+/* ---- table ---- */
+table { border-collapse: collapse; width: 100%; font-size: 12.5px; }
+caption { text-align: left; color: var(--muted); font-size: 11.5px; padding-bottom: 8px; }
+th, td { padding: 6px 10px 6px 0; text-align: left; vertical-align: top; }
+th { font-size: 11px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); font-weight: 600; border-bottom: 1px solid var(--axis); }
+td { border-bottom: 1px solid var(--grid); }
+.num { text-align: right; font-variant-numeric: tabular-nums; padding-right: 14px; }
+tbody tr:hover td { background: var(--plane); }
+.seatcell { font-weight: 600; }
+footer { color: var(--muted); font-size: 12px; max-width: 70ch; }
+footer p { margin: 0 0 6px; }
+@media (max-width: 560px) {
+  .axis-top, .axis-bot, .lane { grid-template-columns: 112px 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important } }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header style="display:flex;flex-direction:column;gap:10px">
+    <div class="eyebrow">U.S. Court of Appeals for the Second Circuit</div>
+    <h1>Fifteen judgeships, 1891 to 2026</h1>
+    <p class="standfirst">Every seat on the court and everyone who has held it. A seat is an
+    authorized judgeship, so a judge leaves it on taking senior status, not on leaving the
+    bench. Fill shows the occupant's Judicial Common Space score.</p>
+  </header>
+
+  <section class="card">
+    <div class="legend">
+      <div class="ramp">
+        <div class="eyebrow">Judicial Common Space score</div>
+        <div class="ramp-swatches">
+          <span style="background:var(--lib-4);border-left:1px solid var(--hair);border-radius:3px 0 0 3px"></span>
+          <span style="background:var(--lib-3)"></span>
+          <span style="background:var(--lib-2)"></span>
+          <span style="background:var(--lib-1)"></span>
+          <span style="background:var(--con-1)"></span>
+          <span style="background:var(--con-2)"></span>
+          <span style="background:var(--con-3)"></span>
+          <span style="background:var(--con-4);border-right:1px solid var(--hair);border-radius:0 3px 3px 0"></span>
+        </div>
+        <div class="ramp-scale" style="width:240px">
+          <span>&minus;0.70 liberal</span><span>0</span><span>conservative +0.70</span>
+        </div>
+      </div>
+      <div class="key"><i></i> no score (appointed before 1924, or too recent)</div>
+    </div>
+
+    <div class="scroller">
+      <div class="chart" id="chart"></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Every occupancy</h2>
+    <div class="scroller">
+      <table id="tbl">
+        <caption>83 occupancies. Scores are Judicial Common Space, time-invariant per judge.</caption>
+        <thead>
+          <tr>
+            <th>Seat</th><th>#</th><th>Judge</th>
+            <th class="num">JCS</th><th class="num">From</th><th class="num">To</th><th>Left by</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer>
+    <p><b>Fifteen seats, thirteen judgeships.</b> Seats 5 and 6 are the court&rsquo;s two
+    Mann-Elkins Act judgeships (36 Stat. 539, 1910), whose holders also sat on the
+    short-lived Commerce Court. When Congress abolished that court in 1913 its judges
+    continued as circuit judges who could be reassigned, which is why these two lanes are
+    brief and isolated: Martin Knapp left seat 5 for the Fourth Circuit in 1916, and Julian
+    Mack arrived in seat 6 in 1929 from the Seventh. Neither seat was refilled here, so the
+    Second Circuit has run on thirteen judgeships since 1940.</p>
+    <p><b>Three seats sent a judge to the Supreme Court.</b> John Marshall Harlan II held
+    seat 2 for a single year, 1954. Thurgood Marshall held seat 11 from 1962 until he
+    resigned in 1965 to become Solicitor General. Sonia Sotomayor held seat 15 from 1998 to
+    2009.</p>
+    <p><b>The Hands sat side by side.</b> Learned Hand held seat 1 from 1924 to 1950 and his
+    cousin Augustus held seat 2 from 1928 to 1953 &mdash; twenty-three years in adjacent
+    lanes, the longest such overlap on the chart.</p>
+    <p>Succession comes from the Federal Judicial Center&rsquo;s official seat identifiers. Scores are Judicial Common Space, time-invariant per judge, and are unavailable for judges appointed before 1924 and for the most recent appointees.</p>
+  </footer>
+</div>
+
+<div id="tip" hidden></div>
+
+<script>
+const Y0 = 1891, Y1 = 2026, SPAN = Y1 - Y0 + 1;
+const HAS_STATE = false;
+
+// seat -> creating statute; occupancies in order
+const SEATS = [
+  {
+    "no": 1,
+    "statute": "26 Stat. 826",
+    "year": 1891,
+    "occ": [
+      [
+        "Wallace, William James",
+        "",
+        null,
+        1891,
+        1906,
+        "Retirement",
+        false,
+        ""
+      ],
+      [
+        "Ward, Henry Galbraith",
+        "",
+        null,
+        1907,
+        1920,
+        "Senior status",
+        false,
+        "Retirement, 1924"
+      ],
+      [
+        "Mayer, Julius Marshuetz",
+        "",
+        null,
+        1921,
+        1923,
+        "Resignation",
+        false,
+        ""
+      ],
+      [
+        "Hand, Learned",
+        "",
+        0.434,
+        1924,
+        1950,
+        "Senior status",
+        false,
+        "Death, 1961"
+      ],
+      [
+        "Medina, Harold Raymond",
+        "",
+        -0.658,
+        1951,
+        1958,
+        "Senior status",
+        false,
+        "Retirement, 1980"
+      ],
+      [
+        "Friendly, Henry Jacob",
+        "",
+        0.0035,
+        1959,
+        1973,
+        "Senior status",
+        false,
+        "Death, 1986"
+      ],
+      [
+        "Van Graafeiland, Ellsworth Alfred",
+        "",
+        -0.124,
+        1974,
+        1984,
+        "Senior status",
+        false,
+        "Death, 2004"
+      ],
+      [
+        "Altimari, Frank X.",
+        "",
+        0.182,
+        1985,
+        1996,
+        "Senior status",
+        false,
+        "Death, 1998"
+      ],
+      [
+        "Pooler, Rosemary S.",
+        "",
+        -0.301,
+        1998,
+        2021,
+        "Senior status",
+        false,
+        "Death, 2023"
+      ],
+      [
+        "Nathan, Alison Julie",
+        "",
+        -0.412,
+        2022,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 2,
+    "statute": "26 Stat. 826",
+    "year": 1891,
+    "occ": [
+      [
+        "Lacombe, Emile Henry",
+        "",
+        null,
+        1891,
+        1915,
+        "Retirement",
+        false,
+        ""
+      ],
+      [
+        "Hough, Charles Merrill",
+        "",
+        null,
+        1916,
+        1927,
+        "Death",
+        false,
+        ""
+      ],
+      [
+        "Hand, Augustus Noble",
+        "",
+        0.396,
+        1928,
+        1953,
+        "Senior status",
+        false,
+        "Death, 1954"
+      ],
+      [
+        "Harlan, John Marshall",
+        "",
+        0.043,
+        1954,
+        1954,
+        "Appointment to Another Judicial Position",
+        false,
+        ""
+      ],
+      [
+        "Lumbard, Joseph Edward",
+        "",
+        0.043,
+        1955,
+        1970,
+        "Senior status",
+        false,
+        "Death, 1999"
+      ],
+      [
+        "Mulligan, William Hughes",
+        "",
+        -0.124,
+        1971,
+        1980,
+        "Resignation",
+        false,
+        ""
+      ],
+      [
+        "Cardamone, Richard J.",
+        "",
+        0.182,
+        1981,
+        1993,
+        "Senior status",
+        false,
+        "Death, 2015"
+      ],
+      [
+        "Cabranes, José Alberto",
+        "",
+        -0.2665,
+        1994,
+        2022,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Kahn, Maria Araujo",
+        "",
+        -0.354,
+        2023,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 3,
+    "statute": "26 Stat. 826",
+    "year": 1892,
+    "occ": [
+      [
+        "Shipman, Nathaniel",
+        "",
+        null,
+        1892,
+        1901,
+        "Retirement",
+        false,
+        ""
+      ],
+      [
+        "Townsend, William Kneeland",
+        "",
+        null,
+        1902,
+        1906,
+        "Death",
+        false,
+        ""
+      ],
+      [
+        "Noyes, Walter Chadwick",
+        "",
+        null,
+        1907,
+        1912,
+        "Resignation",
+        false,
+        ""
+      ],
+      [
+        "Rogers, Henry Wade",
+        "",
+        null,
+        1913,
+        1925,
+        "Death",
+        false,
+        ""
+      ],
+      [
+        "Swan, Thomas Walter",
+        "",
+        0.4045,
+        1926,
+        1953,
+        "Senior status",
+        false,
+        "Death, 1975"
+      ],
+      [
+        "Hincks, Carroll Clark",
+        "",
+        0.233,
+        1954,
+        1959,
+        "Senior status",
+        false,
+        "Death, 1964"
+      ],
+      [
+        "Smith, John Joseph",
+        "",
+        0.28,
+        1960,
+        1971,
+        "Senior status",
+        false,
+        "Death, 1980"
+      ],
+      [
+        "Meskill, Thomas Joseph",
+        "",
+        0.072,
+        1975,
+        1993,
+        "Senior status",
+        false,
+        "Death, 2007"
+      ],
+      [
+        "Calabresi, Guido",
+        "",
+        -0.2665,
+        1994,
+        2009,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Droney, Christopher Fitzgerald",
+        "",
+        -0.3205,
+        2011,
+        2018,
+        "Senior status",
+        false,
+        "Retirement, 2020"
+      ],
+      [
+        "Nardini, William Joseph",
+        "",
+        0.403,
+        2019,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 4,
+    "statute": "32 Stat. 106",
+    "year": 1902,
+    "occ": [
+      [
+        "Coxe, Alfred Conkling, Sr.",
+        "",
+        null,
+        1902,
+        1917,
+        "Retirement",
+        false,
+        ""
+      ],
+      [
+        "Manton, Martin Thomas",
+        "",
+        null,
+        1918,
+        1938,
+        "Resignation",
+        false,
+        ""
+      ],
+      [
+        "Patterson, Robert Porter, Sr.",
+        "",
+        null,
+        1939,
+        1940,
+        "Resignation",
+        false,
+        ""
+      ],
+      [
+        "Frank, Jerome New",
+        "",
+        -0.452,
+        1941,
+        1957,
+        "Death",
+        false,
+        ""
+      ],
+      [
+        "Moore, Leonard Page",
+        "",
+        -0.0405,
+        1958,
+        1970,
+        "Senior status",
+        false,
+        "Death, 1982"
+      ],
+      [
+        "Mansfield, Walter Roe",
+        "",
+        -0.124,
+        1971,
+        1980,
+        "Senior status",
+        false,
+        "Death, 1987"
+      ],
+      [
+        "Winter, Ralph K., Jr.",
+        "",
+        0.072,
+        1981,
+        2000,
+        "Senior status",
+        false,
+        "Death, 2020"
+      ],
+      [
+        "Parker, Barrington Daniels, Jr.",
+        "",
+        0.693,
+        2001,
+        2009,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Carney, Susan Laura",
+        "",
+        -0.352,
+        2011,
+        2021,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Merriam, Sarah Ann Leilani",
+        "",
+        -0.354,
+        2022,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 5,
+    "statute": "36 Stat. 539",
+    "year": 1910,
+    "occ": [
+      [
+        "Knapp, Martin Augustine",
+        "",
+        null,
+        1910,
+        1916,
+        "Reassignment",
+        false,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 6,
+    "statute": "36 Stat. 539",
+    "year": 1929,
+    "occ": [
+      [
+        "Mack, Julian William",
+        "",
+        null,
+        1929,
+        1940,
+        "Senior status",
+        false,
+        "Death, 1943"
+      ]
+    ]
+  },
+  {
+    "no": 7,
+    "statute": "45 Stat. 1081",
+    "year": 1929,
+    "occ": [
+      [
+        "Chase, Harrie Brigham",
+        "",
+        0.513,
+        1929,
+        1954,
+        "Senior status",
+        false,
+        "Death, 1969"
+      ],
+      [
+        "Waterman, Sterry Robinson",
+        "",
+        0.1185,
+        1955,
+        1970,
+        "Senior status",
+        false,
+        "Death, 1984"
+      ],
+      [
+        "Oakes, James Lowell",
+        "",
+        0.0957,
+        1971,
+        1992,
+        "Senior status",
+        false,
+        "Death, 2007"
+      ],
+      [
+        "Parker, Fred I.",
+        "",
+        -0.36,
+        1994,
+        2003,
+        "Death",
+        false,
+        ""
+      ],
+      [
+        "Hall, Peter W.",
+        "",
+        0.693,
+        2004,
+        2020,
+        "Senior status",
+        false,
+        "Death, 2021"
+      ],
+      [
+        "Robinson, Beth",
+        "",
+        -0.36,
+        2021,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 8,
+    "statute": "52 Stat. 584",
+    "year": 1939,
+    "occ": [
+      [
+        "Clark, Charles Edward",
+        "",
+        -0.156,
+        1939,
+        1963,
+        "Death",
+        false,
+        ""
+      ],
+      [
+        "Anderson, Robert Palmer",
+        "",
+        -0.2645,
+        1964,
+        1970,
+        "Senior status",
+        false,
+        "Death, 1978"
+      ],
+      [
+        "Timbers, William Homer",
+        "",
+        0.072,
+        1971,
+        1981,
+        "Senior status",
+        false,
+        "Death, 1994"
+      ],
+      [
+        "Pratt, George Cheney",
+        "",
+        0.182,
+        1982,
+        1992,
+        "Senior status",
+        false,
+        "Retirement, 1995"
+      ],
+      [
+        "Leval, Pierre Nelson",
+        "",
+        -0.301,
+        1993,
+        2002,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Wesley, Richard C.",
+        "",
+        0.693,
+        2003,
+        2016,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Sullivan, Richard Joseph",
+        "",
+        0.403,
+        2018,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 9,
+    "statute": "75 Stat. 80",
+    "year": 1961,
+    "occ": [
+      [
+        "Kaufman, Irving Robert",
+        "",
+        -0.472,
+        1961,
+        1987,
+        "Senior status",
+        false,
+        "Death, 1992"
+      ],
+      [
+        "Walker, John Mercer, Jr.",
+        "",
+        0.182,
+        1989,
+        2006,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Livingston, Debra Ann",
+        "",
+        0.693,
+        2007,
+        2025,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Schwartz, Matthew Alexander",
+        "",
+        null,
+        2026,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 10,
+    "statute": "75 Stat. 80",
+    "year": 1962,
+    "occ": [
+      [
+        "Hays, Paul Raymond",
+        "",
+        -0.472,
+        1962,
+        1973,
+        "Senior status",
+        false,
+        "Death, 1980"
+      ],
+      [
+        "Gurfein, Murray Irwin",
+        "",
+        -0.124,
+        1974,
+        1979,
+        "Death",
+        false,
+        ""
+      ],
+      [
+        "Pierce, Lawrence Warren",
+        "",
+        0.182,
+        1981,
+        1989,
+        "Senior status",
+        false,
+        "Retirement, 1995"
+      ],
+      [
+        "McLaughlin, Joseph Michael",
+        "",
+        0.182,
+        1990,
+        1997,
+        "Senior status",
+        false,
+        "Death, 2013"
+      ],
+      [
+        "Straub, Chester J.",
+        "",
+        -0.301,
+        1998,
+        2008,
+        "Senior status",
+        false,
+        "Death, 2024"
+      ],
+      [
+        "Lynch, Gerard E.",
+        "",
+        -0.397,
+        2009,
+        2016,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Park, Michael Hun",
+        "",
+        0.403,
+        2019,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 11,
+    "statute": "75 Stat. 80",
+    "year": 1962,
+    "occ": [
+      [
+        "Marshall, Thurgood",
+        "",
+        -0.472,
+        1962,
+        1965,
+        "Resignation",
+        false,
+        ""
+      ],
+      [
+        "Feinberg, Wilfred",
+        "",
+        -0.472,
+        1966,
+        1991,
+        "Senior status",
+        false,
+        "Death, 2014"
+      ],
+      [
+        "Jacobs, Dennis G.",
+        "",
+        0.182,
+        1992,
+        2018,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Menashi, Steven James",
+        "",
+        0.403,
+        2019,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 12,
+    "statute": "92 Stat. 1629",
+    "year": 1979,
+    "occ": [
+      [
+        "Newman, Jon Ormond",
+        "",
+        -0.313,
+        1979,
+        1997,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Katzmann, Robert A.",
+        "",
+        -0.328,
+        1999,
+        2020,
+        "Senior status",
+        false,
+        "Death, 2021"
+      ],
+      [
+        "Lee, Eunice Cheryl",
+        "",
+        -0.412,
+        2021,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 13,
+    "statute": "92 Stat. 1629",
+    "year": 1979,
+    "occ": [
+      [
+        "Kearse, Amalya Lyle",
+        "",
+        -0.301,
+        1979,
+        2001,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Raggi, Reena",
+        "",
+        0.693,
+        2002,
+        2018,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Bianco, Joseph Frank",
+        "",
+        0.403,
+        2019,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 14,
+    "statute": "98 Stat. 333",
+    "year": 1985,
+    "occ": [
+      [
+        "Miner, Roger Jeffrey",
+        "",
+        0.182,
+        1985,
+        1997,
+        "Senior status",
+        false,
+        "Death, 2012"
+      ],
+      [
+        "Sack, Robert David",
+        "",
+        -0.301,
+        1998,
+        2009,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Chin, Denny",
+        "",
+        -0.397,
+        2010,
+        2020,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Pérez, Myrna",
+        "",
+        -0.412,
+        2021,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 15,
+    "statute": "98 Stat. 333",
+    "year": 1986,
+    "occ": [
+      [
+        "Mahoney, John Daniel",
+        "",
+        0.182,
+        1986,
+        1996,
+        "Death",
+        false,
+        ""
+      ],
+      [
+        "Sotomayor, Sonia",
+        "",
+        -0.301,
+        1998,
+        2009,
+        "Appointment to Another Judicial Position",
+        false,
+        ""
+      ],
+      [
+        "Lohier, Raymond Joseph, Jr.",
+        "",
+        -0.397,
+        2010,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  }
+];
+
+const bin = (v) => {
+  if (v === null) return "n0";
+  const a = Math.abs(v), arm = v < 0 ? "l" : "c";
+  return arm + (a > 0.50 ? 4 : a > 0.30 ? 3 : a > 0.15 ? 2 : 1);
+};
+const surname = (n) => n.split(",")[0];
+const pct = (y) => ((y - Y0) / SPAN) * 100;
+const fmt = (v) => (v === null ? "—" : (v > 0 ? "+" : "−") + Math.abs(v).toFixed(3));
+
+function ticks() {
+  let h = '<div class="ticks">';
+  const first = Math.ceil((Y0 + 4) / 20) * 20;
+  for (let y = first; y <= Y1 - 5; y += 20) h += `<span style="left:${pct(y)}%">${y}</span>`;
+  return h + "</div>";
+}
+
+const chart = document.getElementById("chart");
+let html = `<div class="axis-top"><div></div>${ticks()}</div><div class="lanes">`;
+for (const s of SEATS) {
+  html += `<div class="lane"><div class="lane-label"><b>Seat ${s.no}</b>`
+        + `<small>${s.statute} · ${s.year}</small></div>`
+        + `<div class="track" style="--decade:${(10 / SPAN) * 100}%">`;
+  for (const [name, st, jcs, a, b, why, on, after] of s.occ) {
+    const w = ((b - a + 1) / SPAN) * 100;
+    const label = w > 4.6
+      ? `<span class="nm">${surname(name)}</span>`
+        + (w > 8 && jcs !== null ? `<span class="sc">${fmt(jcs)}</span>` : "")
+      : "";
+    html += `<button class="bar ${bin(jcs)}${on ? " ongoing" : ""}"`
+          + ` style="left:${pct(a)}%;width:${w}%"`
+          + ` data-n="${name}" data-s="${st}" data-j="${jcs === null ? "" : jcs}"`
+          + ` data-a="${a}" data-b="${on ? "present" : b}" data-w="${why}" data-f="${after}"`
+          + ` aria-label="${surname(name)}, seat ${s.no}, ${a} to ${on ? "present" : b}">`
+          + `${label}</button>`;
+  }
+  html += "</div></div>";
+}
+html += `</div><div class="axis-bot"><div></div>${ticks()}</div>`;
+chart.innerHTML = html;
+
+const tbody = document.querySelector("#tbl tbody");
+let rows = "";
+for (const s of SEATS) {
+  s.occ.forEach(([name, st, jcs, a, b, why, on, after], i) => {
+    rows += `<tr><td class="seatcell">${i === 0 ? "Seat " + s.no : ""}</td>`
+          + `<td class="num">${i + 1}</td><td>${name}</td>`
+          + (HAS_STATE ? `<td>${st || "—"}</td>` : "")
+          + `<td class="num">${fmt(jcs)}</td><td class="num">${a}</td>`
+          + `<td class="num">${on ? "present" : b}</td><td>${why || "—"}</td></tr>`;
+  });
+}
+tbody.innerHTML = rows;
+
+const tip = document.getElementById("tip");
+function show(el) {
+  const d = el.dataset;
+  tip.innerHTML = `<b>${d.n}</b>`
+    + `<div class="row">Years <span>${d.a}–${d.b}</span></div>`
+    + `<div class="row">JCS <span>${d.j === "" ? "no score" : fmt(parseFloat(d.j))}</span></div>`
+    + (d.s ? `<div class="row">Home state <span>${d.s}</span></div>` : "")
+    + (d.w ? `<div class="row">Left seat by <span>${d.w}</span></div>` : "")
+    + (d.f ? `<div class="row">Left bench by <span>${d.f}</span></div>` : "");
+  tip.hidden = false;
+  const r = el.getBoundingClientRect(), t = tip.getBoundingClientRect();
+  let x = r.left + r.width / 2 - t.width / 2;
+  x = Math.max(8, Math.min(x, window.innerWidth - t.width - 8));
+  let y = r.top - t.height - 8;
+  if (y < 8) y = r.bottom + 8;
+  tip.style.left = x + "px";
+  tip.style.top = y + "px";
+}
+const hide = () => { tip.hidden = true; };
+for (const b of chart.querySelectorAll(".bar")) {
+  b.addEventListener("pointerenter", () => show(b));
+  b.addEventListener("focus", () => show(b));
+  b.addEventListener("pointerleave", hide);
+  b.addEventListener("blur", hide);
+  b.addEventListener("click", () => show(b));
+}
+document.addEventListener("scroll", hide, true);
+</script>
+</body>
+</html>

@@ -66,6 +66,28 @@ Re-running is safe; a file that already has a doctype is copied unchanged. Then
 add the page to `../docs/index.html`, which is the site's table of contents.
 Pages built by the two scripts below are already standalone and skip this step.
 
+## Seat-history charts, one per circuit
+
+```bash
+python scripts/build_seat_chart.py --circuit 2 \
+    --notes scripts/seat_notes/circuit-02.html \
+    --out /tmp/second-circuit-seats.html
+python scripts/wrap_artifact.py /tmp/second-circuit-seats.html ../docs/second_circuit_seats.html
+```
+
+One lane per authorized judgeship on a shared time axis, each occupancy filled by
+the occupant's JCS score, plus a full occupancy table. `--circuit` takes 1-11, 12
+for D.C., 13 for Federal. Palette and bins are fixed in the script so the circuits
+stay comparable; don't retune them for one court.
+
+`--notes` is a file of `<p>` paragraphs for the footer. They are circuit-specific
+editorial and there is no sensible default, so each circuit gets its own file in
+`scripts/seat_notes/`. Add the finished page to `../docs/index.html`.
+
+The **State** column appears only when the seat data carries home states, which
+needs `build_seats.py --master <judge master .dta>`; from the public JCS table
+alone the column is empty and the script drops it.
+
 ## Interactive coalition graph
 
 ```bash

@@ -199,6 +199,21 @@ export lives in `../fjc-raw/`, so no transfer is needed to rebuild the seat tabl
 If another raw file is ever needed, pushing it to the repo from the Mac is the
 path that works.
 
+### "Left by" means leaving the seat, not the bench
+
+A judge vacates a judgeship on taking senior status; the FJC's termination reason
+("Death", "Retirement") can be decades later and describes leaving the bench. A
+seat chart has to use the first. `build_seat_chart.py` therefore labels an
+occupancy "Senior status" whenever it ends in the senior-status year, and carries
+the termination reason separately into the tooltip as "Left bench by".
+
+This matters a lot: it is 17 of 37 occupancies on the First Circuit and 34 of 83
+on the Second. **`docs/first_circuit_seats.html` predates the rule** and still
+labels those 17 with the later termination reason, which contradicts its own
+standfirst. Regenerating it from `build_seat_chart.py` fixes the column but drops
+its State column, because the states came from the private judge master file.
+Re-running `build_seats.py --master` first would restore both at once.
+
 ### Deliverable convention
 
 Analyses built from this repo come with R code that reproduces them. How the
