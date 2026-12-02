@@ -158,14 +158,28 @@ For a new CCAD release:
 Not about the data itself, but about working on it. Written down because these
 otherwise live only in whichever conversation discovered them.
 
-### Deferred: the per-circuit seat charts
+### The per-circuit seat charts are complete
 
-`../docs/first_circuit_seats.html` is one of thirteen. The rest follow the same
-path: `scdb.seat_panel()` / `scdb_seat_panel()` for the lanes, then
-`scripts/wrap_artifact.py` to add the document skeleton before committing to
-`../docs/`, then an entry in `../docs/index.html`. Keep the palette and the
-|0.15| / |0.30| / |0.50| bins identical across circuits so the thirteen stay
-comparable to each other.
+All thirteen are built, in `../docs/*_circuit_seats.html`, each from
+`scripts/build_seat_chart.py --circuit N --notes scripts/seat_notes/circuit-NN.html`
+and then `scripts/wrap_artifact.py`. Palette and bins are fixed in the builder
+so the thirteen stay comparable; don't retune them for one court.
+
+Judgeships that cross courts show up on two charts, which is a feature of the
+FJC seat IDs rather than a bug: Martin Knapp's Mann-Elkins judgeship is seat 5
+on the Second and seat 3 on the Fourth; the twelve seats that end in 1981 on the
+Fifth are the Eleventh's twelve; the Eighth's seats 1 and 2 end in 1929 where
+the Tenth's begin; and the D.C. Circuit's seat 8 reappears as the Ninth's lane
+30 after the Court Security Improvement Act of 2007 moved the judgeship.
+
+### A home-state error in the research master
+
+The master records **Morris S. Arnold** (Eighth Circuit, seat 9, 1992-2005) as
+`state_abbrev = AZ`, `state_nm = Arizona`. He is an Arkansas judge, and Arizona
+is not in the Eighth Circuit; his brother Richard S. Arnold is correctly `AR`.
+Because the GHP construction keys on home-state senators, this may affect his
+score and not only the `state` column. Left as the master has it rather than
+patched here, and noted on the Eighth Circuit chart.
 
 ### Home states come from the research master, not the public release
 

@@ -1,0 +1,1816 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root {
+  color-scheme: light;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+body { margin: 0; font: 14px system-ui, -apple-system, sans-serif; }
+img { max-width: 100%; }
+[hidden] { display: none !important; }
+</style>
+<title>Ninth Circuit Seats</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<style>
+/* Layout: 30 seat lanes on one shared 1891-2026 time axis, then a full table.
+   Ideology uses a validated diverging ramp: blue = liberal, red = conservative,
+   binned at |0.15| / |0.30| / |0.50|. */
+:root {
+  --surface: #fcfcfb;
+  --plane: #f9f9f7;
+  --ink: #0b0b0b;
+  --ink-2: #52514e;
+  --muted: #898781;
+  --grid: #e1e0d9;
+  --axis: #c3c2b7;
+  --hair: rgba(11, 11, 11, 0.10);
+
+  --lib-1: #86b6ef; --lib-1-ink: #0b0b0b;
+  --lib-2: #5598e7; --lib-2-ink: #0b0b0b;
+  --lib-3: #256abf; --lib-3-ink: #ffffff;
+  --lib-4: #104281; --lib-4-ink: #ffffff;
+  --con-1: #ef9796; --con-1-ink: #0b0b0b;
+  --con-2: #e86b6a; --con-2-ink: #0b0b0b;
+  --con-3: #c22f2e; --con-3-ink: #ffffff;
+  --con-4: #8f2222; --con-4-ink: #ffffff;
+  --none: #e8e7e2; --none-ink: #52514e; --none-edge: #b5b3ab;
+
+  --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --surface: #1a1a19;
+    --plane: #0d0d0d;
+    --ink: #f0efec;
+    --ink-2: #c3c2b7;
+    --muted: #898781;
+    --grid: #2c2c2a;
+    --axis: #383835;
+    --hair: rgba(255, 255, 255, 0.10);
+
+    --lib-1: #1c5cab; --lib-1-ink: #ffffff;
+    --lib-2: #2a78d6; --lib-2-ink: #ffffff;
+    --lib-3: #5598e7; --lib-3-ink: #0b0b0b;
+    --lib-4: #9ec5f4; --lib-4-ink: #0b0b0b;
+    --con-1: #8f2222; --con-1-ink: #ffffff;
+    --con-2: #c22f2e; --con-2-ink: #ffffff;
+    --con-3: #e34948; --con-3-ink: #ffffff;
+    --con-4: #f4a3a2; --con-4-ink: #0b0b0b;
+    --none: #383835; --none-ink: #c3c2b7; --none-edge: #52514e;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --surface: #1a1a19;
+  --plane: #0d0d0d;
+  --ink: #f0efec;
+  --ink-2: #c3c2b7;
+  --muted: #898781;
+  --grid: #2c2c2a;
+  --axis: #383835;
+  --hair: rgba(255, 255, 255, 0.10);
+
+  --lib-1: #1c5cab; --lib-1-ink: #ffffff;
+  --lib-2: #2a78d6; --lib-2-ink: #ffffff;
+  --lib-3: #5598e7; --lib-3-ink: #0b0b0b;
+  --lib-4: #9ec5f4; --lib-4-ink: #0b0b0b;
+  --con-1: #8f2222; --con-1-ink: #ffffff;
+  --con-2: #c22f2e; --con-2-ink: #ffffff;
+  --con-3: #e34948; --con-3-ink: #ffffff;
+  --con-4: #f4a3a2; --con-4-ink: #0b0b0b;
+  --none: #383835; --none-ink: #c3c2b7; --none-edge: #52514e;
+}
+
+body {
+  margin: 0;
+  background: var(--plane);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 14px;
+  line-height: 1.5;
+}
+.wrap {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 32px 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+h1 {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: clamp(26px, 5vw, 38px);
+  letter-spacing: -0.015em;
+  line-height: 1.12;
+  margin: 0;
+  text-wrap: balance;
+}
+.standfirst {
+  margin: 0;
+  max-width: 62ch;
+  color: var(--ink-2);
+  font-size: 15px;
+}
+h2 {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 19px;
+  margin: 0 0 2px;
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--hair);
+  border-radius: 8px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* ---- legend ---- */
+.legend { display: flex; flex-wrap: wrap; gap: 18px; align-items: flex-end; }
+.ramp { display: flex; flex-direction: column; gap: 5px; }
+.ramp-swatches { display: flex; }
+.ramp-swatches span {
+  width: 30px; height: 13px;
+  border-top: 1px solid var(--hair); border-bottom: 1px solid var(--hair);
+}
+.ramp-scale {
+  display: flex; justify-content: space-between;
+  font-size: 11px; color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.key { display: flex; align-items: center; gap: 7px; font-size: 12px; color: var(--ink-2); }
+.key i {
+  width: 16px; height: 13px; display: inline-block; border-radius: 2px;
+  background: var(--none); border: 1px dashed var(--none-edge);
+}
+
+/* ---- timeline ---- */
+.scroller { overflow-x: auto; }
+.chart { min-width: 860px; }
+.axis-top, .axis-bot {
+  display: grid;
+  grid-template-columns: 148px 1fr;
+  font-size: 11px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.ticks { position: relative; height: 16px; }
+.ticks span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
+.lanes { display: flex; flex-direction: column; gap: 7px; margin: 5px 0; }
+.lane { display: grid; grid-template-columns: 148px 1fr; align-items: stretch; gap: 10px; }
+.lane-label { display: flex; flex-direction: column; justify-content: center; gap: 1px; }
+.lane-label b { font-size: 13px; font-weight: 600; }
+.lane-label small { font-size: 10.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.track {
+  position: relative;
+  height: 38px;
+  background:
+    repeating-linear-gradient(to right, var(--grid) 0 1px, transparent 1px var(--decade));
+  border-left: 1px solid var(--axis);
+  border-bottom: 1px solid var(--grid);
+  min-width: 0;
+}
+.bar {
+  position: absolute; top: 3px; bottom: 3px;
+  border: none; padding: 0 6px;
+  border-radius: 3px;
+  font: inherit; font-size: 11.5px;
+  display: flex; align-items: center; gap: 5px;
+  overflow: hidden; white-space: nowrap;
+  cursor: pointer;
+  box-shadow: 0 0 0 2px var(--surface);
+  text-align: left;
+}
+.bar:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; z-index: 5; }
+.bar .nm { font-weight: 600; overflow: hidden; text-overflow: ellipsis; }
+.bar .sc { font-variant-numeric: tabular-nums; opacity: 0.82; }
+.bar.ongoing { border-top-right-radius: 0; border-bottom-right-radius: 0; }
+.l1 { background: var(--lib-1); color: var(--lib-1-ink) }
+.l2 { background: var(--lib-2); color: var(--lib-2-ink) }
+.l3 { background: var(--lib-3); color: var(--lib-3-ink) }
+.l4 { background: var(--lib-4); color: var(--lib-4-ink) }
+.c1 { background: var(--con-1); color: var(--con-1-ink) }
+.c2 { background: var(--con-2); color: var(--con-2-ink) }
+.c3 { background: var(--con-3); color: var(--con-3-ink) }
+.c4 { background: var(--con-4); color: var(--con-4-ink) }
+.n0 {
+  background: var(--none); color: var(--none-ink);
+  border: 1px dashed var(--none-edge);
+  padding: 0 5px;
+}
+
+/* ---- tooltip ---- */
+#tip {
+  position: fixed; z-index: 20; pointer-events: none;
+  background: var(--surface); color: var(--ink);
+  border: 1px solid var(--hair);
+  border-radius: 6px; padding: 9px 11px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.16);
+  font-size: 12px; max-width: 270px;
+  display: flex; flex-direction: column; gap: 3px;
+}
+#tip b { font-size: 13px; }
+#tip .row { color: var(--ink-2); }
+#tip .row span { color: var(--ink); font-variant-numeric: tabular-nums; }
+
+/* ---- table ---- */
+table { border-collapse: collapse; width: 100%; font-size: 12.5px; }
+caption { text-align: left; color: var(--muted); font-size: 11.5px; padding-bottom: 8px; }
+th, td { padding: 6px 10px 6px 0; text-align: left; vertical-align: top; }
+th { font-size: 11px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); font-weight: 600; border-bottom: 1px solid var(--axis); }
+td { border-bottom: 1px solid var(--grid); }
+.num { text-align: right; font-variant-numeric: tabular-nums; padding-right: 14px; }
+tbody tr:hover td { background: var(--plane); }
+.seatcell { font-weight: 600; }
+footer { color: var(--muted); font-size: 12px; max-width: 70ch; }
+footer p { margin: 0 0 6px; }
+@media (max-width: 560px) {
+  .axis-top, .axis-bot, .lane { grid-template-columns: 112px 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important } }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header style="display:flex;flex-direction:column;gap:10px">
+    <div class="eyebrow">U.S. Court of Appeals for the Ninth Circuit</div>
+    <h1>Thirty judgeships, 1891 to 2026</h1>
+    <p class="standfirst">Every seat on the court and everyone who has held it. A seat is an
+    authorized judgeship, so a judge leaves it on taking senior status, not on leaving the
+    bench. Fill shows the occupant's Judicial Common Space score.</p>
+  </header>
+
+  <section class="card">
+    <div class="legend">
+      <div class="ramp">
+        <div class="eyebrow">Judicial Common Space score</div>
+        <div class="ramp-swatches">
+          <span style="background:var(--lib-4);border-left:1px solid var(--hair);border-radius:3px 0 0 3px"></span>
+          <span style="background:var(--lib-3)"></span>
+          <span style="background:var(--lib-2)"></span>
+          <span style="background:var(--lib-1)"></span>
+          <span style="background:var(--con-1)"></span>
+          <span style="background:var(--con-2)"></span>
+          <span style="background:var(--con-3)"></span>
+          <span style="background:var(--con-4);border-right:1px solid var(--hair);border-radius:0 3px 3px 0"></span>
+        </div>
+        <div class="ramp-scale" style="width:240px">
+          <span>&minus;0.70 liberal</span><span>0</span><span>conservative +0.70</span>
+        </div>
+      </div>
+      <div class="key"><i></i> no score (appointed before 1924, or too recent)</div>
+    </div>
+
+    <div class="scroller">
+      <div class="chart" id="chart"></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Every occupancy</h2>
+    <div class="scroller">
+      <table id="tbl">
+        <caption>119 occupancies. Scores are Judicial Common Space, time-invariant per judge.</caption>
+        <thead>
+          <tr>
+            <th>Seat</th><th>#</th><th>Judge</th><th>State</th>
+            <th class="num">JCS</th><th class="num">From</th><th class="num">To</th><th>Left by</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer>
+    <p><b>The largest court, and it grew in bursts.</b> Ten seats opened together in 1979 under
+    the Omnibus Judgeship Act and five more in 1984 and 1985, taking the Ninth from fourteen
+    judgeships to twenty-nine in seven years &mdash; the steepest expansion on any of these
+    charts.</p>
+    <p><b>Lane 30 came from Washington.</b> That seat is the D.C. Circuit&rsquo;s twelfth
+    judgeship, which went dark when Harry Edwards took senior status in 2005; the Court Security
+    Improvement Act of 2007 (121 Stat. 2534) transferred it here as the Ninth&rsquo;s
+    twenty-ninth judgeship, and Jacqueline Nguyen filled it in 2012. Seat 4, by contrast, is a
+    Mann-Elkins judgeship held only by William Hunt and never refilled, which is why the chart
+    shows thirty lanes for twenty-nine judgeships.</p>
+    <p><b>California holds about half of it.</b> Forty-nine of the hundred and two recorded home
+    states are California, with Arizona next at twelve. Two occupancies ran forty years:
+    James Browning in seat 1 from 1961 and William Gilbert in seat 2 from 1892. Anthony Kennedy
+    held seat 8 from 1975 until his appointment to the Supreme Court in 1988.</p>
+    <p>Succession comes from the Federal Judicial Center&rsquo;s official seat identifiers. Scores are Judicial Common Space, time-invariant per judge, and are unavailable for judges appointed before 1924 and for the most recent appointees.</p>
+  </footer>
+</div>
+
+<div id="tip" hidden></div>
+
+<script>
+const Y0 = 1891, Y1 = 2026, SPAN = Y1 - Y0 + 1;
+const HAS_STATE = true;
+
+// seat -> creating statute; occupancies in order
+const SEATS = [
+  {
+    "no": 1,
+    "statute": "26 Stat. 826",
+    "year": 1891,
+    "occ": [
+      [
+        "Sawyer, Lorenzo",
+        "",
+        null,
+        1891,
+        1891,
+        "Death",
+        false,
+        ""
+      ],
+      [
+        "McKenna, Joseph",
+        "",
+        null,
+        1892,
+        1896,
+        "Resignation",
+        false,
+        ""
+      ],
+      [
+        "Morrow, William W.",
+        "",
+        null,
+        1897,
+        1922,
+        "Senior status",
+        false,
+        "Death, 1929"
+      ],
+      [
+        "Rudkin, Frank H.",
+        "",
+        null,
+        1923,
+        1931,
+        "Death",
+        false,
+        ""
+      ],
+      [
+        "Garrecht, Francis Arthur",
+        "",
+        null,
+        1933,
+        1948,
+        "Death",
+        false,
+        ""
+      ],
+      [
+        "Pope, Walter Lyndon",
+        "MT",
+        -0.432,
+        1949,
+        1960,
+        "Senior status",
+        false,
+        "Death, 1969"
+      ],
+      [
+        "Browning, James Robert",
+        "MT",
+        -0.461,
+        1961,
+        2000,
+        "Senior status",
+        false,
+        "Death, 2012"
+      ],
+      [
+        "Ikuta, Sandra Segal",
+        "CA",
+        0.693,
+        2006,
+        2024,
+        "Senior status",
+        false,
+        "Death, 2025"
+      ],
+      [
+        "Tung, Eric Chunyee",
+        "",
+        null,
+        2025,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 2,
+    "statute": "26 Stat. 826",
+    "year": 1892,
+    "occ": [
+      [
+        "Gilbert, William Ball",
+        "",
+        null,
+        1892,
+        1931,
+        "Death",
+        false,
+        ""
+      ],
+      [
+        "Denman, William",
+        "CA",
+        -0.179,
+        1935,
+        1957,
+        "Senior status",
+        false,
+        "Death, 1959"
+      ],
+      [
+        "Hamlin, Oliver Deveta, Jr.",
+        "CA",
+        0.1625,
+        1958,
+        1963,
+        "Senior status",
+        false,
+        "Death, 1973"
+      ],
+      [
+        "Ely, Walter Raleigh, Jr.",
+        "CA",
+        -0.3405,
+        1964,
+        1979,
+        "Senior status",
+        false,
+        "Death, 1984"
+      ],
+      [
+        "Norris, William Albert",
+        "CA",
+        -0.387,
+        1980,
+        1994,
+        "Senior status",
+        false,
+        "Retirement, 1997"
+      ],
+      [
+        "Fletcher, William A.",
+        "CA",
+        -0.359,
+        1998,
+        2021,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Thomas, Holly Aiyisha",
+        "CA",
+        -0.4547,
+        2022,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 3,
+    "statute": "28 Stat. 665",
+    "year": 1895,
+    "occ": [
+      [
+        "Ross, Erskine Mayo",
+        "",
+        null,
+        1895,
+        1924,
+        "Senior status",
+        false,
+        "Death, 1928"
+      ],
+      [
+        "McCamant, Wallace",
+        "",
+        null,
+        1925,
+        1926,
+        "Recess Appointment-Not Confirmed",
+        false,
+        ""
+      ],
+      [
+        "Dietrich, Frank Sigel",
+        "",
+        null,
+        1927,
+        1930,
+        "Death",
+        false,
+        ""
+      ],
+      [
+        "Sawtelle, William Henry",
+        "",
+        null,
+        1931,
+        1934,
+        "Death",
+        false,
+        ""
+      ],
+      [
+        "Mathews, Clifton",
+        "AZ",
+        -0.226,
+        1935,
+        1953,
+        "Senior status",
+        false,
+        "Death, 1962"
+      ],
+      [
+        "Fee, James Alger",
+        "OR",
+        0.225,
+        1954,
+        1958,
+        "Death",
+        false,
+        ""
+      ],
+      [
+        "Koelsch, Montgomery Oliver",
+        "ID",
+        0.402,
+        1959,
+        1975,
+        "Senior status",
+        false,
+        "Death, 1992"
+      ],
+      [
+        "Anderson, J. Blaine",
+        "ID",
+        0.492,
+        1976,
+        1988,
+        "Death",
+        false,
+        ""
+      ],
+      [
+        "Nelson, Thomas G.",
+        "ID",
+        0.5895,
+        1990,
+        2003,
+        "Senior status",
+        false,
+        "Death, 2011"
+      ],
+      [
+        "Smith, N[orman] Randy",
+        "ID",
+        0.499,
+        2007,
+        2017,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Nelson, Ryan Douglas",
+        "ID",
+        0.528,
+        2018,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 4,
+    "statute": "36 Stat. 539",
+    "year": 1911,
+    "occ": [
+      [
+        "Hunt, William Henry",
+        "",
+        null,
+        1911,
+        1928,
+        "Senior status",
+        false,
+        "Retirement, 1928"
+      ]
+    ]
+  },
+  {
+    "no": 5,
+    "statute": "45 Stat. 1414",
+    "year": 1929,
+    "occ": [
+      [
+        "Wilbur, Curtis Dwight",
+        "",
+        null,
+        1929,
+        1944,
+        "Senior status",
+        false,
+        "Death, 1954"
+      ],
+      [
+        "Orr, William Edwin",
+        "NV",
+        -0.095,
+        1945,
+        1955,
+        "Senior status",
+        false,
+        "Death, 1965"
+      ],
+      [
+        "Barnes, Stanley Nelson",
+        "CA",
+        0.1625,
+        1956,
+        1970,
+        "Senior status",
+        false,
+        "Death, 1990"
+      ],
+      [
+        "Choy, Herbert Young Cho",
+        "HI",
+        0.165,
+        1971,
+        1984,
+        "Senior status",
+        false,
+        "Death, 2004"
+      ],
+      [
+        "Brunetti, Melvin T.",
+        "NV",
+        0.4905,
+        1985,
+        1999,
+        "Senior status",
+        false,
+        "Death, 2009"
+      ],
+      [
+        "Rawlinson, Johnnie B.",
+        "NV",
+        -0.2585,
+        2000,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 6,
+    "statute": "49 Stat. 508",
+    "year": 1935,
+    "occ": [
+      [
+        "Haney, Bert Emory",
+        "",
+        null,
+        1935,
+        1943,
+        "Death",
+        false,
+        ""
+      ],
+      [
+        "Bone, Homer Truett",
+        "WA",
+        -0.2683,
+        1944,
+        1955,
+        "Senior status",
+        false,
+        "Death, 1970"
+      ],
+      [
+        "Hamley, Frederick George",
+        "WA",
+        0.281,
+        1956,
+        1971,
+        "Senior status",
+        false,
+        "Death, 1975"
+      ],
+      [
+        "Sneed, Joseph Tyree III",
+        "CA",
+        0.552,
+        1973,
+        1987,
+        "Senior status",
+        false,
+        "Death, 2008"
+      ],
+      [
+        "Trott, Stephen S.",
+        "ID",
+        0.5895,
+        1988,
+        2004,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Owens, John Byron",
+        "CA",
+        -0.359,
+        2014,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 7,
+    "statute": "50 Stat. 64",
+    "year": 1937,
+    "occ": [
+      [
+        "Stephens, Albert Lee, Sr.",
+        "CA",
+        -0.179,
+        1937,
+        1960,
+        "Senior status",
+        false,
+        "Death, 1965"
+      ],
+      [
+        "Duniway, Benjamin Cushing",
+        "CA",
+        -0.219,
+        1961,
+        1976,
+        "Senior status",
+        false,
+        "Death, 1986"
+      ],
+      [
+        "Hug, Procter Ralph, Jr.",
+        "NV",
+        -0.211,
+        1977,
+        2002,
+        "Senior status",
+        false,
+        "Retirement, 2017"
+      ],
+      [
+        "Bybee, Jay S.",
+        "",
+        0.693,
+        2003,
+        2019,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "VanDyke, Lawrence James Christopher",
+        "NV",
+        0.403,
+        2020,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 8,
+    "statute": "50 Stat. 64",
+    "year": 1937,
+    "occ": [
+      [
+        "Healy, William",
+        "ID",
+        -0.15,
+        1937,
+        1958,
+        "Senior status",
+        false,
+        "Death, 1962"
+      ],
+      [
+        "Merrill, Charles Merton",
+        "NV",
+        0.281,
+        1959,
+        1974,
+        "Senior status",
+        false,
+        "Death, 1996"
+      ],
+      [
+        "Kennedy, Anthony McLeod",
+        "CA",
+        0.506,
+        1975,
+        1988,
+        "Appointment to Another Judicial Position",
+        false,
+        ""
+      ],
+      [
+        "Rymer, Pamela Ann",
+        "CA",
+        0.352,
+        1989,
+        2011,
+        "Death",
+        false,
+        ""
+      ],
+      [
+        "Watford, Paul Jeffrey",
+        "CA",
+        -0.359,
+        2012,
+        2022,
+        "Resignation",
+        false,
+        ""
+      ],
+      [
+        "de Alba, Ana Isabel",
+        "CA",
+        -0.3913,
+        2023,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 9,
+    "statute": "68 Stat. 8",
+    "year": 1954,
+    "occ": [
+      [
+        "Lemmon, Dal Millington",
+        "CA",
+        0.1625,
+        1954,
+        1957,
+        "Death",
+        false,
+        ""
+      ],
+      [
+        "Jertberg, Gilbert H.",
+        "CA",
+        0.1625,
+        1958,
+        1966,
+        "Senior status",
+        false,
+        "Death, 1973"
+      ],
+      [
+        "Carter, James Marshall",
+        "CA",
+        -0.337,
+        1967,
+        1971,
+        "Senior status",
+        false,
+        "Death, 1979"
+      ],
+      [
+        "Wallace, John Clifford",
+        "CA",
+        0.552,
+        1972,
+        1996,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Wardlaw, Kim McLane",
+        "CA",
+        -0.359,
+        1998,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 10,
+    "statute": "68 Stat. 8",
+    "year": 1954,
+    "occ": [
+      [
+        "Chambers, Richard Harvey",
+        "AZ",
+        0.641,
+        1954,
+        1976,
+        "Senior status",
+        false,
+        "Death, 1994"
+      ],
+      [
+        "Tang, Thomas",
+        "AZ",
+        -0.216,
+        1977,
+        1993,
+        "Senior status",
+        false,
+        "Death, 1995"
+      ],
+      [
+        "Hawkins, Michael Daly",
+        "AZ",
+        -0.216,
+        1994,
+        2010,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Murguia, Mary Helen",
+        "AZ",
+        -0.358,
+        2011,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 11,
+    "statute": "82 Stat. 184",
+    "year": 1968,
+    "occ": [
+      [
+        "Hufstedler, Shirley Ann Mount",
+        "CA",
+        -0.337,
+        1968,
+        1979,
+        "Resignation",
+        false,
+        ""
+      ],
+      [
+        "Boochever, Robert",
+        "AK",
+        -0.284,
+        1980,
+        1985,
+        "Senior status",
+        false,
+        "Death, 2011"
+      ],
+      [
+        "O'Scannlain, Diarmuid Fionntain",
+        "OR",
+        0.0955,
+        1986,
+        2016,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Forrest, Danielle Jo",
+        "",
+        null,
+        2019,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 12,
+    "statute": "82 Stat. 184",
+    "year": 1969,
+    "occ": [
+      [
+        "Wright, Eugene Allen",
+        "WA",
+        0.552,
+        1969,
+        1983,
+        "Senior status",
+        false,
+        "Death, 2002"
+      ],
+      [
+        "Beezer, Robert R.",
+        "WA",
+        0.255,
+        1984,
+        1996,
+        "Senior status",
+        false,
+        "Death, 2012"
+      ],
+      [
+        "Gould, Ronald Murray",
+        "WA",
+        -0.352,
+        1999,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 13,
+    "statute": "82 Stat. 184",
+    "year": 1969,
+    "occ": [
+      [
+        "Kilkenny, John Francis",
+        "OR",
+        0.0955,
+        1969,
+        1970,
+        "Senior status",
+        false,
+        "Death, 1995"
+      ],
+      [
+        "Goodwin, Alfred Theodore",
+        "OR",
+        0.0955,
+        1971,
+        1990,
+        "Senior status",
+        false,
+        "Death, 2022"
+      ],
+      [
+        "Kleinfeld, Andrew Jay",
+        "AK",
+        0.2825,
+        1991,
+        2010,
+        "Senior status",
+        false,
+        "Death, 2025"
+      ],
+      [
+        "Christen, Morgan",
+        "AK",
+        -0.235,
+        2012,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 14,
+    "statute": "82 Stat. 184",
+    "year": 1969,
+    "occ": [
+      [
+        "Trask, Ozell Miller",
+        "AZ",
+        0.5765,
+        1969,
+        1979,
+        "Senior status",
+        false,
+        "Death, 1984"
+      ],
+      [
+        "Canby, William Cameron, Jr.",
+        "AZ",
+        -0.216,
+        1980,
+        1996,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Silverman, Barry G.",
+        "AZ",
+        -0.438,
+        1998,
+        2016,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Bade, Bridget Shelton",
+        "AZ",
+        0.345,
+        2019,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 15,
+    "statute": "92 Stat. 1629",
+    "year": 1979,
+    "occ": [
+      [
+        "Schroeder, Mary Murphy",
+        "AZ",
+        -0.216,
+        1979,
+        2011,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Hurwitz, Andrew David",
+        "AZ",
+        -0.358,
+        2012,
+        2021,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Desai, Roopali H.",
+        "AZ",
+        -0.1585,
+        2022,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 16,
+    "statute": "92 Stat. 1629",
+    "year": 1979,
+    "occ": [
+      [
+        "Skopil, Otto Richard, Jr.",
+        "OR",
+        -0.504,
+        1979,
+        1986,
+        "Senior status",
+        false,
+        "Death, 2012"
+      ],
+      [
+        "Leavy, Edward",
+        "OR",
+        0.0955,
+        1987,
+        1997,
+        "Senior status",
+        false,
+        "Death, 2023"
+      ],
+      [
+        "Graber, Susan",
+        "OR",
+        -0.33,
+        1998,
+        2020,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Sung, Jennifer",
+        "OR",
+        -0.3875,
+        2021,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 17,
+    "statute": "92 Stat. 1629",
+    "year": 1979,
+    "occ": [
+      [
+        "Fletcher, Betty Binns",
+        "WA",
+        -0.3105,
+        1979,
+        1998,
+        "Senior status",
+        false,
+        "Death, 2012"
+      ],
+      [
+        "Tallman, Richard C.",
+        "WA",
+        -0.352,
+        2000,
+        2018,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Miller, Eric David",
+        "WA",
+        0.403,
+        2019,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 18,
+    "statute": "92 Stat. 1629",
+    "year": 1979,
+    "occ": [
+      [
+        "Farris, Joseph Jerome",
+        "WA",
+        -0.3105,
+        1979,
+        1995,
+        "Senior status",
+        false,
+        "Death, 2020"
+      ],
+      [
+        "McKeown, M. Margaret",
+        "WA",
+        -0.352,
+        1998,
+        2021,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Mendoza, Salvador, Jr.",
+        "",
+        null,
+        2022,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 19,
+    "statute": "92 Stat. 1629",
+    "year": 1979,
+    "occ": [
+      [
+        "Alarcón, Arthur Lawrence",
+        "CA",
+        -0.387,
+        1979,
+        1992,
+        "Senior status",
+        false,
+        "Death, 2015"
+      ],
+      [
+        "Tashima, Atsushi Wallace",
+        "CA",
+        -0.359,
+        1996,
+        2004,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Smith, Milan Dale, Jr.",
+        "CA",
+        0.693,
+        2006,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 20,
+    "statute": "92 Stat. 1629",
+    "year": 1979,
+    "occ": [
+      [
+        "Pregerson, Harry",
+        "CA",
+        -0.387,
+        1979,
+        2015,
+        "Senior status",
+        false,
+        "Death, 2017"
+      ],
+      [
+        "Collins, Daniel Paul",
+        "CA",
+        0.403,
+        2019,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 21,
+    "statute": "92 Stat. 1629",
+    "year": 1979,
+    "occ": [
+      [
+        "Ferguson, Warren John",
+        "CA",
+        -0.387,
+        1979,
+        1986,
+        "Senior status",
+        false,
+        "Death, 2008"
+      ],
+      [
+        "Fernandez, Ferdinand Francis",
+        "CA",
+        0.352,
+        1989,
+        2002,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Callahan, Consuelo Maria",
+        "CA",
+        0.693,
+        2003,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 22,
+    "statute": "92 Stat. 1629",
+    "year": 1979,
+    "occ": [
+      [
+        "Poole, Cecil F.",
+        "CA",
+        -0.387,
+        1979,
+        1996,
+        "Senior status",
+        false,
+        "Death, 1997"
+      ],
+      [
+        "Paez, Richard A.",
+        "CA",
+        -0.359,
+        2000,
+        2020,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Koh, Lucy Haeran",
+        "CA",
+        -0.4547,
+        2021,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 23,
+    "statute": "92 Stat. 1629",
+    "year": 1979,
+    "occ": [
+      [
+        "Nelson, Dorothy Wright",
+        "CA",
+        -0.387,
+        1979,
+        1995,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Thomas, Sidney Runyan",
+        "MT",
+        -0.212,
+        1996,
+        2022,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Johnstone, Anthony Devos",
+        "MT",
+        -0.214,
+        2023,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 24,
+    "statute": "92 Stat. 1629",
+    "year": 1980,
+    "occ": [
+      [
+        "Reinhardt, Stephen Roy",
+        "CA",
+        -0.387,
+        1980,
+        2018,
+        "Death",
+        false,
+        ""
+      ],
+      [
+        "Lee, Kenneth Kiyul",
+        "CA",
+        0.403,
+        2019,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 25,
+    "statute": "98 Stat. 333",
+    "year": 1984,
+    "occ": [
+      [
+        "Wiggins, Charles Edward",
+        "CA",
+        0.352,
+        1984,
+        1996,
+        "Senior status",
+        false,
+        "Death, 2000"
+      ],
+      [
+        "Bea, Carlos T.",
+        "CA",
+        0.693,
+        2003,
+        2018,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Bumatay, Patrick Joseph",
+        "CA",
+        0.403,
+        2019,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 26,
+    "statute": "98 Stat. 333",
+    "year": 1984,
+    "occ": [
+      [
+        "Hall, Cynthia Holcomb",
+        "CA",
+        0.352,
+        1984,
+        1997,
+        "Senior status",
+        false,
+        "Death, 2011"
+      ],
+      [
+        "Clifton, Richard R.",
+        "HI",
+        0.693,
+        2002,
+        2016,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Bennett, Mark Jeremy",
+        "HI",
+        0.403,
+        2018,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 27,
+    "statute": "98 Stat. 333",
+    "year": 1985,
+    "occ": [
+      [
+        "Kozinski, Alex",
+        "CA",
+        0.352,
+        1985,
+        2017,
+        "Retirement",
+        false,
+        ""
+      ],
+      [
+        "Bress, Daniel Aaron",
+        "CA",
+        0.403,
+        2019,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 28,
+    "statute": "98 Stat. 333",
+    "year": 1985,
+    "occ": [
+      [
+        "Thompson, David R.",
+        "CA",
+        0.352,
+        1985,
+        1998,
+        "Senior status",
+        false,
+        "Death, 2011"
+      ],
+      [
+        "Fisher, Raymond C.",
+        "CA",
+        -0.359,
+        1999,
+        2013,
+        "Senior status",
+        false,
+        "Death, 2020"
+      ],
+      [
+        "Friedland, Michelle Taryn",
+        "CA",
+        -0.359,
+        2014,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 29,
+    "statute": "98 Stat. 333",
+    "year": 1985,
+    "occ": [
+      [
+        "Noonan, John T., Jr.",
+        "CA",
+        0.352,
+        1985,
+        1996,
+        "Senior status",
+        false,
+        "Death, 2017"
+      ],
+      [
+        "Berzon, Marsha Siegel",
+        "CA",
+        -0.359,
+        2000,
+        2021,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Sanchez, Gabriel Patrick",
+        "CA",
+        -0.4547,
+        2022,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 30,
+    "statute": "121 Stat. 2534",
+    "year": 2012,
+    "occ": [
+      [
+        "Nguyen, Jacqueline Hong-Ngoc",
+        "CA",
+        -0.359,
+        2012,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  }
+];
+
+const bin = (v) => {
+  if (v === null) return "n0";
+  const a = Math.abs(v), arm = v < 0 ? "l" : "c";
+  return arm + (a > 0.50 ? 4 : a > 0.30 ? 3 : a > 0.15 ? 2 : 1);
+};
+const surname = (n) => n.split(",")[0];
+const pct = (y) => ((y - Y0) / SPAN) * 100;
+const fmt = (v) => (v === null ? "—" : (v > 0 ? "+" : "−") + Math.abs(v).toFixed(3));
+
+function ticks() {
+  let h = '<div class="ticks">';
+  const first = Math.ceil((Y0 + 4) / 20) * 20;
+  for (let y = first; y <= Y1 - 5; y += 20) h += `<span style="left:${pct(y)}%">${y}</span>`;
+  return h + "</div>";
+}
+
+const chart = document.getElementById("chart");
+let html = `<div class="axis-top"><div></div>${ticks()}</div><div class="lanes">`;
+for (const s of SEATS) {
+  html += `<div class="lane"><div class="lane-label"><b>Seat ${s.no}</b>`
+        + `<small>${s.statute} · ${s.year}</small></div>`
+        + `<div class="track" style="--decade:${(10 / SPAN) * 100}%">`;
+  for (const [name, st, jcs, a, b, why, on, after] of s.occ) {
+    const w = ((b - a + 1) / SPAN) * 100;
+    const label = w > 4.6
+      ? `<span class="nm">${surname(name)}</span>`
+        + (w > 8 && jcs !== null ? `<span class="sc">${fmt(jcs)}</span>` : "")
+      : "";
+    html += `<button class="bar ${bin(jcs)}${on ? " ongoing" : ""}"`
+          + ` style="left:${pct(a)}%;width:${w}%"`
+          + ` data-n="${name}" data-s="${st}" data-j="${jcs === null ? "" : jcs}"`
+          + ` data-a="${a}" data-b="${on ? "present" : b}" data-w="${why}" data-f="${after}"`
+          + ` aria-label="${surname(name)}, seat ${s.no}, ${a} to ${on ? "present" : b}">`
+          + `${label}</button>`;
+  }
+  html += "</div></div>";
+}
+html += `</div><div class="axis-bot"><div></div>${ticks()}</div>`;
+chart.innerHTML = html;
+
+const tbody = document.querySelector("#tbl tbody");
+let rows = "";
+for (const s of SEATS) {
+  s.occ.forEach(([name, st, jcs, a, b, why, on, after], i) => {
+    rows += `<tr><td class="seatcell">${i === 0 ? "Seat " + s.no : ""}</td>`
+          + `<td class="num">${i + 1}</td><td>${name}</td>`
+          + (HAS_STATE ? `<td>${st || "—"}</td>` : "")
+          + `<td class="num">${fmt(jcs)}</td><td class="num">${a}</td>`
+          + `<td class="num">${on ? "present" : b}</td><td>${why || "—"}</td></tr>`;
+  });
+}
+tbody.innerHTML = rows;
+
+const tip = document.getElementById("tip");
+function show(el) {
+  const d = el.dataset;
+  tip.innerHTML = `<b>${d.n}</b>`
+    + `<div class="row">Years <span>${d.a}–${d.b}</span></div>`
+    + `<div class="row">JCS <span>${d.j === "" ? "no score" : fmt(parseFloat(d.j))}</span></div>`
+    + (d.s ? `<div class="row">Home state <span>${d.s}</span></div>` : "")
+    + (d.w ? `<div class="row">Left seat by <span>${d.w}</span></div>` : "")
+    + (d.f ? `<div class="row">Left bench by <span>${d.f}</span></div>` : "");
+  tip.hidden = false;
+  const r = el.getBoundingClientRect(), t = tip.getBoundingClientRect();
+  let x = r.left + r.width / 2 - t.width / 2;
+  x = Math.max(8, Math.min(x, window.innerWidth - t.width - 8));
+  let y = r.top - t.height - 8;
+  if (y < 8) y = r.bottom + 8;
+  tip.style.left = x + "px";
+  tip.style.top = y + "px";
+}
+const hide = () => { tip.hidden = true; };
+for (const b of chart.querySelectorAll(".bar")) {
+  b.addEventListener("pointerenter", () => show(b));
+  b.addEventListener("focus", () => show(b));
+  b.addEventListener("pointerleave", hide);
+  b.addEventListener("blur", hide);
+  b.addEventListener("click", () => show(b));
+}
+document.addEventListener("scroll", hide, true);
+</script>
+</body>
+</html>
