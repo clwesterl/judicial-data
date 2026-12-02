@@ -17,7 +17,7 @@ img { max-width: 100%; }
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
 <style>
-/* Layout: six seat lanes on one shared 1891-2026 time axis, then a full table.
+/* Layout: 6 seat lanes on one shared 1891-2026 time axis, then a full table.
    Ideology uses a validated diverging ramp: blue = liberal, red = conservative,
    binned at |0.15| / |0.30| / |0.50|. */
 :root {
@@ -63,7 +63,7 @@ img { max-width: 100%; }
     --con-2: #c22f2e; --con-2-ink: #ffffff;
     --con-3: #e34948; --con-3-ink: #ffffff;
     --con-4: #f4a3a2; --con-4-ink: #0b0b0b;
-    --none: #3f3f3c; --none-ink: #c3c2b7; --none-edge: #5c5b56;
+    --none: #383835; --none-ink: #c3c2b7; --none-edge: #52514e;
   }
 }
 :root[data-theme="dark"] {
@@ -85,7 +85,7 @@ img { max-width: 100%; }
   --con-2: #c22f2e; --con-2-ink: #ffffff;
   --con-3: #e34948; --con-3-ink: #ffffff;
   --con-4: #f4a3a2; --con-4-ink: #0b0b0b;
-  --none: #3f3f3c; --none-ink: #c3c2b7; --none-edge: #5c5b56;
+  --none: #383835; --none-ink: #c3c2b7; --none-edge: #52514e;
 }
 
 body {
@@ -189,8 +189,6 @@ h2 {
   border-bottom: 1px solid var(--grid);
   min-width: 0;
 }
-/* masks the years before the judgeship existed, so a lane starts at its statute */
-.premask { position: absolute; top: 0; bottom: 0; left: 0; background: var(--surface); }
 .bar {
   position: absolute; top: 3px; bottom: 3px;
   border: none; padding: 0 6px;
@@ -235,7 +233,7 @@ h2 {
 #tip .row span { color: var(--ink); font-variant-numeric: tabular-nums; }
 
 /* ---- table ---- */
-table { border-collapse: collapse; width: 100%; min-width: 620px; font-size: 12.5px; }
+table { border-collapse: collapse; width: 100%; font-size: 12.5px; }
 caption { text-align: left; color: var(--muted); font-size: 11.5px; padding-bottom: 8px; }
 th, td { padding: 6px 10px 6px 0; text-align: left; vertical-align: top; }
 th { font-size: 11px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); font-weight: 600; border-bottom: 1px solid var(--axis); }
@@ -311,8 +309,7 @@ footer p { margin: 0 0 6px; }
     <p><b>Seats 4, 5 and 6</b> begin mid-century because Congress created them: one in the 1978
     Omnibus Judgeship Act, two in 1984. The court ran on three judgeships for its first
     eighty-seven years.</p>
-    <p>Succession comes from the Federal Judicial Center&rsquo;s official seat identifiers.
-    Scores are unavailable before 1939 and for the two most recent appointees.</p>
+    <p>Succession comes from the Federal Judicial Center&rsquo;s official seat identifiers. Scores are Judicial Common Space, time-invariant per judge, and are unavailable for judges appointed before 1924 and for the most recent appointees.</p>
   </footer>
 </div>
 
@@ -320,58 +317,422 @@ footer p { margin: 0 0 6px; }
 
 <script>
 const Y0 = 1891, Y1 = 2026, SPAN = Y1 - Y0 + 1;
+const HAS_STATE = true;
 
 // seat -> creating statute; occupancies in order
 const SEATS = [
-  { no: 1, statute: "26 Stat. 826", year: 1891, occ: [
-    ["Colt, LeBaron Bradford", "", null, 1891, 1912, "Resignation"],
-    ["Bingham, George Hutchins", "", null, 1913, 1938, "Death"],
-    ["Magruder, Calvert", "MA", -0.1100, 1939, 1958, "Death"],
-    ["Aldrich, Bailey", "MA", 0.1750, 1959, 1971, "Death"],
-    ["Campbell, Levin Hicks", "MA", -0.1000, 1972, 1991, "Senior status"],
-    ["Boudin, Michael", "MA", 0.5570, 1992, 2013, "Retirement"],
-    ["Barron, David Jeremiah", "MA", -0.5195, 2014, 2026, ""],
-  ]},
-  { no: 2, statute: "26 Stat. 826", year: 1892, occ: [
-    ["Putnam, William LeBaron", "", null, 1892, 1916, "Retirement"],
-    ["Johnson, Charles Fletcher", "", null, 1917, 1928, "Death"],
-    ["Wilson, Scott", "", null, 1929, 1940, "Death"],
-    ["Woodbury, Peter", "NH", -0.3680, 1941, 1964, "Death"],
-    ["McEntee, Edward Matthew", "RI", -0.2940, 1965, 1976, "Death"],
-    ["Bownes, Hugh Henry", "NH", -0.3545, 1977, 1989, "Death"],
-    ["Souter, David Hackett", "NH", 0.4450, 1990, 1990, "Appointment to Another Judicial Position"],
-    ["Stahl, Norman H.", "NH", 0.4620, 1992, 2001, "Death"],
-    ["Howard, Jeffrey R.", "NH", 0.5260, 2002, 2022, "Senior status"],
-    ["Aframe, Seth Robert", "MA", null, 2024, 2026, ""],
-  ]},
-  { no: 3, statute: "33 Stat. 611", year: 1905, occ: [
-    ["Lowell, Francis Cabot", "", null, 1905, 1910, "Death"],
-    ["Schofield, William", "", null, 1911, 1911, "Death"],
-    ["Dodge, Frederic", "", null, 1912, 1917, "Resignation"],
-    ["Anderson, George Weston", "", null, 1918, 1931, "Death"],
-    ["Morton, James Madison, Jr.", "", null, 1932, 1939, "Death"],
-    ["Mahoney, John Christopher", "RI", -0.2645, 1940, 1950, "Death"],
-    ["Hartigan, John Patrick", "RI", -0.2990, 1951, 1964, "Death"],
-    ["Coffin, Frank Morey", "ME", -0.3790, 1965, 1988, "Death"],
-    ["Cyr, Conrad Keefe", "ME", 0.1000, 1989, 1997, "Death"],
-    ["Lipez, Kermit Victor", "ME", -0.4380, 1998, 2011, "Senior status"],
-    ["Kayatta, William Joseph, Jr.", "ME", -0.3580, 2013, 2024, "Senior status"],
-    ["Dunlap, Joshua Dale", "ME", null, 2025, 2026, ""],
-  ]},
-  { no: 4, statute: "92 Stat. 1629", year: 1980, occ: [
-    ["Breyer, Stephen Gerald", "MA", -0.4130, 1980, 1994, "Appointment to Another Judicial Position"],
-    ["Lynch, Sandra Lea", "MA", -0.3975, 1995, 2022, "Senior status"],
-    ["Rikelman, Julie", "MA", -0.6320, 2023, 2026, ""],
-  ]},
-  { no: 5, statute: "98 Stat. 333", year: 1984, occ: [
-    ["Torruella, Juan R.", "", 0.6920, 1984, 2020, "Death"],
-    ["Gelpí, Gustavo Antonio, Jr.", "", -0.3200, 2021, 2026, ""],
-  ]},
-  { no: 6, statute: "98 Stat. 333", year: 1986, occ: [
-    ["Selya, Bruce Marshall", "RI", 0.0840, 1986, 2006, "Senior status"],
-    ["Thompson, Ojetta Rogeriee", "RI", -0.3610, 2010, 2021, "Senior status"],
-    ["Montecalvo, Lara Elizabeth", "RI", -0.3610, 2022, 2026, ""],
-  ]},
+  {
+    "no": 1,
+    "statute": "26 Stat. 826",
+    "year": 1891,
+    "occ": [
+      [
+        "Colt, LeBaron Bradford",
+        "",
+        null,
+        1891,
+        1912,
+        "Resignation",
+        false,
+        ""
+      ],
+      [
+        "Bingham, George Hutchins",
+        "",
+        null,
+        1913,
+        1938,
+        "Senior status",
+        false,
+        "Death, 1949"
+      ],
+      [
+        "Magruder, Calvert",
+        "MA",
+        -0.11,
+        1939,
+        1958,
+        "Senior status",
+        false,
+        "Death, 1968"
+      ],
+      [
+        "Aldrich, Bailey",
+        "MA",
+        0.175,
+        1959,
+        1971,
+        "Senior status",
+        false,
+        "Death, 2002"
+      ],
+      [
+        "Campbell, Levin Hicks",
+        "MA",
+        -0.1,
+        1972,
+        1991,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Boudin, Michael",
+        "MA",
+        0.557,
+        1992,
+        2013,
+        "Senior status",
+        false,
+        "Retirement, 2021"
+      ],
+      [
+        "Barron, David Jeremiah",
+        "MA",
+        -0.5195,
+        2014,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 2,
+    "statute": "26 Stat. 826",
+    "year": 1892,
+    "occ": [
+      [
+        "Putnam, William LeBaron",
+        "",
+        null,
+        1892,
+        1916,
+        "Retirement",
+        false,
+        ""
+      ],
+      [
+        "Johnson, Charles Fletcher",
+        "",
+        null,
+        1917,
+        1928,
+        "Senior status",
+        false,
+        "Death, 1930"
+      ],
+      [
+        "Wilson, Scott",
+        "",
+        null,
+        1929,
+        1940,
+        "Senior status",
+        false,
+        "Death, 1942"
+      ],
+      [
+        "Woodbury, Peter",
+        "NH",
+        -0.368,
+        1941,
+        1964,
+        "Senior status",
+        false,
+        "Death, 1970"
+      ],
+      [
+        "McEntee, Edward Matthew",
+        "RI",
+        -0.294,
+        1965,
+        1976,
+        "Senior status",
+        false,
+        "Death, 1981"
+      ],
+      [
+        "Bownes, Hugh Henry",
+        "NH",
+        -0.3545,
+        1977,
+        1989,
+        "Senior status",
+        false,
+        "Death, 2003"
+      ],
+      [
+        "Souter, David Hackett",
+        "NH",
+        0.445,
+        1990,
+        1990,
+        "Appointment to Another Judicial Position",
+        false,
+        ""
+      ],
+      [
+        "Stahl, Norman H.",
+        "NH",
+        0.462,
+        1992,
+        2001,
+        "Senior status",
+        false,
+        "Death, 2023"
+      ],
+      [
+        "Howard, Jeffrey R.",
+        "NH",
+        0.526,
+        2002,
+        2022,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Aframe, Seth Robert",
+        "",
+        null,
+        2024,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 3,
+    "statute": "33 Stat. 611",
+    "year": 1905,
+    "occ": [
+      [
+        "Lowell, Francis Cabot",
+        "",
+        null,
+        1905,
+        1910,
+        "Death",
+        false,
+        ""
+      ],
+      [
+        "Schofield, William",
+        "",
+        null,
+        1911,
+        1911,
+        "Death",
+        false,
+        ""
+      ],
+      [
+        "Dodge, Frederic",
+        "",
+        null,
+        1912,
+        1917,
+        "Resignation",
+        false,
+        ""
+      ],
+      [
+        "Anderson, George Weston",
+        "",
+        null,
+        1918,
+        1931,
+        "Senior status",
+        false,
+        "Death, 1938"
+      ],
+      [
+        "Morton, James Madison, Jr.",
+        "",
+        null,
+        1932,
+        1939,
+        "Senior status",
+        false,
+        "Death, 1940"
+      ],
+      [
+        "Mahoney, John Christopher",
+        "RI",
+        -0.2645,
+        1940,
+        1950,
+        "Senior status",
+        false,
+        "Death, 1952"
+      ],
+      [
+        "Hartigan, John Patrick",
+        "RI",
+        -0.299,
+        1951,
+        1964,
+        "Senior status",
+        false,
+        "Death, 1968"
+      ],
+      [
+        "Coffin, Frank Morey",
+        "ME",
+        -0.379,
+        1965,
+        1988,
+        "Senior status",
+        false,
+        "Death, 2009"
+      ],
+      [
+        "Cyr, Conrad Keefe",
+        "ME",
+        0.1,
+        1989,
+        1997,
+        "Senior status",
+        false,
+        "Death, 2016"
+      ],
+      [
+        "Lipez, Kermit Victor",
+        "ME",
+        -0.438,
+        1998,
+        2011,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Kayatta, William Joseph, Jr.",
+        "ME",
+        -0.358,
+        2013,
+        2024,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Dunlap, Joshua Dale",
+        "",
+        null,
+        2025,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 4,
+    "statute": "92 Stat. 1629",
+    "year": 1980,
+    "occ": [
+      [
+        "Breyer, Stephen Gerald",
+        "MA",
+        -0.413,
+        1980,
+        1994,
+        "Appointment to Another Judicial Position",
+        false,
+        ""
+      ],
+      [
+        "Lynch, Sandra Lea",
+        "MA",
+        -0.3975,
+        1995,
+        2022,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Rikelman, Julie",
+        "MA",
+        -0.632,
+        2023,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 5,
+    "statute": "98 Stat. 333",
+    "year": 1984,
+    "occ": [
+      [
+        "Torruella, Juan R.",
+        "",
+        0.692,
+        1984,
+        2020,
+        "Death",
+        false,
+        ""
+      ],
+      [
+        "Gelpí, Gustavo Antonio, Jr.",
+        "",
+        -0.32,
+        2021,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  },
+  {
+    "no": 6,
+    "statute": "98 Stat. 333",
+    "year": 1986,
+    "occ": [
+      [
+        "Selya, Bruce Marshall",
+        "RI",
+        0.084,
+        1986,
+        2006,
+        "Senior status",
+        false,
+        "Death, 2025"
+      ],
+      [
+        "Thompson, Ojetta Rogeriee",
+        "RI",
+        -0.361,
+        2010,
+        2021,
+        "Senior status",
+        false,
+        ""
+      ],
+      [
+        "Montecalvo, Lara Elizabeth",
+        "RI",
+        -0.361,
+        2022,
+        2026,
+        "",
+        true,
+        ""
+      ]
+    ]
+  }
 ];
 
 const bin = (v) => {
@@ -385,7 +746,8 @@ const fmt = (v) => (v === null ? "—" : (v > 0 ? "+" : "−") + Math.abs(v).toF
 
 function ticks() {
   let h = '<div class="ticks">';
-  for (let y = 1900; y <= 2020; y += 20) h += `<span style="left:${pct(y)}%">${y}</span>`;
+  const first = Math.ceil((Y0 + 4) / 20) * 20;
+  for (let y = first; y <= Y1 - 5; y += 20) h += `<span style="left:${pct(y)}%">${y}</span>`;
   return h + "</div>";
 }
 
@@ -394,20 +756,18 @@ let html = `<div class="axis-top"><div></div>${ticks()}</div><div class="lanes">
 for (const s of SEATS) {
   html += `<div class="lane"><div class="lane-label"><b>Seat ${s.no}</b>`
         + `<small>${s.statute} · ${s.year}</small></div>`
-        + `<div class="track" style="--decade:${(10 / SPAN) * 100}%">`
-        + `<div class="premask" style="width:${pct(s.year)}%"></div>`;
-  for (const [name, st, jcs, a, b, why] of s.occ) {
-    const ongoing = b >= Y1 && why === "";
+        + `<div class="track" style="--decade:${(10 / SPAN) * 100}%">`;
+  for (const [name, st, jcs, a, b, why, on, after] of s.occ) {
     const w = ((b - a + 1) / SPAN) * 100;
-    const label = w > 3.6
+    const label = w > 4.6
       ? `<span class="nm">${surname(name)}</span>`
-        + (w > 7 && jcs !== null ? `<span class="sc">${fmt(jcs)}</span>` : "")
+        + (w > 8 && jcs !== null ? `<span class="sc">${fmt(jcs)}</span>` : "")
       : "";
-    html += `<button class="bar ${bin(jcs)}${ongoing ? " ongoing" : ""}"`
+    html += `<button class="bar ${bin(jcs)}${on ? " ongoing" : ""}"`
           + ` style="left:${pct(a)}%;width:${w}%"`
           + ` data-n="${name}" data-s="${st}" data-j="${jcs === null ? "" : jcs}"`
-          + ` data-a="${a}" data-b="${ongoing ? "present" : b}" data-w="${why}"`
-          + ` aria-label="${surname(name)}, seat ${s.no}, ${a} to ${ongoing ? "present" : b}">`
+          + ` data-a="${a}" data-b="${on ? "present" : b}" data-w="${why}" data-f="${after}"`
+          + ` aria-label="${surname(name)}, seat ${s.no}, ${a} to ${on ? "present" : b}">`
           + `${label}</button>`;
   }
   html += "</div></div>";
@@ -418,12 +778,12 @@ chart.innerHTML = html;
 const tbody = document.querySelector("#tbl tbody");
 let rows = "";
 for (const s of SEATS) {
-  s.occ.forEach(([name, st, jcs, a, b, why], i) => {
-    const ongoing = b >= Y1 && why === "";
+  s.occ.forEach(([name, st, jcs, a, b, why, on, after], i) => {
     rows += `<tr><td class="seatcell">${i === 0 ? "Seat " + s.no : ""}</td>`
-          + `<td class="num">${i + 1}</td><td>${name}</td><td>${st || "—"}</td>`
+          + `<td class="num">${i + 1}</td><td>${name}</td>`
+          + (HAS_STATE ? `<td>${st || "—"}</td>` : "")
           + `<td class="num">${fmt(jcs)}</td><td class="num">${a}</td>`
-          + `<td class="num">${ongoing ? "present" : b}</td><td>${why || "—"}</td></tr>`;
+          + `<td class="num">${on ? "present" : b}</td><td>${why || "—"}</td></tr>`;
   });
 }
 tbody.innerHTML = rows;
@@ -435,7 +795,8 @@ function show(el) {
     + `<div class="row">Years <span>${d.a}–${d.b}</span></div>`
     + `<div class="row">JCS <span>${d.j === "" ? "no score" : fmt(parseFloat(d.j))}</span></div>`
     + (d.s ? `<div class="row">Home state <span>${d.s}</span></div>` : "")
-    + (d.w ? `<div class="row">Left by <span>${d.w}</span></div>` : "");
+    + (d.w ? `<div class="row">Left seat by <span>${d.w}</span></div>` : "")
+    + (d.f ? `<div class="row">Left bench by <span>${d.f}</span></div>` : "");
   tip.hidden = false;
   const r = el.getBoundingClientRect(), t = tip.getBoundingClientRect();
   let x = r.left + r.width / 2 - t.width / 2;

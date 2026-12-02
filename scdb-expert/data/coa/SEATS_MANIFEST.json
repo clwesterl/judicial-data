@@ -1,6 +1,7 @@
 {
   "source": "FJC Biographical Directory of Article III Federal Judges, Federal Judicial Service export",
   "scores": "bundled jcs(\"coa\")",
+  "states": "bb796f7b-judge_master_base_2024_with_jcs.dta",
   "appointments": 868,
   "seats": 203,
   "senior_transfers_excluded": 10,
@@ -11,12 +12,12 @@
     "rows": 203,
     "cols": 9,
     "bytes": 1901,
-    "sha256": "a1a5e6fb6b71381538ed8d25251735e9740af87ee66542a819601af770c70a4b"
+    "sha256": "a4426e028df157d2a44465be6e0471d40c93a4109b4da572faf02c138e8e61ca"
   },
   "coa_seat_spells.csv.gz": {
     "rows": 868,
     "cols": 24,
-    "bytes": 31709,
-    "sha256": "594f60d984dd7468651af6c3965a4746b727c3ce97f695b3dbbd9df69aee098f"
+    "bytes": 32408,
+    "sha256": "ce260a41af42aad863b366f974c4055f737d46c8c3952cf19c2455611ce07b22"
   }
 }

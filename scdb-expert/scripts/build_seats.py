@@ -130,6 +130,22 @@ def load_scores(path=None):
     return d.reset_index(drop=True), 2    # matchjcs returns labels into this frame
 
 
+def load_states(path):
+    """Home states only, from the research master.
+
+    The bundled jcs("coa") table is the published JCS release and carries no
+    home state, but it is the score of record. This lets the master supply the
+    state column without also replacing the scores: the two are matched
+    independently, so a judge can get a state even where the score came from
+    the bundled table.
+    """
+    d = pd.read_stata(path, convert_categoricals=False)
+    d = d[d.circuit.notna()].copy()
+    d["circuit"] = d.circuit.astype(int)
+    d["state"] = d.state_abbrev.replace({"": np.nan, "ZUSA": np.nan})
+    return d.reset_index(drop=True)
+
+
 def occupancy_bounds(a):
     """Close each occupancy when the next occupant arrives, so spells on a seat
     never overlap. A real gap is left as a gap, which is a vacant seat."""
@@ -182,10 +198,15 @@ def main():
     ap.add_argument("--master", default=None,
                     help="optional Stata master with JCS scores and home states; "
                          "omit to use the skill's bundled jcs(\"coa\") table")
+    ap.add_argument("--states", default=None,
+                    help="Stata master used ONLY for home states, keeping scores from "
+                         "the bundled jcs(\"coa\") table; an alternative to --master")
     ap.add_argument("--out", default=".", help="output directory")
     ap.add_argument("--year-tol", type=int, default=None,
                     help="override the confirmation-year tolerance for name matching")
     a = ap.parse_args()
+    if a.states and a.master:
+        ap.error("--states and --master are alternatives: --master already carries states")
 
     fjc = load_fjc(a.fjc)
     master, default_tol = load_scores(a.master)
@@ -201,6 +222,15 @@ def main():
     for col in ("jcs", "state"):
         fjc.loc[ok.values, col] = master.loc[midx[ok].astype(int).values, col].values
 
+    if a.states:
+        st = load_states(a.states)
+        sidx, _ = matchjcs.match(fjc, st, year_tol=2)
+        sok = sidx.notna()
+        fjc.loc[sok.values, "state"] = st.loc[sidx[sok].astype(int).values, "state"].values
+        print(f"states: {a.states}   {len(st)} judges, "
+              f"{int(sok.sum())} of {len(fjc)} appointments matched, "
+              f"{int(fjc.state.notna().sum())} with a home state")
+
     sp = occupancy_bounds(fjc)
     panel = seat_years(sp)
     registry = seat_registry(sp)
@@ -209,6 +239,8 @@ def main():
     meta = {"source": "FJC Biographical Directory of Article III Federal Judges, "
                       "Federal Judicial Service export",
             "scores": "bundled jcs(\"coa\")" if a.master is None else os.path.basename(a.master),
+            "states": os.path.basename(a.states) if a.states else (
+                os.path.basename(a.master) if a.master else None),
             "appointments": int(len(fjc)), "seats": int(fjc.seat_id.nunique()),
             "senior_transfers_excluded": fjc.attrs["senior_transfers_dropped"],
             "jcs_joined": int(fjc.jcs.notna().sum()),

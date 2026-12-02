@@ -293,7 +293,7 @@ footer p { margin: 0 0 6px; }
         <caption>83 occupancies. Scores are Judicial Common Space, time-invariant per judge.</caption>
         <thead>
           <tr>
-            <th>Seat</th><th>#</th><th>Judge</th>
+            <th>Seat</th><th>#</th><th>Judge</th><th>State</th>
             <th class="num">JCS</th><th class="num">From</th><th class="num">To</th><th>Left by</th>
           </tr>
         </thead>
@@ -325,7 +325,7 @@ footer p { margin: 0 0 6px; }
 
 <script>
 const Y0 = 1891, Y1 = 2026, SPAN = Y1 - Y0 + 1;
-const HAS_STATE = false;
+const HAS_STATE = true;
 
 // seat -> creating statute; occupancies in order
 const SEATS = [
@@ -366,7 +366,7 @@ const SEATS = [
       ],
       [
         "Hand, Learned",
-        "",
+        "NY",
         0.434,
         1924,
         1950,
@@ -376,7 +376,7 @@ const SEATS = [
       ],
       [
         "Medina, Harold Raymond",
-        "",
+        "NY",
         -0.658,
         1951,
         1958,
@@ -386,7 +386,7 @@ const SEATS = [
       ],
       [
         "Friendly, Henry Jacob",
-        "",
+        "NY",
         0.0035,
         1959,
         1973,
@@ -396,7 +396,7 @@ const SEATS = [
       ],
       [
         "Van Graafeiland, Ellsworth Alfred",
-        "",
+        "NY",
         -0.124,
         1974,
         1984,
@@ -406,7 +406,7 @@ const SEATS = [
       ],
       [
         "Altimari, Frank X.",
-        "",
+        "NY",
         0.182,
         1985,
         1996,
@@ -416,7 +416,7 @@ const SEATS = [
       ],
       [
         "Pooler, Rosemary S.",
-        "",
+        "NY",
         -0.301,
         1998,
         2021,
@@ -426,7 +426,7 @@ const SEATS = [
       ],
       [
         "Nathan, Alison Julie",
-        "",
+        "NY",
         -0.412,
         2022,
         2026,
@@ -463,7 +463,7 @@ const SEATS = [
       ],
       [
         "Hand, Augustus Noble",
-        "",
+        "NY",
         0.396,
         1928,
         1953,
@@ -473,7 +473,7 @@ const SEATS = [
       ],
       [
         "Harlan, John Marshall",
-        "",
+        "NY",
         0.043,
         1954,
         1954,
@@ -483,7 +483,7 @@ const SEATS = [
       ],
       [
         "Lumbard, Joseph Edward",
-        "",
+        "NY",
         0.043,
         1955,
         1970,
@@ -493,7 +493,7 @@ const SEATS = [
       ],
       [
         "Mulligan, William Hughes",
-        "",
+        "NY",
         -0.124,
         1971,
         1980,
@@ -503,7 +503,7 @@ const SEATS = [
       ],
       [
         "Cardamone, Richard J.",
-        "",
+        "NY",
         0.182,
         1981,
         1993,
@@ -513,7 +513,7 @@ const SEATS = [
       ],
       [
         "Cabranes, José Alberto",
-        "",
+        "CT",
         -0.2665,
         1994,
         2022,
@@ -523,7 +523,7 @@ const SEATS = [
       ],
       [
         "Kahn, Maria Araujo",
-        "",
+        "CT",
         -0.354,
         2023,
         2026,
@@ -580,7 +580,7 @@ const SEATS = [
       ],
       [
         "Swan, Thomas Walter",
-        "",
+        "CT",
         0.4045,
         1926,
         1953,
@@ -590,7 +590,7 @@ const SEATS = [
       ],
       [
         "Hincks, Carroll Clark",
-        "",
+        "CT",
         0.233,
         1954,
         1959,
@@ -600,7 +600,7 @@ const SEATS = [
       ],
       [
         "Smith, John Joseph",
-        "",
+        "CT",
         0.28,
         1960,
         1971,
@@ -610,7 +610,7 @@ const SEATS = [
       ],
       [
         "Meskill, Thomas Joseph",
-        "",
+        "CT",
         0.072,
         1975,
         1993,
@@ -620,7 +620,7 @@ const SEATS = [
       ],
       [
         "Calabresi, Guido",
-        "",
+        "CT",
         -0.2665,
         1994,
         2009,
@@ -630,7 +630,7 @@ const SEATS = [
       ],
       [
         "Droney, Christopher Fitzgerald",
-        "",
+        "CT",
         -0.3205,
         2011,
         2018,
@@ -640,7 +640,7 @@ const SEATS = [
       ],
       [
         "Nardini, William Joseph",
-        "",
+        "CT",
         0.403,
         2019,
         2026,
@@ -687,7 +687,7 @@ const SEATS = [
       ],
       [
         "Frank, Jerome New",
-        "",
+        "NY",
         -0.452,
         1941,
         1957,
@@ -697,7 +697,7 @@ const SEATS = [
       ],
       [
         "Moore, Leonard Page",
-        "",
+        "NY",
         -0.0405,
         1958,
         1970,
@@ -707,7 +707,7 @@ const SEATS = [
       ],
       [
         "Mansfield, Walter Roe",
-        "",
+        "NY",
         -0.124,
         1971,
         1980,
@@ -717,7 +717,7 @@ const SEATS = [
       ],
       [
         "Winter, Ralph K., Jr.",
-        "",
+        "CT",
         0.072,
         1981,
         2000,
@@ -727,7 +727,7 @@ const SEATS = [
       ],
       [
         "Parker, Barrington Daniels, Jr.",
-        "",
+        "NY",
         0.693,
         2001,
         2009,
@@ -737,7 +737,7 @@ const SEATS = [
       ],
       [
         "Carney, Susan Laura",
-        "",
+        "MA",
         -0.352,
         2011,
         2021,
@@ -747,7 +747,7 @@ const SEATS = [
       ],
       [
         "Merriam, Sarah Ann Leilani",
-        "",
+        "CT",
         -0.354,
         2022,
         2026,
@@ -798,7 +798,7 @@ const SEATS = [
     "occ": [
       [
         "Chase, Harrie Brigham",
-        "",
+        "VT",
         0.513,
         1929,
         1954,
@@ -808,7 +808,7 @@ const SEATS = [
       ],
       [
         "Waterman, Sterry Robinson",
-        "",
+        "VT",
         0.1185,
         1955,
         1970,
@@ -818,7 +818,7 @@ const SEATS = [
       ],
       [
         "Oakes, James Lowell",
-        "",
+        "VT",
         0.0957,
         1971,
         1992,
@@ -828,7 +828,7 @@ const SEATS = [
       ],
       [
         "Parker, Fred I.",
-        "",
+        "VT",
         -0.36,
         1994,
         2003,
@@ -838,7 +838,7 @@ const SEATS = [
       ],
       [
         "Hall, Peter W.",
-        "",
+        "VT",
         0.693,
         2004,
         2020,
@@ -848,7 +848,7 @@ const SEATS = [
       ],
       [
         "Robinson, Beth",
-        "",
+        "VT",
         -0.36,
         2021,
         2026,
@@ -865,7 +865,7 @@ const SEATS = [
     "occ": [
       [
         "Clark, Charles Edward",
-        "",
+        "CT",
         -0.156,
         1939,
         1963,
@@ -875,7 +875,7 @@ const SEATS = [
       ],
       [
         "Anderson, Robert Palmer",
-        "",
+        "CT",
         -0.2645,
         1964,
         1970,
@@ -885,7 +885,7 @@ const SEATS = [
       ],
       [
         "Timbers, William Homer",
-        "",
+        "CT",
         0.072,
         1971,
         1981,
@@ -895,7 +895,7 @@ const SEATS = [
       ],
       [
         "Pratt, George Cheney",
-        "",
+        "NY",
         0.182,
         1982,
         1992,
@@ -905,7 +905,7 @@ const SEATS = [
       ],
       [
         "Leval, Pierre Nelson",
-        "",
+        "NY",
         -0.301,
         1993,
         2002,
@@ -915,7 +915,7 @@ const SEATS = [
       ],
       [
         "Wesley, Richard C.",
-        "",
+        "NY",
         0.693,
         2003,
         2016,
@@ -925,7 +925,7 @@ const SEATS = [
       ],
       [
         "Sullivan, Richard Joseph",
-        "",
+        "NY",
         0.403,
         2018,
         2026,
@@ -942,7 +942,7 @@ const SEATS = [
     "occ": [
       [
         "Kaufman, Irving Robert",
-        "",
+        "NY",
         -0.472,
         1961,
         1987,
@@ -952,7 +952,7 @@ const SEATS = [
       ],
       [
         "Walker, John Mercer, Jr.",
-        "",
+        "NY",
         0.182,
         1989,
         2006,
@@ -962,7 +962,7 @@ const SEATS = [
       ],
       [
         "Livingston, Debra Ann",
-        "",
+        "NY",
         0.693,
         2007,
         2025,
@@ -989,7 +989,7 @@ const SEATS = [
     "occ": [
       [
         "Hays, Paul Raymond",
-        "",
+        "NY",
         -0.472,
         1962,
         1973,
@@ -999,7 +999,7 @@ const SEATS = [
       ],
       [
         "Gurfein, Murray Irwin",
-        "",
+        "NY",
         -0.124,
         1974,
         1979,
@@ -1009,7 +1009,7 @@ const SEATS = [
       ],
       [
         "Pierce, Lawrence Warren",
-        "",
+        "NY",
         0.182,
         1981,
         1989,
@@ -1019,7 +1019,7 @@ const SEATS = [
       ],
       [
         "McLaughlin, Joseph Michael",
-        "",
+        "NY",
         0.182,
         1990,
         1997,
@@ -1029,7 +1029,7 @@ const SEATS = [
       ],
       [
         "Straub, Chester J.",
-        "",
+        "NY",
         -0.301,
         1998,
         2008,
@@ -1039,7 +1039,7 @@ const SEATS = [
       ],
       [
         "Lynch, Gerard E.",
-        "",
+        "NY",
         -0.397,
         2009,
         2016,
@@ -1049,7 +1049,7 @@ const SEATS = [
       ],
       [
         "Park, Michael Hun",
-        "",
+        "NY",
         0.403,
         2019,
         2026,
@@ -1066,7 +1066,7 @@ const SEATS = [
     "occ": [
       [
         "Marshall, Thurgood",
-        "",
+        "NY",
         -0.472,
         1962,
         1965,
@@ -1076,7 +1076,7 @@ const SEATS = [
       ],
       [
         "Feinberg, Wilfred",
-        "",
+        "NY",
         -0.472,
         1966,
         1991,
@@ -1086,7 +1086,7 @@ const SEATS = [
       ],
       [
         "Jacobs, Dennis G.",
-        "",
+        "NY",
         0.182,
         1992,
         2018,
@@ -1096,7 +1096,7 @@ const SEATS = [
       ],
       [
         "Menashi, Steven James",
-        "",
+        "NY",
         0.403,
         2019,
         2026,
@@ -1113,7 +1113,7 @@ const SEATS = [
     "occ": [
       [
         "Newman, Jon Ormond",
-        "",
+        "CT",
         -0.313,
         1979,
         1997,
@@ -1123,7 +1123,7 @@ const SEATS = [
       ],
       [
         "Katzmann, Robert A.",
-        "",
+        "NY",
         -0.328,
         1999,
         2020,
@@ -1133,7 +1133,7 @@ const SEATS = [
       ],
       [
         "Lee, Eunice Cheryl",
-        "",
+        "NY",
         -0.412,
         2021,
         2026,
@@ -1150,7 +1150,7 @@ const SEATS = [
     "occ": [
       [
         "Kearse, Amalya Lyle",
-        "",
+        "NY",
         -0.301,
         1979,
         2001,
@@ -1160,7 +1160,7 @@ const SEATS = [
       ],
       [
         "Raggi, Reena",
-        "",
+        "NJ",
         0.693,
         2002,
         2018,
@@ -1170,7 +1170,7 @@ const SEATS = [
       ],
       [
         "Bianco, Joseph Frank",
-        "",
+        "NY",
         0.403,
         2019,
         2026,
@@ -1187,7 +1187,7 @@ const SEATS = [
     "occ": [
       [
         "Miner, Roger Jeffrey",
-        "",
+        "NY",
         0.182,
         1985,
         1997,
@@ -1197,7 +1197,7 @@ const SEATS = [
       ],
       [
         "Sack, Robert David",
-        "",
+        "NY",
         -0.301,
         1998,
         2009,
@@ -1207,7 +1207,7 @@ const SEATS = [
       ],
       [
         "Chin, Denny",
-        "",
+        "NY",
         -0.397,
         2010,
         2020,
@@ -1217,7 +1217,7 @@ const SEATS = [
       ],
       [
         "Pérez, Myrna",
-        "",
+        "NY",
         -0.412,
         2021,
         2026,
@@ -1234,7 +1234,7 @@ const SEATS = [
     "occ": [
       [
         "Mahoney, John Daniel",
-        "",
+        "NY",
         0.182,
         1986,
         1996,
@@ -1244,7 +1244,7 @@ const SEATS = [
       ],
       [
         "Sotomayor, Sonia",
-        "",
+        "NY",
         -0.301,
         1998,
         2009,
@@ -1254,7 +1254,7 @@ const SEATS = [
       ],
       [
         "Lohier, Raymond Joseph, Jr.",
-        "",
+        "NY",
         -0.397,
         2010,
         2026,

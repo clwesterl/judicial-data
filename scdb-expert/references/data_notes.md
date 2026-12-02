@@ -167,12 +167,25 @@ path: `scdb.seat_panel()` / `scdb_seat_panel()` for the lanes, then
 |0.15| / |0.30| / |0.50| bins identical across circuits so the thirteen stay
 comparable to each other.
 
-### `state` is empty in the seat tables
+### Home states come from the research master, not the public release
 
-The bundled public JCS appeals-judge table carries no home state, so
-`data/coa/coa_seats.csv.gz` has the column but no values.
-`build_seats.py --master <judge master .dta>` is the only way to fill it, and that
-master file is not in the repo.
+The published JCS appeals-judge table carries no home state, so the `state`
+column in `data/coa/coa_seat_spells.csv.gz` is filled from Chad's research
+master (`judge_master_base_YYYY_with_jcs.dta`, column `state_abbrev`, with
+`ZUSA` meaning no home state). That file is **not in this repo** and is not
+public, so the rebuild needs it supplied:
+
+```bash
+python scripts/build_seats.py --fjc ../fjc-raw/federal-judicial-service.csv.gz \
+    --states <judge master .dta> --out data/coa
+```
+
+`--states` uses the master for home states ONLY and leaves the scores on the
+bundled `jcs("coa")` table, which is the score of record. `--master` is the older
+flag and takes both from the master; the two are alternatives. Current coverage
+is 612 of 868 appointments. The gap is mostly pre-1950 judges absent from the
+master, plus the D.C. and Federal Circuits, which are nationwide courts whose
+seats are not tied to a state and so are correctly blank.
 
 ### R cannot be executed in the Claude container
 
@@ -208,11 +221,10 @@ occupancy "Senior status" whenever it ends in the senior-status year, and carrie
 the termination reason separately into the tooltip as "Left bench by".
 
 This matters a lot: it is 17 of 37 occupancies on the First Circuit and 34 of 83
-on the Second. **`docs/first_circuit_seats.html` predates the rule** and still
-labels those 17 with the later termination reason, which contradicts its own
-standfirst. Regenerating it from `build_seat_chart.py` fixes the column but drops
-its State column, because the states came from the private judge master file.
-Re-running `build_seats.py --master` first would restore both at once.
+on the Second. Both published pages were regenerated under the corrected rule
+once the home states were available, so the First and Second Circuit charts now
+agree with each other and with their own standfirsts. Any further circuit built
+with `build_seat_chart.py` inherits the rule.
 
 ### Deliverable convention
 
