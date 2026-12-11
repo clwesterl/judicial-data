@@ -143,7 +143,7 @@ circuit,circuit_name,seat_no,seat_id,creating_statute,seat_first_year,occupancy,
 3,Third,3,CA03-03,30 Stat. 846,1899,3,"Maris, Albert Branson",PA,-0.656,1938,1958,0,Senior status,"Death, 1989"
 3,Third,3,CA03-03,30 Stat. 846,1899,4,"Forman, Phillip",NJ,-0.108,1959,1960,0,Senior status,"Death, 1978"
 3,Third,3,CA03-03,30 Stat. 846,1899,5,"Smith, William Francis",NJ,-0.344,1961,1968,0,Death,
-3,Third,3,CA03-03,30 Stat. 846,1899,6,"Hunter, James III",,,1971,1986,0,Senior status,"Death, 1989"
+3,Third,3,CA03-03,30 Stat. 846,1899,6,"Hunter, James III",NJ,-0.108,1971,1986,0,Senior status,"Death, 1989"
 3,Third,3,CA03-03,30 Stat. 846,1899,7,"Cowen, Robert E.",NJ,0.692,1987,1998,0,Senior status,
 3,Third,3,CA03-03,30 Stat. 846,1899,8,"Fuentes, Julio M.",NJ,-0.322,2000,2016,0,Senior status,
 3,Third,3,CA03-03,30 Stat. 846,1899,9,"Matey, Paul Brian",NJ,0.403,2019,2026,1,,
@@ -155,7 +155,7 @@ circuit,circuit_name,seat_no,seat_id,creating_statute,seat_first_year,occupancy,
 3,Third,5,CA03-05,46 Stat. 538,1931,5,"Alito, Samuel A., Jr.",NJ,0.557,1990,2006,0,Appointment to Another Judicial Position,
 3,Third,5,CA03-05,46 Stat. 538,1931,6,"Greenaway, Joseph A., Jr.",NJ,-0.374,2010,2023,0,Retirement,
 3,Third,5,CA03-05,46 Stat. 538,1931,7,"Bove, Emil Joseph III",,,2025,2026,1,,
-3,Third,6,CA03-06,49 Stat. 1903,1937,1,"Biggs, John, Jr.",,,1937,1965,0,Senior status,"Death, 1979"
+3,Third,6,CA03-06,49 Stat. 1903,1937,1,"Biggs, John, Jr.",DE,-0.611,1937,1965,0,Senior status,"Death, 1979"
 3,Third,6,CA03-06,49 Stat. 1903,1937,2,"Seitz, Collins Jacques",DE,-0.337,1966,1989,0,Senior status,"Death, 1998"
 3,Third,6,CA03-06,49 Stat. 1903,1937,3,"Roth, Jane Richards",DE,0.272,1991,2005,0,Senior status,
 3,Third,6,CA03-06,49 Stat. 1903,1937,4,"Jordan, Kent A.",DE,0.693,2006,2024,0,Retirement,
@@ -337,7 +337,7 @@ circuit,circuit_name,seat_no,seat_id,creating_statute,seat_first_year,occupancy,
 5,Fifth,24,CA05-24,92 Stat. 1629,1979,1,"Johnson, Samuel D., Jr.",TX,-0.163,1979,1991,0,Senior status,"Death, 2002"
 5,Fifth,24,CA05-24,92 Stat. 1629,1979,2,"Parker, Robert Manley",TX,-0.117,1994,2002,0,Retirement,
 5,Fifth,24,CA05-24,92 Stat. 1629,1979,3,"Prado, Edward Charles",TX,0.4135,2003,2017,0,Retirement,
-5,Fifth,24,CA05-24,92 Stat. 1629,1979,4,"Oldham, Andrew Stephen",,,2018,2026,1,,
+5,Fifth,24,CA05-24,92 Stat. 1629,1979,4,"Oldham, Andrew Stephen",TX,0.6305,2018,2026,1,,
 5,Fifth,25,CA05-25,92 Stat. 1629,1979,1,"Clark, Thomas Alonzo",FL,-0.1965,1979,1981,0,Reassignment,
 5,Fifth,26,CA05-26,92 Stat. 1629,1981,1,"Garwood, William Lockhart",TX,0.444,1981,1997,0,Senior status,"Death, 2011"
 5,Fifth,26,CA05-26,92 Stat. 1629,1981,2,"Richman, Priscilla",,,2005,2026,1,,
@@ -349,7 +349,7 @@ circuit,circuit_name,seat_no,seat_id,creating_statute,seat_first_year,occupancy,
 6,Sixth,1,CA06-01,26 Stat. 826,1891,3,"Knappen, Loyal Edwin",,,1910,1924,0,Senior status,"Death, 1930"
 6,Sixth,1,CA06-01,26 Stat. 826,1891,4,"Moorman, Charles Harwood",,,1925,1937,0,Death,
 6,Sixth,1,CA06-01,26 Stat. 826,1891,5,"Hamilton, Elwood",,,1938,1944,0,Death,
-6,Sixth,1,CA06-01,26 Stat. 826,1891,6,"Miller, Shackelford, Jr.",,,1945,1965,0,Senior status,"Death, 1965"
+6,Sixth,1,CA06-01,26 Stat. 826,1891,6,"Miller, Shackelford, Jr.",KY,-0.281,1945,1965,0,Senior status,"Death, 1965"
 6,Sixth,1,CA06-01,26 Stat. 826,1891,7,"Combs, Bertram Thomas",KY,-0.337,1967,1969,0,Resignation,
 6,Sixth,1,CA06-01,26 Stat. 826,1891,8,"Kent, W. Wallace",MI,0.327,1970,1972,0,Death,
 6,Sixth,1,CA06-01,26 Stat. 826,1891,9,"Engel, Albert Joseph",MI,0.327,1973,1989,0,Senior status,"Death, 2013"
@@ -486,7 +486,7 @@ circuit,circuit_name,seat_no,seat_id,creating_statute,seat_first_year,occupancy,
 7,Seventh,9,CA07-09,80 Stat. 75,1966,2,"Williams, Ann Claire",IL,-0.348,1999,2017,0,Senior status,"Retirement, 2018"
 7,Seventh,9,CA07-09,80 Stat. 75,1966,3,"St. Eve, Amy Joan",IL,0.403,2018,2026,1,,
 7,Seventh,10,CA07-10,92 Stat. 1629,1979,1,"Cudahy, Richard Dickson",IL,-0.333,1979,1994,0,Senior status,"Death, 2015"
-7,Seventh,10,CA07-10,92 Stat. 1629,1979,2,"Evans, Terence Thomas",,,1995,2010,0,Senior status,"Death, 2011"
+7,Seventh,10,CA07-10,92 Stat. 1629,1979,2,"Evans, Terence Thomas",WI,-0.282,1995,2010,0,Senior status,"Death, 2011"
 7,Seventh,10,CA07-10,92 Stat. 1629,1979,3,"Brennan, Michael Brian",WI,0.636,2018,2026,1,,
 7,Seventh,11,CA07-11,98 Stat. 333,1985,1,"Easterbrook, Frank Hoover",IL,0.692,1985,2026,1,,
 7,Seventh,12,CA07-12,98 Stat. 333,1985,1,"Ripple, Kenneth Francis",IN,0.401,1985,2008,0,Senior status,
@@ -644,7 +644,7 @@ circuit,circuit_name,seat_no,seat_id,creating_statute,seat_first_year,occupancy,
 9,Ninth,17,CA09-17,92 Stat. 1629,1979,3,"Miller, Eric David",WA,0.403,2019,2026,1,,
 9,Ninth,18,CA09-18,92 Stat. 1629,1979,1,"Farris, Joseph Jerome",WA,-0.3105,1979,1995,0,Senior status,"Death, 2020"
 9,Ninth,18,CA09-18,92 Stat. 1629,1979,2,"McKeown, M. Margaret",WA,-0.352,1998,2021,0,Senior status,
-9,Ninth,18,CA09-18,92 Stat. 1629,1979,3,"Mendoza, Salvador, Jr.",,,2022,2026,1,,
+9,Ninth,18,CA09-18,92 Stat. 1629,1979,3,"Mendoza, Salvador, Jr.",WA,-0.3285,2022,2026,1,,
 9,Ninth,19,CA09-19,92 Stat. 1629,1979,1,"Alarcón, Arthur Lawrence",CA,-0.387,1979,1992,0,Senior status,"Death, 2015"
 9,Ninth,19,CA09-19,92 Stat. 1629,1979,2,"Tashima, Atsushi Wallace",CA,-0.359,1996,2004,0,Senior status,
 9,Ninth,19,CA09-19,92 Stat. 1629,1979,3,"Smith, Milan Dale, Jr.",CA,0.693,2006,2026,1,,
@@ -796,7 +796,7 @@ circuit,circuit_name,seat_no,seat_id,creating_statute,seat_first_year,occupancy,
 12,D.C.,5,CA12-05,46 Stat. 785,1931,4,"Bork, Robert Heron",,0.692,1982,1988,0,Resignation,
 12,D.C.,5,CA12-05,46 Stat. 785,1931,5,"Thomas, Clarence",,0.557,1990,1991,0,Appointment to Another Judicial Position,
 12,D.C.,5,CA12-05,46 Stat. 785,1931,6,"Rogers, Judith Ann Wilson",,-0.438,1994,2022,0,Senior status,
-12,D.C.,5,CA12-05,46 Stat. 785,1931,7,"Garcia, Bradley Nelson",,,2023,2026,1,,
+12,D.C.,5,CA12-05,46 Stat. 785,1931,7,"Garcia, Bradley Nelson",,-0.32,2023,2026,1,,
 12,D.C.,6,CA12-06,52 Stat. 584,1939,1,"Rutledge, Wiley Blount",,,1939,1942,0,Appointment to Another Judicial Position,
 12,D.C.,6,CA12-06,52 Stat. 584,1939,2,"Arnold, Thurman Wesley",,,1943,1944,0,Resignation,
 12,D.C.,6,CA12-06,52 Stat. 584,1939,3,"Clark, Bennett Champ",,-0.368,1945,1953,0,Death,
@@ -830,7 +830,7 @@ circuit,circuit_name,seat_no,seat_id,creating_statute,seat_first_year,occupancy,
 12,D.C.,12,CA12-12,92 Stat. 1629,1979,4,"Pan, Florence Y.",,-0.32,2022,2026,1,,
 12,D.C.,13,CA12-13,98 Stat. 333,1985,1,"Silberman, Laurence Hirsch",,0.692,1985,2000,0,Senior status,"Death, 2022"
 12,D.C.,13,CA12-13,98 Stat. 333,1985,2,"Kavanaugh, Brett M.",,0.693,2006,2018,0,Appointment to Another Judicial Position,
-12,D.C.,13,CA12-13,98 Stat. 333,1985,3,"Rao, Neomi Jehangir",,,2019,2026,1,,
+12,D.C.,13,CA12-13,98 Stat. 333,1985,3,"Rao, Neomi Jehangir",,0.403,2019,2026,1,,
 13,Federal,1,CA13-01,96 Stat. 25,1982,1,"Baldwin, Phillip Benjamin",,,1982,1986,0,Senior status,"Retirement, 1991"
 13,Federal,1,CA13-01,96 Stat. 25,1982,2,"Michel, Paul Redmond",,0.692,1988,2010,0,Retirement,
 13,Federal,1,CA13-01,96 Stat. 25,1982,3,"Taranto, Richard Gary",,-0.358,2013,2026,1,,

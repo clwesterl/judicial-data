@@ -83,7 +83,7 @@ circuit,circuit_name,seat_no,seat_id,creating_statute,seat_first_year,occupancy,
 5,Fifth,24,CA05-24,92 Stat. 1629,1979,1,"Johnson, Samuel D., Jr.",TX,-0.163,1979,1991,0,Senior status,"Death, 2002"
 5,Fifth,24,CA05-24,92 Stat. 1629,1979,2,"Parker, Robert Manley",TX,-0.117,1994,2002,0,Retirement,
 5,Fifth,24,CA05-24,92 Stat. 1629,1979,3,"Prado, Edward Charles",TX,0.4135,2003,2017,0,Retirement,
-5,Fifth,24,CA05-24,92 Stat. 1629,1979,4,"Oldham, Andrew Stephen",,,2018,2026,1,,
+5,Fifth,24,CA05-24,92 Stat. 1629,1979,4,"Oldham, Andrew Stephen",TX,0.6305,2018,2026,1,,
 5,Fifth,25,CA05-25,92 Stat. 1629,1979,1,"Clark, Thomas Alonzo",FL,-0.1965,1979,1981,0,Reassignment,
 5,Fifth,26,CA05-26,92 Stat. 1629,1981,1,"Garwood, William Lockhart",TX,0.444,1981,1997,0,Senior status,"Death, 2011"
 5,Fifth,26,CA05-26,92 Stat. 1629,1981,2,"Richman, Priscilla",,,2005,2026,1,,

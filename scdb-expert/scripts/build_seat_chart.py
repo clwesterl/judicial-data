@@ -125,6 +125,7 @@ def collect(circuit, y1):
 
 
 TEMPLATE = r"""<title>__TITLE__</title>
+<meta name="claude:search" content="__SEARCH__">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
 <style>
@@ -539,6 +540,14 @@ def main():
     page = (TEMPLATE
             .replace("__TITLE__", html.escape(short_name(a.circuit, cname)))
             .replace("__EYEBROW__", html.escape(court_name(a.circuit, cname)))
+            .replace("__SEARCH__", html.escape(
+                f"A timeline of every authorized judgeship on the "
+                f"{court_name(a.circuit, cname)}, {y0} to {a.y1}, with one lane per seat "
+                f"and a bar for each judge who has held it. Bar colour shows the judge's "
+                f"Judicial Common Space ideology score, blue for liberal and red for "
+                f"conservative. Below the chart is a table of all {n_occ} occupancies with "
+                f"dates, home states and how each judge left the seat. A seat history or "
+                f"judicial succession chart for a federal court of appeals.", quote=True))
             .replace("__H1__", f"{ORDINAL_WORD.get(n_seats, n_seats)} judgeships, "
                                f"{y0} to {a.y1}")
             .replace("__CAPTION__", f"{n_occ} occupancies. Scores are Judicial Common "

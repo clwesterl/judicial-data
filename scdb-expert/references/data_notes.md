@@ -172,6 +172,33 @@ Fifth are the Eleventh's twelve; the Eighth's seats 1 and 2 end in 1929 where
 the Tenth's begin; and the D.C. Circuit's seat 8 reappears as the Ninth's lane
 30 after the Court Security Improvement Act of 2007 moved the judgeship.
 
+### Two name-matching faults, found via Terence Evans
+
+He had no score on the Seventh Circuit chart although the JCS release scores
+him. Two separate causes, both now fixed in `scripts/matchjcs.py`:
+
+1. **A comma bug in `name_tokens`.** Commas survive the character filter so the
+   partition on the first comma works, but they were never stripped afterwards,
+   so a suffix after a second comma left a token spelled `"salvador,"`. Any
+   name of the form `Surname, Given, Jr.` failed to match. This cost Salvador
+   Mendoza (9th), James Hunter III (3rd) and John Biggs Jr. (3rd).
+2. **`GIVEN_ALIASES`**, a short, hand-checked table of given-name variants that
+   block an otherwise certain match. Found by listing unmatched judges with
+   exactly one same-surname JCS entry in the same circuit, then confirming each
+   by hand. Nicknames: Brad/Bradley Garcia (D.C.), Andy/Andrew Oldham (5th).
+   **Misspellings in the JCS release itself**, which should be fixed at source
+   rather than aliased here: `Evans, Terrance` should be Terence, and
+   `Rao, Naomi` should be Neomi.
+
+Together these recovered 8 occupancies (690 scored to 698) and 6 home states
+(612 to 618). The same listing showed ten more same-surname pairs that are
+genuinely different people and must not be matched, so fuzzy given-name
+matching is the wrong fix here; the explicit table is deliberate.
+
+Two JCS rows carry no score anyway and so gain nothing, but are worth noting as
+source errors: `Sibley, Samuel` is missing Samuel Hale Sibley's middle name and
+`Hutcheson, John Chappell, Jr.` should be Joseph.
+
 ### A home-state error in the research master
 
 The master records **Morris S. Arnold** (Eighth Circuit, seat 9, 1992-2005) as

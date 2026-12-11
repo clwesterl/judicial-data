@@ -4,7 +4,7 @@ circuit,circuit_name,seat_no,seat_id,creating_statute,seat_first_year,occupancy,
 6,Sixth,1,CA06-01,26 Stat. 826,1891,3,"Knappen, Loyal Edwin",,,1910,1924,0,Senior status,"Death, 1930"
 6,Sixth,1,CA06-01,26 Stat. 826,1891,4,"Moorman, Charles Harwood",,,1925,1937,0,Death,
 6,Sixth,1,CA06-01,26 Stat. 826,1891,5,"Hamilton, Elwood",,,1938,1944,0,Death,
-6,Sixth,1,CA06-01,26 Stat. 826,1891,6,"Miller, Shackelford, Jr.",,,1945,1965,0,Senior status,"Death, 1965"
+6,Sixth,1,CA06-01,26 Stat. 826,1891,6,"Miller, Shackelford, Jr.",KY,-0.281,1945,1965,0,Senior status,"Death, 1965"
 6,Sixth,1,CA06-01,26 Stat. 826,1891,7,"Combs, Bertram Thomas",KY,-0.337,1967,1969,0,Resignation,
 6,Sixth,1,CA06-01,26 Stat. 826,1891,8,"Kent, W. Wallace",MI,0.327,1970,1972,0,Death,
 6,Sixth,1,CA06-01,26 Stat. 826,1891,9,"Engel, Albert Joseph",MI,0.327,1973,1989,0,Senior status,"Death, 2013"

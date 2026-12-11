@@ -23,7 +23,7 @@ circuit,circuit_name,seat_no,seat_id,creating_statute,seat_first_year,occupancy,
 3,Third,3,CA03-03,30 Stat. 846,1899,3,"Maris, Albert Branson",PA,-0.656,1938,1958,0,Senior status,"Death, 1989"
 3,Third,3,CA03-03,30 Stat. 846,1899,4,"Forman, Phillip",NJ,-0.108,1959,1960,0,Senior status,"Death, 1978"
 3,Third,3,CA03-03,30 Stat. 846,1899,5,"Smith, William Francis",NJ,-0.344,1961,1968,0,Death,
-3,Third,3,CA03-03,30 Stat. 846,1899,6,"Hunter, James III",,,1971,1986,0,Senior status,"Death, 1989"
+3,Third,3,CA03-03,30 Stat. 846,1899,6,"Hunter, James III",NJ,-0.108,1971,1986,0,Senior status,"Death, 1989"
 3,Third,3,CA03-03,30 Stat. 846,1899,7,"Cowen, Robert E.",NJ,0.692,1987,1998,0,Senior status,
 3,Third,3,CA03-03,30 Stat. 846,1899,8,"Fuentes, Julio M.",NJ,-0.322,2000,2016,0,Senior status,
 3,Third,3,CA03-03,30 Stat. 846,1899,9,"Matey, Paul Brian",NJ,0.403,2019,2026,1,,
@@ -35,7 +35,7 @@ circuit,circuit_name,seat_no,seat_id,creating_statute,seat_first_year,occupancy,
 3,Third,5,CA03-05,46 Stat. 538,1931,5,"Alito, Samuel A., Jr.",NJ,0.557,1990,2006,0,Appointment to Another Judicial Position,
 3,Third,5,CA03-05,46 Stat. 538,1931,6,"Greenaway, Joseph A., Jr.",NJ,-0.374,2010,2023,0,Retirement,
 3,Third,5,CA03-05,46 Stat. 538,1931,7,"Bove, Emil Joseph III",,,2025,2026,1,,
-3,Third,6,CA03-06,49 Stat. 1903,1937,1,"Biggs, John, Jr.",,,1937,1965,0,Senior status,"Death, 1979"
+3,Third,6,CA03-06,49 Stat. 1903,1937,1,"Biggs, John, Jr.",DE,-0.611,1937,1965,0,Senior status,"Death, 1979"
 3,Third,6,CA03-06,49 Stat. 1903,1937,2,"Seitz, Collins Jacques",DE,-0.337,1966,1989,0,Senior status,"Death, 1998"
 3,Third,6,CA03-06,49 Stat. 1903,1937,3,"Roth, Jane Richards",DE,0.272,1991,2005,0,Senior status,
 3,Third,6,CA03-06,49 Stat. 1903,1937,4,"Jordan, Kent A.",DE,0.693,2006,2024,0,Retirement,

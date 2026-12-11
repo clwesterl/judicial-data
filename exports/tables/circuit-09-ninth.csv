@@ -86,7 +86,7 @@ circuit,circuit_name,seat_no,seat_id,creating_statute,seat_first_year,occupancy,
 9,Ninth,17,CA09-17,92 Stat. 1629,1979,3,"Miller, Eric David",WA,0.403,2019,2026,1,,
 9,Ninth,18,CA09-18,92 Stat. 1629,1979,1,"Farris, Joseph Jerome",WA,-0.3105,1979,1995,0,Senior status,"Death, 2020"
 9,Ninth,18,CA09-18,92 Stat. 1629,1979,2,"McKeown, M. Margaret",WA,-0.352,1998,2021,0,Senior status,
-9,Ninth,18,CA09-18,92 Stat. 1629,1979,3,"Mendoza, Salvador, Jr.",,,2022,2026,1,,
+9,Ninth,18,CA09-18,92 Stat. 1629,1979,3,"Mendoza, Salvador, Jr.",WA,-0.3285,2022,2026,1,,
 9,Ninth,19,CA09-19,92 Stat. 1629,1979,1,"Alarcón, Arthur Lawrence",CA,-0.387,1979,1992,0,Senior status,"Death, 2015"
 9,Ninth,19,CA09-19,92 Stat. 1629,1979,2,"Tashima, Atsushi Wallace",CA,-0.359,1996,2004,0,Senior status,
 9,Ninth,19,CA09-19,92 Stat. 1629,1979,3,"Smith, Milan Dale, Jr.",CA,0.693,2006,2026,1,,

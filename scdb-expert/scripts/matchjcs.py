@@ -29,6 +29,18 @@ PARTICLES = {"de", "del", "della", "di", "da", "la", "le", "van", "von", "der",
              "ten", "ter", "du", "dos", "das", "y", "e", "al", "bin", "ibn"}
 SUFFIXES = {"jr", "sr", "ii", "iii", "iv", "v", "vi"}
 
+# Given-name variants that block an otherwise certain match. Each was found by
+# listing unmatched judges with exactly one same-surname JCS entry in the same
+# circuit, then confirming the identification by hand; the canonical spelling on
+# the right is the FJC's. The first two are misspellings in the JCS release and
+# should be fixed there rather than here.
+GIVEN_ALIASES = {
+    "terrance": "terence",   # Terence T. Evans, 7th Cir. 1995 (JCS: "Terrance")
+    "naomi": "neomi",        # Neomi J. Rao, D.C. Cir. 2019 (JCS: "Naomi")
+    "brad": "bradley",       # Bradley N. Garcia, D.C. Cir. 2023
+    "andy": "andrew",        # Andrew S. Oldham, 5th Cir. 2018
+}
+
 
 def _fold(s):
     """Lowercase and strip diacritics: 'Gelpí' -> 'gelpi'."""
@@ -45,8 +57,13 @@ def name_tokens(name):
     s = re.sub(r"[\[\]]", "", _fold(name))
     s = re.sub(r"[^a-z, ]", " ", s)
     last, _, first = s.partition(",")
-    sur = {t for t in last.split() if len(t) > 1 and t not in PARTICLES}
-    giv = {t for t in first.split() if t and t not in SUFFIXES}
+    # commas survive the character filter so the partition above works; strip
+    # them now, or a suffix after a second comma ("Mendoza, Salvador, Jr.")
+    # leaves a token spelled "salvador," that matches nothing.
+    sur = {t for t in last.replace(",", " ").split()
+           if len(t) > 1 and t not in PARTICLES}
+    giv = {GIVEN_ALIASES.get(t, t) for t in first.replace(",", " ").split()
+           if t and t not in SUFFIXES}
     return sur, giv
 
 

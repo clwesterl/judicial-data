@@ -5,7 +5,7 @@
   "appointments": 868,
   "seats": 203,
   "senior_transfers_excluded": 10,
-  "jcs_joined": 690,
+  "jcs_joined": 698,
   "year_guard": null,
   "last_year": 2026,
   "coa_seats.csv.gz": {
@@ -17,7 +17,7 @@
   "coa_seat_spells.csv.gz": {
     "rows": 868,
     "cols": 24,
-    "bytes": 32408,
-    "sha256": "ce260a41af42aad863b366f974c4055f737d46c8c3952cf19c2455611ce07b22"
+    "bytes": 32458,
+    "sha256": "95f76f4bd713dd941fed6bbeaba4d52d95c5627cd920c3693baa4abe21318f16"
   }
 }
