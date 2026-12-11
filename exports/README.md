@@ -45,9 +45,10 @@ The timeline from each published page, with the occupancy table and footer
 removed. `.png` is 2× raster at 1200px wide, for slides; `.pdf` is vector at the
 same size, for print. Both are light-theme.
 
-The colour ramp is identical across all thirteen, binned at |0.15| / |0.30| /
-|0.50|, so the circuits can be compared to one another. Don't retune it for a
-single court.
+The colour ramp is identical across all thirteen and continuous: a bar's fill
+mixes pale-to-deep by `min(|jcs| / 0.70, 1)`, so darkness is proportional to how
+far the score sits from zero, blue one way and red the other. The circuits can
+be compared to one another; don't retune it for a single court.
 
 The interactive versions, with tooltips and the full occupancy table, are in
 `../docs/`.

@@ -162,8 +162,8 @@ otherwise live only in whichever conversation discovered them.
 
 All thirteen are built, in `../docs/*_circuit_seats.html`, each from
 `scripts/build_seat_chart.py --circuit N --notes scripts/seat_notes/circuit-NN.html`
-and then `scripts/wrap_artifact.py`. Palette and bins are fixed in the builder
-so the thirteen stay comparable; don't retune them for one court.
+and then `scripts/wrap_artifact.py`. The palette is fixed in the builder so the thirteen stay comparable; don't
+retune it for one court.
 
 Judgeships that cross courts show up on two charts, which is a feature of the
 FJC seat IDs rather than a bug: Martin Knapp's Mann-Elkins judgeship is seat 5
@@ -238,9 +238,16 @@ per-term winner list. Run R changes locally before trusting them.
 
 ### Chart conventions
 
-Both chart pages share one validated diverging palette: poles `#256abf` / `#c22f2e`
-in light, `#3987e5` / `#e66767` in dark, with a near-neutral midpoint and bins at
-|0.15| / |0.30| / |0.50|. A per-judge or per-justice *categorical* palette is not
+Both chart pages share one diverging palette. The seat charts use it as a
+**continuous** ramp: a bar's fill mixes pale-to-deep by `min(|jcs| / 0.70, 1)`,
+so darkness is proportional to extremity and two judges a tenth apart never
+share a fill. It replaced four fixed bins, which on a court whose scores cluster
+(the Federal Circuit) collapsed 24 scored occupancies into two flat colours and
+made a +0.557 look far more extreme than a -0.438 purely because 0.50 fell
+between them. Label ink flips from dark to light where the fill passes relative
+luminance 0.1845; that point differs by arm and by theme, so each has its own
+measured `--flip-*`, and the worst text contrast across all 868 bars is 4.45:1.
+A per-judge or per-justice *categorical* palette is not
 an option — past about three series a scatter cannot clear colorblind separation
 floors — so identity goes on direct labels and colour carries polarity only. Reuse
 the same palette for the remaining circuits.
